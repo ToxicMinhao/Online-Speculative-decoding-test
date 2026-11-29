@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "plan_binding": "0997159a261799b3ba99b31cda0f7f699aa7daaca307c1b503b64cf7deab94c4",
+  "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+  "original_detail_identity": {
+    "bytes": 6457,
+    "sha256": "9709cb68c6d0bb659168b4639d0bf3132f458750d4a95f025bfd065b16f43ec5"
+  },
+  "checks": 806876,
+  "failed_sections": [],
+  "missing_sections": [],
+  "provenance": {
+    "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+    "frozen_formula_origin": "ab7d8231a70387c7e02f0d9d1feeedd1e80dd258",
+    "actual_execution_commit": "6bfc2820bcdaeace26d4370a803dc8d3eaa9a77b",
+    "source_count": 2,
+    "preserved_resume_receipts": 1,
+    "source_amendment_identity": {
+      "bytes": 4306,
+      "sha256": "5f055e7fca47aa15fce3ede69c00ceb975342f79f69da27520c09356f774abfc"
+    },
+    "source_amendment_binding": "95804a56790a30bc9bcf3580227bb2eb6e35cc1cacce5972f65240be905384a4",
+    "actual_source_identity": {
+      "bytes": 1029294,
+      "sha256": "fdf50351bf115cf4b03aeb103567de35794b353cab0f4e5639e32f6a246a55e0"
+    },
+    "scientific_python_unchanged": true,
+    "infrastructure_changed_paths": [
+      "experiments/continuation_repair_fullrun/compact.py",
+      "experiments/continuation_repair_fullrun/entry.py",
+      "experiments/continuation_repair_fullrun/launch.py",
+      "experiments/continuation_repair_fullrun/source_amendment.py"
+    ]
+  },
+  "independence": "Separate CPU receipt reducer; shared authorship of training/qualification/witness and shared task context disclosed",
+  "limitations": [
+    "Metadata does not independently recompute model/optimizer tensors or full-vocabulary gradients.",
+    "Final live tensor inventory is a separately authenticated input, not a new tensor read by this audit.",
+    "Observed resource receipts bound recorded checkpoints; they are not a continuously sampled hardware peak.",
+    "Serving token/statistical re-reduction belongs to its separate independent audit."
+  ]
+}

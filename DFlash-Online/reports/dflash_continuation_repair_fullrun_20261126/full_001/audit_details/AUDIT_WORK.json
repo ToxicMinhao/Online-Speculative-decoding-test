@@ -1,0 +1,177 @@
+{
+  "schema": "independent_fullrun_completion_audit_v1",
+  "status": "PASSED",
+  "checks": 806876,
+  "failed_sections": [],
+  "missing_sections": [],
+  "totals": {
+    "provenance": {
+      "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+      "frozen_formula_origin": "ab7d8231a70387c7e02f0d9d1feeedd1e80dd258",
+      "actual_execution_commit": "6bfc2820bcdaeace26d4370a803dc8d3eaa9a77b",
+      "source_count": 2,
+      "preserved_resume_receipts": 1,
+      "source_amendment_identity": {
+        "bytes": 4306,
+        "sha256": "5f055e7fca47aa15fce3ede69c00ceb975342f79f69da27520c09356f774abfc"
+      },
+      "source_amendment_binding": "95804a56790a30bc9bcf3580227bb2eb6e35cc1cacce5972f65240be905384a4",
+      "actual_source_identity": {
+        "bytes": 1029294,
+        "sha256": "fdf50351bf115cf4b03aeb103567de35794b353cab0f4e5639e32f6a246a55e0"
+      },
+      "scientific_python_unchanged": true,
+      "infrastructure_changed_paths": [
+        "experiments/continuation_repair_fullrun/compact.py",
+        "experiments/continuation_repair_fullrun/entry.py",
+        "experiments/continuation_repair_fullrun/launch.py",
+        "experiments/continuation_repair_fullrun/source_amendment.py"
+      ]
+    },
+    "arms": {
+      "BASE": {
+        "verified_events": 58,
+        "distinct_feedback_responses": 7424,
+        "ordinary_forwards": 14848,
+        "ordinary_backwards": 14848,
+        "local_work": {
+          "attempts": {
+            "online_generations": 7424,
+            "correctness_generations": 4,
+            "terminal_preparation_forwards": 7424,
+            "response_forwards": 14848,
+            "response_backwards": 14848,
+            "optimizer_steps": 7424
+          },
+          "completed": {
+            "online_generations": 7424,
+            "correctness_generations": 4,
+            "terminal_preparation_forwards": 7424,
+            "response_forwards": 14848,
+            "response_backwards": 14848,
+            "optimizer_steps": 7424
+          },
+          "unknown": {
+            "online_generations": 0,
+            "correctness_generations": 0,
+            "terminal_preparation_forwards": 0,
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "TAIL": {
+        "verified_events": 58,
+        "distinct_feedback_responses": 7424,
+        "ordinary_forwards": 14848,
+        "ordinary_backwards": 14848,
+        "local_work": {
+          "attempts": {
+            "online_generations": 7424,
+            "correctness_generations": 4,
+            "terminal_preparation_forwards": 7424,
+            "response_forwards": 14848,
+            "response_backwards": 14848,
+            "optimizer_steps": 7424
+          },
+          "completed": {
+            "online_generations": 7424,
+            "correctness_generations": 4,
+            "terminal_preparation_forwards": 7424,
+            "response_forwards": 14848,
+            "response_backwards": 14848,
+            "optimizer_steps": 7424
+          },
+          "unknown": {
+            "online_generations": 0,
+            "correctness_generations": 0,
+            "terminal_preparation_forwards": 0,
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      }
+    },
+    "witness": {
+      "response_reads": 72,
+      "response_forwards": 72,
+      "origin": "fixed released",
+      "exposure": "shared BASE event1 TRAIN"
+    },
+    "qualification": {
+      "process_attempts": 2,
+      "failed_attempts": 0,
+      "successful_parity_cases": 4
+    },
+    "global_work": {
+      "attempted": {
+        "startup.response_forward": 14,
+        "startup.response_backward": 14,
+        "qualification.response_forward": 8,
+        "qualification.response_backward": 8,
+        "qualification.adam": 4,
+        "qualification.generation": 8,
+        "production.training_initialization": 3,
+        "production.feedback_generation": 14848,
+        "production.correctness_generation": 8,
+        "production.teacher_preparation": 14848,
+        "production.witness_response_forward": 72,
+        "production.response_forward": 29696,
+        "production.response_backward": 29696,
+        "production.adam": 14848,
+        "production.activation": 49,
+        "production.canonical_generation": 1024,
+        "production.warmup_generation": 96,
+        "production.scored_generation": 12288
+      },
+      "completed": {
+        "startup.response_forward": 14,
+        "startup.response_backward": 14,
+        "qualification.response_forward": 8,
+        "qualification.response_backward": 8,
+        "qualification.adam": 4,
+        "qualification.generation": 8,
+        "production.training_initialization": 3,
+        "production.feedback_generation": 14848,
+        "production.correctness_generation": 8,
+        "production.teacher_preparation": 14848,
+        "production.witness_response_forward": 72,
+        "production.response_forward": 29696,
+        "production.response_backward": 29696,
+        "production.adam": 14848,
+        "production.activation": 49,
+        "production.canonical_generation": 1024,
+        "production.warmup_generation": 96,
+        "production.scored_generation": 12288
+      },
+      "pending": 0,
+      "preserved_failures": 0
+    },
+    "auxiliary_work": {
+      "disposable_case_attempts": 4,
+      "disposable_core_forwards": 8,
+      "disposable_core_backwards": 8,
+      "disposable_Adam": 4,
+      "startup_attempts": 7,
+      "startup_forwards": 14,
+      "startup_backwards": 14,
+      "startup_Adam": 0
+    },
+    "resources": {
+      "occupied_card_s": 253955.05262875557,
+      "elapsed_s": 135714.1345794201,
+      "recorded_max_charged_bytes": 39336883200,
+      "recorded_min_free_bytes": 439884890112,
+      "snapshot_count": 242
+    }
+  },
+  "independence": "Separate CPU receipt reducer; shared authorship of training/qualification/witness and shared task context disclosed",
+  "limitations": [
+    "Metadata does not independently recompute model/optimizer tensors or full-vocabulary gradients.",
+    "Final live tensor inventory is a separately authenticated input, not a new tensor read by this audit.",
+    "Observed resource receipts bound recorded checkpoints; they are not a continuously sampled hardware peak.",
+    "Serving token/statistical re-reduction belongs to its separate independent audit."
+  ]
+}
