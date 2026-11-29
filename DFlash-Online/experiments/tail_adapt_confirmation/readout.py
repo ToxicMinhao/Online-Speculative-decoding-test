@@ -87,19 +87,20 @@ def read_boundary(trainer, bindings, output, *, phase, arm, event, discounts=Non
     if output.exists():
         raise FileExistsError('Preserve an existing diagnostic boundary: ' + str(output))
     directory = output.with_suffix('')
-    directory.mkdir(parents=True, exist_ok=False)
     endpoint = f'{arm}_{phase}'
-    adapter = ReadOnlyEndpoint(trainer.bundle.model, endpoint=endpoint,
-        maximum_length=trainer.config.data.max_length, allowed_endpoints=(endpoint,))
-    forecasts = None
-    if arm == 'TAIL' and phase == 'before':
-        forecasts = {mode: FrozenDiscount(mode, discounts) for mode in ('CONST', 'ADAPT')}
+    adapter = None
     status = dict(status='running', arm=arm, event=event, phase=phase, receipts=[],
         planned_response_reads=16, planned_response_forwards=sum(bool(row['anchors']) for row in bindings['features']),
-        parent_scoring_s=0., model_constructions=0, optimizer_constructions=0)
+        parent_scoring_s=0., model_constructions=0, optimizer_constructions=0, work={})
     started = time.perf_counter()
     write_json(output, status)
     try:
+        directory.mkdir(parents=True, exist_ok=False)
+        adapter = ReadOnlyEndpoint(trainer.bundle.model, endpoint=endpoint,
+            maximum_length=trainer.max_length, allowed_endpoints=(endpoint,))
+        forecasts = None
+        if arm == 'TAIL' and phase == 'before':
+            forecasts = {mode: FrozenDiscount(mode, discounts) for mode in ('CONST', 'ADAPT')}
         for binding in bindings['features']:
             stat = Path(binding['feature_path']).stat()
             expected = binding['feature_identity']
@@ -122,9 +123,10 @@ def read_boundary(trainer, bindings, output, *, phase, arm, event, discounts=Non
         raise
     finally:
         failed = status['status'] == 'failed'
-        status['work'] = dict(adapter.work)
         try:
-            status['closure'] = adapter.close()
+            if adapter is not None:
+                status['work'] = dict(adapter.work)
+                status['closure'] = adapter.close()
         except BaseException as error:
             status.update(status='failed', closure_error=repr(error))
             if not failed:

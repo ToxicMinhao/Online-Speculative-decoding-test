@@ -21,6 +21,8 @@ def execute(plan, plan_path, *, resume=False):
     write_json(root/'CLOCK.json',clock)
     status = read(root/'STATUS.json') if resume else dict(phases=[])
     status.update(status='running',execution_commit=plan['execution_commit'])
+    status.pop('error',None)
+    status.pop('traceback',None)
     write_json(root/'STATUS.json',status)
     try:
         for phase,module,extra in (
@@ -44,6 +46,7 @@ def execute(plan, plan_path, *, resume=False):
                 process = subprocess.Popen(command,cwd=plan['source_root'],env=environment,
                     stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
                 row = dict(phase=phase,attempt=attempt,pid=process.pid,command=command,
+                    execution_commit=plan['execution_commit'],source_root=plan['source_root'],
                     started_epoch=time.time(),ended_epoch=None,exit_code=None,
                     physical_gpus=list(plan['devices'].values()) if module=='campaign' else [plan['devices']['A']])
                 clock['processes'].append(row)

@@ -69,7 +69,7 @@ class WorkLedger:
 
 def work_summary(path):
     attempts, finished = {}, set()
-    failures, observations = [], []
+    failures, observations, reconciliations = [], [], []
     for line in Path(path).read_text().splitlines() if Path(path).exists() else []:
         row = json.loads(line)
         if row['state'] == 'attempted':
@@ -80,6 +80,8 @@ def work_summary(path):
             failures.append(row)
         elif row['state'] == 'observation':
             observations.append(row)
+        elif row['state'] == 'reconciled':
+            reconciliations.append(row)
     total, completed = {}, {}
     for operation, row in attempts.items():
         for kind, count in row['counts'].items():
@@ -88,8 +90,9 @@ def work_summary(path):
             if operation in finished:
                 completed[key] = completed.get(key, 0)+count
     return dict(attempted=total, completed=completed, failures=failures,
-                separately_observed_work=observations,
-                unresolved=[row for key,row in attempts.items() if key not in finished])
+                separately_observed_work=observations, reconciled_failures=reconciliations,
+                unresolved=[row for key,row in attempts.items() if key not in finished
+                            and key not in {item['operation'] for item in reconciliations}])
 
 
 def clock_status(root):

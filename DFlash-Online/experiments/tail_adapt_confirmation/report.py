@@ -199,6 +199,9 @@ def write_report(plan, output=None):
     table(output/'FORECAST_FOLLOWERS.csv', prediction['predictions'])
     table(output/'FORECAST_RESPONSES.csv', [compact(row) for row in prediction['response_losses']])
     run = dict(read(root/'RUN.json'), status='completed', final_endpoints=endpoints,
+        execution_commit=plan['execution_commit'],
+        initial_execution_commit=plan.get('initial_execution_commit',plan['execution_commit']),
+        execution_amendments=plan.get('execution_amendments',[]),
         frozen_predictor=plan['discount_model'], frozen_predictor_identity=plan['discount_model_identity'],
         model_identities=plan['model_identities'],
         configuration={arm: Path(path).read_text() for arm, path in plan['configs'].items()},

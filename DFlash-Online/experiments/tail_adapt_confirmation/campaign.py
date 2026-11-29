@@ -25,10 +25,13 @@ def run_arm(plan, arm, *, resume=False):
     completed = previous.get('events_completed', 3)
     if previous.get('status') == 'completed':
         return previous
-    if previous and previous.get('phase') != 'idle_boundary':
+    if previous and previous.get('phase') not in ('idle_boundary','pending_prepared'):
         raise ValueError('Reconcile interrupted work before resuming a complete boundary')
     if arm == 'ADAPT' and read(root/'arms/TAIL/STATUS.json').get('status') != 'completed':
         raise ValueError('Complete TAIL before ADAPT')
+    prepared_resume = read(previous['prepared_resume']) if previous.get('phase') == 'pending_prepared' else None
+    attempt = previous.get('resume_attempt',0)
+    load_label = f'{completed:03d}' + (f'_attempt{attempt:03d}' if attempt else '')
     ledger = WorkLedger(base/'WORK.jsonl')
     qualification = WorkLedger(base/'WORK.jsonl', 'qualification')
     startup_ledger = WorkLedger(base/'WORK.jsonl', 'startup')
@@ -39,17 +42,19 @@ def run_arm(plan, arm, *, resume=False):
     progress = dict(previous, status='running', arm=arm, phase='initializing',
         events_completed=completed, binding=plan['binding'], execution_commit=plan['execution_commit'],
         event_costs=previous.get('event_costs', []))
+    progress.pop('error', None)
+    progress.pop('traceback', None)
     old_wall = previous.get('worker_wall_s', 0.)
     current_export = previous.get('checkpoint', plan['parents'][arm]['export'])
     try:
         pin_retained_graph_runtime(base)
         write_json(base/'ADMISSION.json', boundary(plan))
-        backend = create_backend(plan, base/'native'/f'load_{completed:03d}')
+        backend = create_backend(plan, base/'native'/f'load_{load_label}')
         progress['backend_loading_s'] = previous.get('backend_loading_s', 0.)+backend.loading_s
         trainer = WarmConfirmationTrainer(plan, arm, base/'trainer',
             resume_state=previous.get('recovery'), completed_event=completed, adam_ledger=ledger)
         progress['parent_activation'] = check_publication(backend, current_export,
-            base/f'ACTIVATION_{completed:03d}.json')
+            base/f'ACTIVATION_{load_label}.json')
         generate, prepare = backend.generate, backend.prepare_feedback
         backend.generate = lambda *a, **k: ledger.call({'feedback_generation':1},
             'own_feedback', generate, *a, **k)
@@ -72,7 +77,7 @@ def run_arm(plan, arm, *, resume=False):
             nonlocal needs_startup
             event = int(event_id.split('_')[1])
             if needs_startup:
-                if completed == 3:
+                if completed == 3 and prepared_resume is None:
                     progress['loader_check'] = qualification.call(
                         {'response_forward':2,'response_backward':2,'presentation':2},
                         'warm_loader_check', trainer.run_loader_check, paths[:2],
@@ -82,15 +87,16 @@ def run_arm(plan, arm, *, resume=False):
                 else:
                     progress['startup'] = startup_ledger.call({'response_forward':2,'response_backward':2},
                         'disposable_compile', discarded_startup, trainer, paths[:2],
-                        base/f'startup_resume_{completed:03d}')
+                        base/f'startup_resume_{load_label}')
                 needs_startup = False
             features = [dict(path=str(path), record_id=row['record_id'],
                 source_index=row['request_index'], local_ordinal=i)
                 for i,(path,row) in enumerate(zip(paths,records))]
             diagnostic = root/'diagnostics'/arm/f'event{event:03d}'
             if str(event) in stage_indices:
-                bindings = seal_bindings(trainer, features, stage_indices[str(event)],
-                    diagnostic/'BINDINGS.json', arm=arm, event=event)
+                bindings = (read(diagnostic/'BINDINGS.json') if prepared_resume and event == prepared_resume['event']
+                    else seal_bindings(trainer, features, stage_indices[str(event)],
+                        diagnostic/'BINDINGS.json', arm=arm, event=event))
                 diagnostic_forwards = sum(bool(row['anchors']) for row in bindings['features'])
                 ledger.call({'diagnostic_response_forward':diagnostic_forwards}, 'pre_event_readout',
                     read_boundary, trainer, bindings, diagnostic/'before.json',
@@ -107,22 +113,33 @@ def run_arm(plan, arm, *, resume=False):
         for event in range(completed+1, 59):
             event_id = f'event_{event:03d}'
             event_root = base/'events'/event_id
-            event_root.mkdir(parents=True, exist_ok=False)
+            reuse_prepared = prepared_resume is not None and event == prepared_resume['event']
+            event_root.mkdir(parents=True, exist_ok=reuse_prepared)
             write_json(event_root/'ADMISSION.json', boundary(plan))
             progress.update(phase='collecting', current_event=event, event_root=str(event_root))
             write_json(base/'STATUS.json', progress)
             controller = OnlineController(backend, trainer, event_root/'loop')
             records = []
-            for request in inputs[event_input_slice(event)]:
-                record = controller.serve(request['prompt_ids'], request_id=request['request_id'],
-                    session_id='opencode_train_'+arm, request_index=request['request_index'], max_new_tokens=2048)
-                online_record_check(record, request, current_export, capture=True)
-                records.append(record)
+            if reuse_prepared:
+                saved_event = controller.buffer.event(event_id)
+                records = controller.buffer.records(saved_event['record_ids'])
+                for record, request in zip(records, inputs[event_input_slice(event)]):
+                    online_record_check(record, request, current_export, capture=True)
+            else:
+                for request in inputs[event_input_slice(event)]:
+                    record = controller.serve(request['prompt_ids'], request_id=request['request_id'],
+                        session_id='opencode_train_'+arm, request_index=request['request_index'], max_new_tokens=2048)
+                    online_record_check(record, request, current_export, capture=True)
+                    records.append(record)
             progress['phase'] = 'training'
             write_json(base/'STATUS.json', progress)
             profile = begin_event_profile()
             try:
-                receipt = controller.update(event_id)
+                if reuse_prepared:
+                    from .recovery import finish_prepared_update
+                    receipt = finish_prepared_update(controller,event_id,records)
+                else:
+                    receipt = controller.update(event_id)
             finally:
                 write_json(event_root/'RESOURCE_COSTS.json', finish_event_profile(profile))
             if (trainer.global_step, trainer.presentations, len(trainer.events)) != (event*128,event*256,event):
@@ -156,7 +173,7 @@ def run_arm(plan, arm, *, resume=False):
         cleanup_errors = []
         if backend is not None and not backend.failed:
             try:
-                write_json(base/f'PHYSICAL_WORK_{completed:03d}.json', backend._call('work_receipt'))
+                write_json(base/f'PHYSICAL_WORK_{load_label}.json', backend._call('work_receipt'))
             except BaseException as error:
                 cleanup_errors.append(repr(error))
         for owner in (trainer,backend):
