@@ -38,6 +38,20 @@ bash "$CONFIRM_OPS/run_remote.sh" --resume
 ```
 
 
+The initial attempt above used `2c32c1b`. After its retained pre-forward readout
+setup failure, the active repaired source is `39c2ece` in
+`/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/DFlash-Online`.
+The original sealed plan remains intact; the operational source amendment is
+`sealed/EXECUTION_REPAIR_001.json`. Its admitted prepared buffer is resumed with:
+
+```bash
+bash /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation/run_repair_remote.sh
+```
+
+This script already supplies `--resume`; it preserves the original clock and
+reuses completed feedback/qualification. It is not a fresh experiment command.
+The final CPU report command uses `--plan "$CONFIRM_RUN/sealed/EXECUTION_REPAIR_001.json"`.
+
 An interrupted in-flight update is not an implicitly valid recovery. Preserve
 its evidence and reconcile the latest complete boundary before using `--resume`.
 Repeated work remains in physical ledgers; committed counters do not count it
