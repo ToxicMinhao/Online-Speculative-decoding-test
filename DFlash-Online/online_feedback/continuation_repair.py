@@ -106,7 +106,8 @@ def high_pool_coefficients(beta, high, scores, native_metrics, weighted_score):
 
 
 class ContinuationRepair:
-    def __init__(self):
+    def __init__(self, score_provider=None):
+        self.score_provider = score_provider
         self._collecting = False
         self._rows = []
         self._prefix_rows = []
@@ -120,11 +121,15 @@ class ContinuationRepair:
         self._prefix_rows = []
         self.last_summary = None
         self._collecting = True
+        if self.score_provider is not None:
+            self.score_provider.reset()
         try:
             yield
         except BaseException:
             self._rows = []
             self._prefix_rows = []
+            if self.score_provider is not None:
+                self.score_provider.reset()
             raise
         finally:
             self._collecting = False
@@ -137,8 +142,13 @@ class ContinuationRepair:
 
     def chunk_terms(self, logits, token_loss, proposals, labels, weights, selection,
                     pair_rows, eos_token_ids=()):
-        score, low, high = continuation_scores(
-            logits, proposals, labels, weights, selection, eos_token_ids)
+        if self.score_provider is None:
+            score, low, high = continuation_scores(
+                logits, proposals, labels, weights, selection, eos_token_ids)
+        else:
+            score, low, high = self.score_provider(
+                logits, proposals, labels, weights, selection, eos_token_ids,
+                collect=self._collecting)
         errors, pair_extra = pair_rows
         repair_score = score.unsqueeze(-1).expand_as(weights)[errors]
         beta = weights.detach()[errors].float()
@@ -182,6 +192,9 @@ class ContinuationRepair:
             continuation_pair_correction=correction_pair.detach(),
             continuation_total_correction=correction.detach(),
         )
+        if self.score_provider is not None:
+            summary.update(self.score_provider.summarize_response(
+                beta, high, scores, native_metrics, candidate))
         self.last_summary = summary
         prefix_rows, self._prefix_rows = self._prefix_rows, []
         if self.coefficient_probe is not None:
@@ -196,7 +209,7 @@ class ContinuationRepair:
         return numerator, summary
 
 
-def install_continuation_repair(model, *, enabled=True):
+def install_continuation_repair(model, *, enabled=True, score_provider=None):
     """Install only after the wrapper has restored its exact native parent."""
     if type(enabled) is not bool:
         raise ValueError('Continuation enable flag must be boolean')
@@ -205,7 +218,7 @@ def install_continuation_repair(model, *, enabled=True):
         validate_repair_conditional_kl(model)
         if not getattr(model, 'repair_conditional_kl', False) or model.block_size != 16:
             raise ValueError('Continuation repair requires native block16 C+K+PAIR')
-    model.continuation_repair = ContinuationRepair() if enabled else None
+    model.continuation_repair = ContinuationRepair(score_provider) if enabled else None
     model.prefix_allocation.coefficient_probe = (
         model.continuation_repair.observe_prefix_coefficients if enabled else None)
     return continuation_repair_contract(enabled)
