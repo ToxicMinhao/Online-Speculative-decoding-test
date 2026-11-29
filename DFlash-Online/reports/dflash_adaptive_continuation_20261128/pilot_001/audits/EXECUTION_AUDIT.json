@@ -1,0 +1,307 @@
+{
+  "schema": "independent_adaptive_continuation_execution_audit_v1",
+  "status": "passed",
+  "run": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001",
+  "execution_commit": "fa7f4da5bb70c4f6a7b5f732f0d447214255bfee",
+  "audit_source": {
+    "bytes": 35004,
+    "sha256": "e249f54462d5d50abbff93580b9995e8d061893d5185557a7e29819422ec5736"
+  },
+  "checks": 1348712,
+  "failure_count": 0,
+  "failures": [],
+  "sections": {
+    "source": {
+      "status": "passed",
+      "checks": 11103,
+      "execution_commit": "fa7f4da5bb70c4f6a7b5f732f0d447214255bfee",
+      "binding": "38a075e73093175aece42c8177ef853409d58c3e35c033034ff63f6bd303e76d",
+      "sealed_files_checked": 14,
+      "external_files_unavailable": [],
+      "source_files_checked": 5542,
+      "historical_tensor_pins_not_rehashed": {
+        "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/arms/CONTROL/trainer/training_state.pt": {
+          "bytes": 6301108315,
+          "sha256": "3f3e5075926e3f08c06958c7ab77eb0eb9bf9af2cd5b8ea2cb77aeab70750ddd"
+        },
+        "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/arms/CONTROL/trainer/events/event_002/export/model.safetensors": {
+          "bytes": 2097259104,
+          "sha256": "b675b559c0fe2f7db4251a585a53740c7ea66868137cdf3be432c5cb6e634cc6"
+        }
+      }
+    },
+    "feedback": {
+      "status": "passed",
+      "checks": 123226,
+      "responses": 128,
+      "totals": {
+        "output_tokens": 50485,
+        "verification_calls": 7493,
+        "accepted_draft_tokens": 42983,
+        "native_accepted_draft_tokens": 42864,
+        "committed_progress": 50357
+      }
+    },
+    "training": {
+      "status": "passed",
+      "checks": 3982,
+      "qualification_adam": 3,
+      "production_adam": 384,
+      "arms": {
+        "TAIL": {
+          "presentations": 256,
+          "adam_steps": 128,
+          "startup": {
+            "status": "completed",
+            "optimizer_steps": 0,
+            "physical_work": {
+              "counts": {
+                "draft_forwards": 2,
+                "layer_forwards": 10,
+                "objective_chunks": 166,
+                "vocabulary_head_calls": 332,
+                "response_forwards": 2,
+                "backwards_attempted": 2,
+                "backwards_completed": 2
+              },
+              "response_observations": 2,
+              "optimizer_window_observations": 0
+            },
+            "wall_s": 36.29018051177263,
+            "work": {
+              "attempts": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "completed": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "unknown": {
+                "response_forwards": 0,
+                "response_backwards": 0,
+                "optimizer_steps": 0
+              }
+            }
+          },
+          "actual_work": {
+            "draft_forwards": 256,
+            "layer_forwards": 1280,
+            "objective_chunks": 22708,
+            "vocabulary_head_calls": 45416,
+            "response_forwards": 256,
+            "backwards_attempted": 256,
+            "backwards_completed": 256
+          },
+          "checkpoint_identity": {
+            "bytes": 2097259104,
+            "sha256": "259b90d3807375b45757e773e2f780e6037fcf3dfbf7287d4bd64f1b4ad9f28d"
+          }
+        },
+        "CONST": {
+          "presentations": 256,
+          "adam_steps": 128,
+          "startup": {
+            "status": "completed",
+            "optimizer_steps": 0,
+            "physical_work": {
+              "counts": {
+                "draft_forwards": 2,
+                "layer_forwards": 10,
+                "objective_chunks": 166,
+                "vocabulary_head_calls": 332,
+                "response_forwards": 2,
+                "backwards_attempted": 2,
+                "backwards_completed": 2
+              },
+              "response_observations": 2,
+              "optimizer_window_observations": 0
+            },
+            "wall_s": 40.48746877908707,
+            "work": {
+              "attempts": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "completed": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "unknown": {
+                "response_forwards": 0,
+                "response_backwards": 0,
+                "optimizer_steps": 0
+              }
+            }
+          },
+          "actual_work": {
+            "draft_forwards": 256,
+            "layer_forwards": 1280,
+            "objective_chunks": 22708,
+            "vocabulary_head_calls": 45416,
+            "response_forwards": 256,
+            "backwards_attempted": 256,
+            "backwards_completed": 256
+          },
+          "checkpoint_identity": {
+            "bytes": 2097259104,
+            "sha256": "1820aef9716d70075e2d610082b03aeb744f888bdf56978dc76148f3a2e77f8c"
+          }
+        },
+        "ADAPT": {
+          "presentations": 256,
+          "adam_steps": 128,
+          "startup": {
+            "status": "completed",
+            "optimizer_steps": 0,
+            "physical_work": {
+              "counts": {
+                "draft_forwards": 2,
+                "layer_forwards": 10,
+                "objective_chunks": 166,
+                "vocabulary_head_calls": 332,
+                "response_forwards": 2,
+                "backwards_attempted": 2,
+                "backwards_completed": 2
+              },
+              "response_observations": 2,
+              "optimizer_window_observations": 0
+            },
+            "wall_s": 40.965066239237785,
+            "work": {
+              "attempts": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "completed": {
+                "response_forwards": 2,
+                "response_backwards": 2,
+                "optimizer_steps": 0
+              },
+              "unknown": {
+                "response_forwards": 0,
+                "response_backwards": 0,
+                "optimizer_steps": 0
+              }
+            }
+          },
+          "actual_work": {
+            "draft_forwards": 256,
+            "layer_forwards": 1280,
+            "objective_chunks": 22708,
+            "vocabulary_head_calls": 45416,
+            "response_forwards": 256,
+            "backwards_attempted": 256,
+            "backwards_completed": 256
+          },
+          "checkpoint_identity": {
+            "bytes": 2097259104,
+            "sha256": "af84396c292a37dd7f6c0fde37d0ca792a933699d10666d24a801d3368c129bf"
+          }
+        }
+      }
+    },
+    "readouts": {
+      "status": "passed",
+      "checks": 4678,
+      "work": {
+        "response_reads_attempted": 512,
+        "response_reads_completed": 512,
+        "draft_forwards_attempted": 512,
+        "draft_forwards_completed": 512,
+        "head_calls_attempted": 4096,
+        "head_calls_completed": 4096,
+        "blocks_completed": 32768,
+        "backwards": 0,
+        "optimizer_steps": 0,
+        "teacher_forwards": 0,
+        "feedback_generations": 0,
+        "serving_generations": 0
+      }
+    },
+    "serving": {
+      "status": "passed",
+      "checks": 1205716,
+      "measurements": 1188,
+      "totals_all_repeats": {
+        "warmup:TAIL": {
+          "output_tokens": 5328,
+          "verification_calls": 948,
+          "accepted_draft_tokens": 4380,
+          "native_accepted_draft_tokens": 4368,
+          "committed_progress": 5316
+        },
+        "scored:TAIL": {
+          "output_tokens": 150678,
+          "verification_calls": 22650,
+          "accepted_draft_tokens": 128016,
+          "native_accepted_draft_tokens": 127644,
+          "committed_progress": 150294
+        },
+        "warmup:CONST": {
+          "output_tokens": 5328,
+          "verification_calls": 936,
+          "accepted_draft_tokens": 4392,
+          "native_accepted_draft_tokens": 4380,
+          "committed_progress": 5316
+        },
+        "scored:CONST": {
+          "output_tokens": 150678,
+          "verification_calls": 22644,
+          "accepted_draft_tokens": 128019,
+          "native_accepted_draft_tokens": 127650,
+          "committed_progress": 150294
+        },
+        "warmup:ADAPT": {
+          "output_tokens": 5328,
+          "verification_calls": 930,
+          "accepted_draft_tokens": 4398,
+          "native_accepted_draft_tokens": 4386,
+          "committed_progress": 5316
+        },
+        "scored:ADAPT": {
+          "output_tokens": 150678,
+          "verification_calls": 22656,
+          "accepted_draft_tokens": 128007,
+          "native_accepted_draft_tokens": 127638,
+          "committed_progress": 150294
+        }
+      },
+      "repeat_groups": 390,
+      "export_postflight_pins": {
+        "TAIL": {
+          "bytes": 2097259104,
+          "sha256": "259b90d3807375b45757e773e2f780e6037fcf3dfbf7287d4bd64f1b4ad9f28d"
+        },
+        "CONST": {
+          "bytes": 2097259104,
+          "sha256": "1820aef9716d70075e2d610082b03aeb744f888bdf56978dc76148f3a2e77f8c"
+        },
+        "ADAPT": {
+          "bytes": 2097259104,
+          "sha256": "af84396c292a37dd7f6c0fde37d0ca792a933699d10666d24a801d3368c129bf"
+        }
+      }
+    },
+    "completion": {
+      "status": "passed",
+      "checks": 7,
+      "occupied_card_s": 4998.657637834549,
+      "elapsed_s": 4779.623444318771,
+      "processes": 14
+    }
+  },
+  "notes": [
+    "Model/checkpoint tensors are not loaded or rehashed. Export identities are compared against execution postflight receipts.",
+    "State/RNG restoration and actual physical work rely on retained native receipts; this CPU audit does not rerun model operations."
+  ],
+  "cpu_wall_s": 5.220116034150124,
+  "model_loads": 0,
+  "optimizer_steps": 0,
+  "generations": 0
+}

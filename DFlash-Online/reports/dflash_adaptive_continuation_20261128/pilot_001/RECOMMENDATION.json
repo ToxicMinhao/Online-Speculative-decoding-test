@@ -1,0 +1,34 @@
+{
+  "selected": "ADAPT",
+  "status": "completed_pilot_recommendation",
+  "scope": "Candidate for a separately authorized confirmation; not adoption or authorization of another run",
+  "established_method": "TAIL",
+  "reason": "ADAPT meets the prespecified observed 0.1% serving-degradation rule, changes actual BF16 updates, and improves frozen prospective forecasting versus CONST. Neither serving superiority nor intervention benefit is demonstrated; weaker mechanism point estimates and additional training cost remain explicit. CONST fails the observed practical rule.",
+  "observed_practical_rule": {
+    "threshold_pct": 0.1,
+    "ADAPT_degradation_pct": -0.3077389856595003,
+    "ADAPT_met": true,
+    "CONST_degradation_pct": 0.3280059055867257,
+    "CONST_met": false
+  },
+  "uncertainty": {
+    "ADAPT_vs_TAIL_request_time_degradation_ci95": [
+      -1.2346280662589528,
+      0.6348300308257232
+    ],
+    "upper_bound_supports_0_1_percent": false,
+    "serving_superiority_demonstrated": false,
+    "call_superiority_demonstrated": false,
+    "equivalence_established": false
+  },
+  "tradeoffs": {
+    "ADAPT_training_overhead_vs_TAIL_pct": 8.643353823231802,
+    "ADAPT_net_prefix_gain": 19980,
+    "TAIL_net_prefix_gain": 20074,
+    "ADAPT_useful_repairs": 4593,
+    "TAIL_useful_repairs": 4629,
+    "ADAPT_lost_prefix_occurrences": 1442,
+    "TAIL_lost_prefix_occurrences": 1427
+  },
+  "next_run_authorized": false
+}

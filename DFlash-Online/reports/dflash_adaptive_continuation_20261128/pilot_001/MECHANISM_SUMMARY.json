@@ -1,0 +1,653 @@
+{
+  "status": "complete",
+  "responses": 128,
+  "matched_blocks": 8192,
+  "groups": {
+    "HIGH": {
+      "totals": {
+        "TAIL": {
+          "blocks": 2123,
+          "origin_errors": 2123,
+          "next_error_eligible": 1715,
+          "Y_full": 10169,
+          "beyond_K": 3590,
+          "crossed_next": 991,
+          "useful_repair": 1745,
+          "lost_prefix": 319,
+          "useful_repair_rate": 0.8219500706547339,
+          "crossed_next_rate": 0.5778425655976677
+        },
+        "CONST": {
+          "blocks": 2123,
+          "origin_errors": 2123,
+          "next_error_eligible": 1715,
+          "Y_full": 10057,
+          "beyond_K": 3509,
+          "crossed_next": 964,
+          "useful_repair": 1731,
+          "lost_prefix": 317,
+          "useful_repair_rate": 0.8153556288271314,
+          "crossed_next_rate": 0.5620991253644315
+        },
+        "ADAPT": {
+          "blocks": 2123,
+          "origin_errors": 2123,
+          "next_error_eligible": 1715,
+          "Y_full": 10124,
+          "beyond_K": 3577,
+          "crossed_next": 977,
+          "useful_repair": 1734,
+          "lost_prefix": 326,
+          "useful_repair_rate": 0.8167687235044748,
+          "crossed_next_rate": 0.5696793002915452
+        }
+      },
+      "contrasts": {
+        "ADAPT_vs_CONST": {
+          "Y_full": {
+            "total": 67.0,
+            "mean_per_response": {
+              "value": 0.5234375,
+              "ci95": [
+                -0.523828125,
+                1.539257812499999
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": 68.0,
+            "mean_per_response": {
+              "value": 0.53125,
+              "ci95": [
+                -0.07832031249999999,
+                1.1484375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": 13.0,
+            "mean_per_response": {
+              "value": 0.1015625,
+              "ci95": [
+                -0.04707031249999999,
+                0.2578125
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": 3.0,
+            "mean_per_response": {
+              "value": 0.0234375,
+              "ci95": [
+                -0.109375,
+                0.1640625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 9.0,
+            "mean_per_response": {
+              "value": 0.0703125,
+              "ci95": [
+                -0.1796875,
+                0.2734375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "ADAPT_vs_TAIL": {
+          "Y_full": {
+            "total": -45.0,
+            "mean_per_response": {
+              "value": -0.3515625,
+              "ci95": [
+                -1.3751953125,
+                0.6796875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": -13.0,
+            "mean_per_response": {
+              "value": -0.1015625,
+              "ci95": [
+                -0.7109375,
+                0.47675781249999893
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": -14.0,
+            "mean_per_response": {
+              "value": -0.109375,
+              "ci95": [
+                -0.25,
+                0.0390625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": -11.0,
+            "mean_per_response": {
+              "value": -0.0859375,
+              "ci95": [
+                -0.2265625,
+                0.0625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 7.0,
+            "mean_per_response": {
+              "value": 0.0546875,
+              "ci95": [
+                -0.2109375,
+                0.296875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "CONST_vs_TAIL": {
+          "Y_full": {
+            "total": -112.0,
+            "mean_per_response": {
+              "value": -0.875,
+              "ci95": [
+                -1.8828125,
+                0.15664062499999787
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": -81.0,
+            "mean_per_response": {
+              "value": -0.6328125,
+              "ci95": [
+                -1.265625,
+                -0.046875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": -27.0,
+            "mean_per_response": {
+              "value": -0.2109375,
+              "ci95": [
+                -0.3515625,
+                -0.0625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": -14.0,
+            "mean_per_response": {
+              "value": -0.109375,
+              "ci95": [
+                -0.2421875,
+                0.0234375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": -2.0,
+            "mean_per_response": {
+              "value": -0.015625,
+              "ci95": [
+                -0.1953125,
+                0.15625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        }
+      }
+    },
+    "LOW": {
+      "totals": {
+        "TAIL": {
+          "blocks": 3883,
+          "origin_errors": 3883,
+          "next_error_eligible": 3654,
+          "Y_full": 10425,
+          "beyond_K": 8129,
+          "crossed_next": 2057,
+          "useful_repair": 2884,
+          "lost_prefix": 588,
+          "useful_repair_rate": 0.7427246973989183,
+          "crossed_next_rate": 0.5629447181171319
+        },
+        "CONST": {
+          "blocks": 3883,
+          "origin_errors": 3883,
+          "next_error_eligible": 3654,
+          "Y_full": 10362,
+          "beyond_K": 8072,
+          "crossed_next": 2050,
+          "useful_repair": 2881,
+          "lost_prefix": 591,
+          "useful_repair_rate": 0.7419520988926088,
+          "crossed_next_rate": 0.5610290093048714
+        },
+        "ADAPT": {
+          "blocks": 3883,
+          "origin_errors": 3883,
+          "next_error_eligible": 3654,
+          "Y_full": 10383,
+          "beyond_K": 8113,
+          "crossed_next": 2045,
+          "useful_repair": 2859,
+          "lost_prefix": 589,
+          "useful_repair_rate": 0.7362863765130054,
+          "crossed_next_rate": 0.5596606458675424
+        }
+      },
+      "contrasts": {
+        "ADAPT_vs_CONST": {
+          "Y_full": {
+            "total": 21.0,
+            "mean_per_response": {
+              "value": 0.1640625,
+              "ci95": [
+                -0.953515625,
+                1.328320312499999
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": 41.0,
+            "mean_per_response": {
+              "value": 0.3203125,
+              "ci95": [
+                -0.601953125,
+                1.218945312499999
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": -5.0,
+            "mean_per_response": {
+              "value": -0.0390625,
+              "ci95": [
+                -0.2189453125,
+                0.1484375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": -22.0,
+            "mean_per_response": {
+              "value": -0.171875,
+              "ci95": [
+                -0.3671875,
+                0.015625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": -2.0,
+            "mean_per_response": {
+              "value": -0.015625,
+              "ci95": [
+                -0.5001953125,
+                0.46113281249999893
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "ADAPT_vs_TAIL": {
+          "Y_full": {
+            "total": -42.0,
+            "mean_per_response": {
+              "value": -0.328125,
+              "ci95": [
+                -1.5158203125,
+                0.8517578124999989
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": -16.0,
+            "mean_per_response": {
+              "value": -0.125,
+              "ci95": [
+                -1.125390625,
+                0.84375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": -12.0,
+            "mean_per_response": {
+              "value": -0.09375,
+              "ci95": [
+                -0.28125,
+                0.0859375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": -25.0,
+            "mean_per_response": {
+              "value": -0.1953125,
+              "ci95": [
+                -0.3517578125,
+                -0.0390625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 1.0,
+            "mean_per_response": {
+              "value": 0.0078125,
+              "ci95": [
+                -0.4845703125,
+                0.421875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "CONST_vs_TAIL": {
+          "Y_full": {
+            "total": -63.0,
+            "mean_per_response": {
+              "value": -0.4921875,
+              "ci95": [
+                -1.6953125,
+                0.7109375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": -57.0,
+            "mean_per_response": {
+              "value": -0.4453125,
+              "ci95": [
+                -1.4921875,
+                0.59375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": -7.0,
+            "mean_per_response": {
+              "value": -0.0546875,
+              "ci95": [
+                -0.25,
+                0.1328125
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": -3.0,
+            "mean_per_response": {
+              "value": -0.0234375,
+              "ci95": [
+                -0.1876953125,
+                0.140625
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 3.0,
+            "mean_per_response": {
+              "value": 0.0234375,
+              "ci95": [
+                -0.40625,
+                0.4375
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        }
+      }
+    },
+    "NO_ERROR": {
+      "totals": {
+        "TAIL": {
+          "blocks": 2186,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -520,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair": 0,
+          "lost_prefix": 520,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        },
+        "CONST": {
+          "blocks": 2186,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -521,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair": 0,
+          "lost_prefix": 521,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        },
+        "ADAPT": {
+          "blocks": 2186,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -527,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair": 0,
+          "lost_prefix": 527,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        }
+      },
+      "contrasts": {
+        "ADAPT_vs_CONST": {
+          "Y_full": {
+            "total": -6.0,
+            "mean_per_response": {
+              "value": -0.046875,
+              "ci95": [
+                -0.5,
+                0.421875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 6.0,
+            "mean_per_response": {
+              "value": 0.046875,
+              "ci95": [
+                -0.421875,
+                0.5
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "ADAPT_vs_TAIL": {
+          "Y_full": {
+            "total": -7.0,
+            "mean_per_response": {
+              "value": -0.0546875,
+              "ci95": [
+                -0.4923828125,
+                0.4296875
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 7.0,
+            "mean_per_response": {
+              "value": 0.0546875,
+              "ci95": [
+                -0.4296875,
+                0.49238281249999893
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        },
+        "CONST_vs_TAIL": {
+          "Y_full": {
+            "total": -1.0,
+            "mean_per_response": {
+              "value": -0.0078125,
+              "ci95": [
+                -0.3203125,
+                0.328125
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "beyond_K": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "crossed_next": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "useful_repair": {
+            "total": 0.0,
+            "mean_per_response": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          },
+          "lost_prefix": {
+            "total": 1.0,
+            "mean_per_response": {
+              "value": 0.0078125,
+              "ci95": [
+                -0.328125,
+                0.3203125
+              ],
+              "status": "descriptive_unadjusted"
+            }
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "seed": 20261128,
+    "generator": "PCG64",
+    "draws": 2000,
+    "unit": "whole response",
+    "scope": "Mean paired response totals; same draws across roles, endpoints and metrics; overlapping blocks are occurrences"
+  }
+}

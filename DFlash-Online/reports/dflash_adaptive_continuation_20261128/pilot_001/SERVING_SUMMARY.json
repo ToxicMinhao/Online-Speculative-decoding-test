@@ -1,0 +1,305 @@
+{
+  "requests": 128,
+  "totals": {
+    "TAIL": {
+      "request_latency_s": 140.08867950116593,
+      "native_generate_s": 131.6662487089634,
+      "cache_maintenance_s": 4.547526667515436,
+      "output_tokens": 50226.0,
+      "verification_calls": 7550.0,
+      "accepted_draft_tokens": 42672.0,
+      "native_accepted_draft_tokens": 42548.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.635496688741722,
+      "stop_clipped_accepted_per_call": 5.651920529801324,
+      "committed_per_call": 6.635496688741722,
+      "repeat_totals": {
+        "request_latency_s": [
+          139.93307046592236,
+          139.77767867967486,
+          140.55528935790062
+        ],
+        "native_generate_s": [
+          131.61190693825483,
+          131.70805941522121,
+          131.67877977341413
+        ],
+        "cache_maintenance_s": [
+          4.453221194446087,
+          4.196388766169548,
+          4.9929700419306755
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    },
+    "CONST": {
+      "request_latency_s": 140.5481786429882,
+      "native_generate_s": 131.4912997720142,
+      "cache_maintenance_s": 5.260488362361987,
+      "output_tokens": 50226.0,
+      "verification_calls": 7548.0,
+      "accepted_draft_tokens": 42673.0,
+      "native_accepted_draft_tokens": 42550.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.637254901960785,
+      "stop_clipped_accepted_per_call": 5.653550609432962,
+      "committed_per_call": 6.637254901960785,
+      "repeat_totals": {
+        "request_latency_s": [
+          140.93683536350727,
+          140.23812568932772,
+          140.46957487612963
+        ],
+        "native_generate_s": [
+          131.6192049868405,
+          131.31232054904103,
+          131.54237378016114
+        ],
+        "cache_maintenance_s": [
+          5.522852212190628,
+          5.121468637138605,
+          5.137144237756729
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    },
+    "ADAPT": {
+      "request_latency_s": 139.65757201984525,
+      "native_generate_s": 131.14930076772967,
+      "cache_maintenance_s": 4.591996192932129,
+      "output_tokens": 50226.0,
+      "verification_calls": 7552.0,
+      "accepted_draft_tokens": 42669.0,
+      "native_accepted_draft_tokens": 42546.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.633739406779661,
+      "stop_clipped_accepted_per_call": 5.650026483050848,
+      "committed_per_call": 6.633739406779661,
+      "repeat_totals": {
+        "request_latency_s": [
+          139.91057474166155,
+          139.19244941323996,
+          139.86969190463424
+        ],
+        "native_generate_s": [
+          131.03937096893787,
+          131.19554086774588,
+          131.2129904665053
+        ],
+        "cache_maintenance_s": [
+          4.960494663566351,
+          4.073966316878796,
+          4.74152759835124
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    }
+  },
+  "contrasts": {
+    "ADAPT_vs_CONST": {
+      "candidate": "ADAPT",
+      "baseline": "CONST",
+      "request_latency_s_degradation_pct": {
+        "value": -0.6336664279408599,
+        "ci95": [
+          -1.4388435330575011,
+          0.18578294841038065
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.2600924965206919,
+        "ci95": [
+          -0.982922346645669,
+          0.4418592820025253
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -12.707796755389111,
+        "ci95": [
+          -29.23067478398882,
+          5.2589464841510845
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": -0.052994170641218474,
+        "ci95": [
+          -0.4306589636705921,
+          0.307447192476612
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 38,
+      "regressions": 32,
+      "ties": 58,
+      "gross_calls_saved": 51,
+      "gross_calls_added": 55,
+      "net_calls_saved": -4,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 67,
+          "regressions": 61,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 60,
+          "regressions": 68,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 67,
+          "regressions": 61,
+          "ties": 0
+        }
+      }
+    },
+    "ADAPT_vs_TAIL": {
+      "candidate": "ADAPT",
+      "baseline": "TAIL",
+      "request_latency_s_degradation_pct": {
+        "value": -0.3077389856595003,
+        "ci95": [
+          -1.2346280662589528,
+          0.6348300308257232
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.39261993586252597,
+        "ci95": [
+          -1.274102591679379,
+          0.5086935124148825
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 0.9778837743680269,
+        "ci95": [
+          -24.118970095839348,
+          32.79296472251974
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": -0.026490066225171027,
+        "ci95": [
+          -0.3932968732216163,
+          0.3236275057623766
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 37,
+      "regressions": 42,
+      "ties": 49,
+      "gross_calls_saved": 52,
+      "gross_calls_added": 54,
+      "net_calls_saved": -2,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 58,
+          "regressions": 70,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 52,
+          "regressions": 76,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 50,
+          "regressions": 78,
+          "ties": 0
+        }
+      }
+    },
+    "CONST_vs_TAIL": {
+      "candidate": "CONST",
+      "baseline": "TAIL",
+      "request_latency_s_degradation_pct": {
+        "value": 0.3280059055867257,
+        "ci95": [
+          -0.5172583498993635,
+          1.2040117270327162
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.13287303212830004,
+        "ci95": [
+          -1.0908577951984075,
+          0.8312223434820427
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 15.67801020144608,
+        "ci95": [
+          -9.287259837247165,
+          48.617962225147494
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.026490066225171027,
+        "ci95": [
+          -0.37974958959436916,
+          0.43273359857054094
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 34,
+      "regressions": 41,
+      "ties": 53,
+      "gross_calls_saved": 60,
+      "gross_calls_added": 58,
+      "net_calls_saved": 2,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 58,
+          "regressions": 70,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 52,
+          "regressions": 76,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 52,
+          "regressions": 76,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "practical": {
+    "CONST": {
+      "observed_rule_met": false,
+      "degradation_bound_supported": false,
+      "speed_improvement_supported": false
+    },
+    "ADAPT": {
+      "observed_rule_met": true,
+      "degradation_bound_supported": false,
+      "speed_improvement_supported": false
+    }
+  },
+  "generation_accounting": {
+    "scored": 1152,
+    "warmups": 36,
+    "activations": 18,
+    "returned": 1188,
+    "valid": 1188
+  }
+}

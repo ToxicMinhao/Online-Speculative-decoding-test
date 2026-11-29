@@ -1,0 +1,485 @@
+{
+  "campaign": {
+    "elapsed_s": 4779.623444318771,
+    "occupied_card_s": 4998.657637834549
+  },
+  "phases": [
+    {
+      "phase": "collection",
+      "shard": null,
+      "started_epoch": 1795922726.9548109,
+      "ended_epoch": 1795922997.0455294,
+      "exit_code": 0
+    },
+    {
+      "phase": "qualification",
+      "shard": null,
+      "started_epoch": 1795922997.1391218,
+      "ended_epoch": 1795923432.352886,
+      "exit_code": 0
+    },
+    {
+      "phase": "parent_readout",
+      "shard": 0,
+      "started_epoch": 1795923432.3992107,
+      "ended_epoch": 1795923487.4213936,
+      "exit_code": 0
+    },
+    {
+      "phase": "parent_readout",
+      "shard": 1,
+      "started_epoch": 1795923432.3996563,
+      "ended_epoch": 1795923487.421401,
+      "exit_code": 0
+    },
+    {
+      "phase": "training_TAIL",
+      "shard": null,
+      "started_epoch": 1795923487.4676976,
+      "ended_epoch": 1795924238.6321483,
+      "exit_code": 0
+    },
+    {
+      "phase": "training_CONST",
+      "shard": null,
+      "started_epoch": 1795924238.678627,
+      "ended_epoch": 1795925045.129713,
+      "exit_code": 0
+    },
+    {
+      "phase": "training_ADAPT",
+      "shard": null,
+      "started_epoch": 1795925045.1759505,
+      "ended_epoch": 1795925860.5055048,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_TAIL",
+      "shard": 0,
+      "started_epoch": 1795925860.633083,
+      "ended_epoch": 1795925915.6434238,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_TAIL",
+      "shard": 1,
+      "started_epoch": 1795925860.6335232,
+      "ended_epoch": 1795925915.6434317,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_CONST",
+      "shard": 0,
+      "started_epoch": 1795925915.6876826,
+      "ended_epoch": 1795925970.7032542,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_CONST",
+      "shard": 1,
+      "started_epoch": 1795925915.6881278,
+      "ended_epoch": 1795925970.703262,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_ADAPT",
+      "shard": 0,
+      "started_epoch": 1795925970.932667,
+      "ended_epoch": 1795926025.9438689,
+      "exit_code": 0
+    },
+    {
+      "phase": "readout_ADAPT",
+      "shard": 1,
+      "started_epoch": 1795925970.9331124,
+      "ended_epoch": 1795926025.9438775,
+      "exit_code": 0
+    },
+    {
+      "phase": "evaluation",
+      "shard": null,
+      "started_epoch": 1795926026.240059,
+      "ended_epoch": 1795927506.5312734,
+      "exit_code": 0
+    }
+  ],
+  "collection": {
+    "wall_s": 263.63359523564577,
+    "loading_s": 19.512104395776987,
+    "completed": 128,
+    "teacher_preparation_s": 8.542206160724163,
+    "feature_persistence_s": 10.150192752480507,
+    "serving": {
+      "serve_call_s": 201.0672350488603,
+      "buffer_persistence_s": 51.60401204973459,
+      "generation_validation_and_recording_s": 149.46322299912572,
+      "native_request_latency_s": 148.65433276072145
+    }
+  },
+  "qualification": {
+    "TAIL": {
+      "wall_s": 151.08878180012107,
+      "loading_s": 47.95010655745864,
+      "startup": {
+        "status": "completed",
+        "wall_s": 42.961251214146614,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      }
+    },
+    "CONST": {
+      "wall_s": 133.34087882936,
+      "loading_s": 43.810079108923674,
+      "startup": {
+        "status": "completed",
+        "wall_s": 33.47791840136051,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      }
+    },
+    "ADAPT": {
+      "wall_s": 133.4173286817968,
+      "loading_s": 44.056697867810726,
+      "startup": {
+        "status": "completed",
+        "wall_s": 33.102355133742094,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      }
+    }
+  },
+  "readouts": {
+    "parent": {
+      "work": {
+        "response_reads_attempted": 128,
+        "response_reads_completed": 128,
+        "draft_forwards_attempted": 128,
+        "draft_forwards_completed": 128,
+        "head_calls_attempted": 1024,
+        "head_calls_completed": 1024,
+        "blocks_completed": 8192,
+        "backwards": 0,
+        "optimizer_steps": 0,
+        "teacher_forwards": 0,
+        "feedback_generations": 0,
+        "serving_generations": 0
+      },
+      "wall_s_by_shard": [
+        49.45794129371643,
+        48.71072721481323
+      ],
+      "loading_s_by_shard": [
+        25.80444287881255,
+        25.632841743528843
+      ],
+      "parent_scoring_s": 1.3912778571248055,
+      "peak_allocated_bytes_by_shard": [
+        4833878016,
+        4866681344
+      ],
+      "peak_reserved_bytes_by_shard": [
+        5056233472,
+        5047844864
+      ]
+    },
+    "TAIL": {
+      "work": {
+        "response_reads_attempted": 128,
+        "response_reads_completed": 128,
+        "draft_forwards_attempted": 128,
+        "draft_forwards_completed": 128,
+        "head_calls_attempted": 1024,
+        "head_calls_completed": 1024,
+        "blocks_completed": 8192,
+        "backwards": 0,
+        "optimizer_steps": 0,
+        "teacher_forwards": 0,
+        "feedback_generations": 0,
+        "serving_generations": 0
+      },
+      "wall_s_by_shard": [
+        51.36857223510742,
+        50.73852729797363
+      ],
+      "loading_s_by_shard": [
+        30.204524382948875,
+        30.229774486273527
+      ],
+      "parent_scoring_s": 0,
+      "peak_allocated_bytes_by_shard": [
+        4819282944,
+        4851543552
+      ],
+      "peak_reserved_bytes_by_shard": [
+        5047844864,
+        5039456256
+      ]
+    },
+    "CONST": {
+      "work": {
+        "response_reads_attempted": 128,
+        "response_reads_completed": 128,
+        "draft_forwards_attempted": 128,
+        "draft_forwards_completed": 128,
+        "head_calls_attempted": 1024,
+        "head_calls_completed": 1024,
+        "blocks_completed": 8192,
+        "backwards": 0,
+        "optimizer_steps": 0,
+        "teacher_forwards": 0,
+        "feedback_generations": 0,
+        "serving_generations": 0
+      },
+      "wall_s_by_shard": [
+        50.07954955101013,
+        49.53934955596924
+      ],
+      "loading_s_by_shard": [
+        29.753840412944555,
+        29.631741870194674
+      ],
+      "parent_scoring_s": 0,
+      "peak_allocated_bytes_by_shard": [
+        4819282944,
+        4851543552
+      ],
+      "peak_reserved_bytes_by_shard": [
+        5047844864,
+        5039456256
+      ]
+    },
+    "ADAPT": {
+      "work": {
+        "response_reads_attempted": 128,
+        "response_reads_completed": 128,
+        "draft_forwards_attempted": 128,
+        "draft_forwards_completed": 128,
+        "head_calls_attempted": 1024,
+        "head_calls_completed": 1024,
+        "blocks_completed": 8192,
+        "backwards": 0,
+        "optimizer_steps": 0,
+        "teacher_forwards": 0,
+        "feedback_generations": 0,
+        "serving_generations": 0
+      },
+      "wall_s_by_shard": [
+        50.73886442184448,
+        50.34073066711426
+      ],
+      "loading_s_by_shard": [
+        29.753966704010963,
+        29.655410561710596
+      ],
+      "parent_scoring_s": 0,
+      "peak_allocated_bytes_by_shard": [
+        4819282944,
+        4851543552
+      ],
+      "peak_reserved_bytes_by_shard": [
+        5047844864,
+        5039456256
+      ]
+    }
+  },
+  "evaluation": {
+    "status": "completed",
+    "planned": 1188,
+    "attempted": 1188,
+    "returned": 1188,
+    "completed_valid": 1188,
+    "invalid": 0,
+    "pending": null,
+    "automatic_retry": false,
+    "unattempted": 0,
+    "unknown": 0,
+    "wall_s": 1462.4969402849674
+  },
+  "activations": [
+    {
+      "activation": 0,
+      "method": "TAIL",
+      "loading_s": 21.00737540051341,
+      "activation_s": 5.489423457533121
+    },
+    {
+      "activation": 1,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.280038803815842
+    },
+    {
+      "activation": 2,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.279028989374638
+    },
+    {
+      "activation": 3,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.271471731364727
+    },
+    {
+      "activation": 4,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.2225103713572025
+    },
+    {
+      "activation": 5,
+      "method": "TAIL",
+      "loading_s": 0.0,
+      "activation_s": 5.348165217787027
+    },
+    {
+      "activation": 6,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.355220552533865
+    },
+    {
+      "activation": 7,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.307164318859577
+    },
+    {
+      "activation": 8,
+      "method": "TAIL",
+      "loading_s": 0.0,
+      "activation_s": 5.283826507627964
+    },
+    {
+      "activation": 9,
+      "method": "TAIL",
+      "loading_s": 0.0,
+      "activation_s": 5.3154841884970665
+    },
+    {
+      "activation": 10,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.372791025787592
+    },
+    {
+      "activation": 11,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.196758218109608
+    },
+    {
+      "activation": 12,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.352824352681637
+    },
+    {
+      "activation": 13,
+      "method": "TAIL",
+      "loading_s": 0.0,
+      "activation_s": 5.283828761428595
+    },
+    {
+      "activation": 14,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.293694835156202
+    },
+    {
+      "activation": 15,
+      "method": "CONST",
+      "loading_s": 0.0,
+      "activation_s": 5.271947491914034
+    },
+    {
+      "activation": 16,
+      "method": "TAIL",
+      "loading_s": 0.0,
+      "activation_s": 5.3336839228868484
+    },
+    {
+      "activation": 17,
+      "method": "ADAPT",
+      "loading_s": 0.0,
+      "activation_s": 5.336419120430946
+    }
+  ],
+  "export_comparison_s": 54.749185770750046,
+  "note": "Phase wall, startup/loading and nested work costs overlap; do not sum them as disjoint timers"
+}

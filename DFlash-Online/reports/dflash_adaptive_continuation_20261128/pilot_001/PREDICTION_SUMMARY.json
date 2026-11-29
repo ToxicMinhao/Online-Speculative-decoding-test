@@ -1,0 +1,46 @@
+{
+  "status": "complete",
+  "eligible_rows": 2212,
+  "eligible_blocks": 884,
+  "eligible_responses": 127,
+  "metrics": {
+    "CONST": {
+      "log_loss": 0.6765403652306718,
+      "brier": 0.2417373571146007
+    },
+    "ADAPT": {
+      "log_loss": 0.5736535310493442,
+      "brier": 0.19549651552438083
+    }
+  },
+  "ADAPT_over_CONST": {
+    "log_loss": {
+      "value": 0.10288683418132756,
+      "ci95": [
+        0.06594109188523357,
+        0.13548323528046421
+      ],
+      "status": "descriptive_unadjusted"
+    },
+    "brier": {
+      "value": 0.04624084159021982,
+      "ci95": [
+        0.031249607763547467,
+        0.059685183186616655
+      ],
+      "status": "descriptive_unadjusted"
+    }
+  },
+  "forecast_check": {
+    "source": "Saved pre-training FP32 parent forecasts",
+    "saved_vs_cpu_max_abs_difference": 1.1920928955078125e-07,
+    "comparison_scope": "Numerical diagnostic only; retained native forecast values define prediction evaluation"
+  },
+  "bootstrap": {
+    "seed": 20261128,
+    "generator": "PCG64",
+    "draws": 2000,
+    "unit": "whole eligible response"
+  },
+  "scope": "Frozen historical native-CONTROL fit tested on new parent features and TAIL child labels; no refit or causal allocation-utility claim"
+}
