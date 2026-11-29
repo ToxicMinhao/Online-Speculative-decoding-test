@@ -1,0 +1,1733 @@
+{
+  "status": "passed",
+  "review_type": "Independent second final-package interpretation/privacy/consistency review",
+  "supersedes_for_current_publication": "FINAL_PUBLICATION_REVIEW.json; original review and script preserved",
+  "independence": "Separate reviewer; shared project context disclosed. Did not author this report builder or the five PR66 auditors. Authored unrelated Graduate refactor code.",
+  "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+  "actual_execution_commit": "6bfc2820bcdaeace26d4370a803dc8d3eaa9a77b",
+  "plan_binding": "0997159a261799b3ba99b31cda0f7f699aa7daaca307c1b503b64cf7deab94c4",
+  "checks": 383,
+  "blockers": [],
+  "reviewed_artifacts": {
+    "WITNESS.csv": {
+      "bytes": 773,
+      "sha256": "27c17cdac939cc6774405a8b8ce7d02cfecd0975694fc5f2e9e731eddcb49edc"
+    },
+    "COMPACT_EVENTS.csv": {
+      "bytes": 14231,
+      "sha256": "0b8280e767d33066af74dbb11207b6ca00baca9eee81ffde43e2d942802e72b0"
+    },
+    "ALL_REPEATS.csv": {
+      "bytes": 1281948,
+      "sha256": "ba76f9d0dc281b3dd354281064113da874606256e78d7aa397d71f10f5b1ca71"
+    },
+    "STATISTICAL_REVIEW.md": {
+      "bytes": 2634,
+      "sha256": "c7f81f389cf1337062a845fe536bfecbc66871a8dabdafd71566886d754c4b3c"
+    },
+    "REPEAT_TOTALS.csv": {
+      "bytes": 846,
+      "sha256": "a4539a5ce02f3d97c9fcd16daa86ac2e855b398a16c79e18e3ae2fca8a746272"
+    },
+    "PROVENANCE.json": {
+      "bytes": 11166,
+      "sha256": "0fd7cfbfd39cdd1053a095fd6014f5d9854a7a6449a1beec24097e2b2453eba0"
+    },
+    "RETIREMENT_SUMMARY.json": {
+      "bytes": 768,
+      "sha256": "9fb599c9b8c676c2f65c125811c9baa9c0756280f525cbda18e142f185f185ac"
+    },
+    "WARMUPS.csv": {
+      "bytes": 10089,
+      "sha256": "5d2f2709dac31335d4774f3d2b14fa0c241cf7964fa7ce10b1d3a33969735b92"
+    },
+    "STATISTICS_AUDIT.json": {
+      "bytes": 466,
+      "sha256": "e648d87f04ceb920ae4d89f40a18618426582249c8070d7c67fc10bb3e688eba"
+    },
+    "PER_REQUEST.csv": {
+      "bytes": 345924,
+      "sha256": "5cc460c7655061f63ba0175fb6f86dfa4c7318dacabd42bfb73df360b5b8f8c0"
+    },
+    "PHASE_PROCESSES.csv": {
+      "bytes": 1177,
+      "sha256": "0dd1d4063c643b7db5cfa996783dd04493bfbf3d4cb58a6d2c82b02564c13d3f"
+    },
+    "COSTS.json": {
+      "bytes": 4548,
+      "sha256": "56157484171ddd3ac826dc012b29a1391b35e11c67c3fa8ca3fba0193fbd8bd6"
+    },
+    "POSTFLIGHT_AUDIT.json": {
+      "bytes": 466,
+      "sha256": "e3ccb47d9a321a1507b86efd14aa585f49759133067a9c2f82c6f420f23b497a"
+    },
+    "CONTRASTS.csv": {
+      "bytes": 1902,
+      "sha256": "ef4caeeae59b192e2b054ca37b3766002cd21928f6e858690ce764281dc9859c"
+    },
+    "REPORT.md": {
+      "bytes": 11362,
+      "sha256": "22aaf4d398e77877b60779ed4bc385e897bd98a9226e0044fa49a39a55739f3f"
+    },
+    "WORK_AUDIT.json": {
+      "bytes": 460,
+      "sha256": "50d712b36d1fdf84501a9d103f8175225dbfad18e68d3f21d614ff16c3ee716c"
+    },
+    "EVENT_COSTS.csv": {
+      "bytes": 40800,
+      "sha256": "2aa402cd6539c18f663c2ea1fc10d21e8dfab0fab4819cc7e628713c1130d7bf"
+    },
+    "EVENT_TRAINING.csv": {
+      "bytes": 33078,
+      "sha256": "63dcd91d71fc9895439d8278b70b825994e65d30c14fa9b2995c4ace1af272f9"
+    },
+    "RESOURCE_AUDIT.json": {
+      "bytes": 464,
+      "sha256": "19a9b4c648ffc7e47e61c1ce76d2055d7021f8a634facbaf485985e9a4c77ec7"
+    },
+    "BUILD_STATUS.json": {
+      "bytes": 433,
+      "sha256": "ece49f2857228324f2e992f1c3ba43f9631bcaadd150d84ea3be3dd8f3c294d6"
+    },
+    "SOURCE_CHAIN.json": {
+      "bytes": 1448,
+      "sha256": "01b21b91aed95b063bef65dce3ef17b3381cf3f28171725237661a54445e1fe5"
+    },
+    "BOOTSTRAP.json": {
+      "bytes": 537,
+      "sha256": "5159f182d8ec99003841b409f3b8fef2b0e60fbc5eeb8a61d1c049f5ebd4c6e7"
+    },
+    "WORK_ACCOUNTING.json": {
+      "bytes": 2274,
+      "sha256": "8dd44ec42fdbb4679db54fb3774e2f39c102e6f3605caa9fb57bab751e55c728"
+    },
+    "SERVING_SUMMARY.json": {
+      "bytes": 15096,
+      "sha256": "93c32c267b1eedec3dfe0aa987e06cc966c5daf93cef3893f5dab38fda4d25de"
+    },
+    "SERVING_AUDIT.json": {
+      "bytes": 463,
+      "sha256": "5819ef207422d3689abdf954821cd648af7c543268dc38b0df20f4c35e93de6f"
+    },
+    "README.md": {
+      "bytes": 2497,
+      "sha256": "d98e8fec6bdc72ace43ce24b7eca3dbd47d1d4a8fe59f919c4b85727511cbb56"
+    },
+    "AUDIT_EXECUTION.md": {
+      "bytes": 4256,
+      "sha256": "2cc25a7c1cd2bc8373c33af8501dbfd70c423ef509acc60c538ee8292b3a99ac"
+    },
+    "AUDIT_SUMMARY_SERVING_STATISTICS.md": {
+      "bytes": 8721,
+      "sha256": "421c745bbd9531bf9f93fff121f2a735deb22fbccc4d767f2b45a5ad6e4e6fde"
+    },
+    "AUDIT_SUMMARY_WORK_RESOURCES.md": {
+      "bytes": 11147,
+      "sha256": "c0f91e50e0002e5094762f46d7df61d2c87cad023d6cc9c4e661cefdaeb33451"
+    },
+    "EVENT_PHYSICAL_WORK.csv": {
+      "bytes": 4992,
+      "sha256": "036c10d7771fe745b190cf2ce8e1718afebd8930f6119ff297cf331706830d9b"
+    },
+    "RECORDED_PHYSICAL_WORK.json": {
+      "bytes": 38479,
+      "sha256": "c3b855bddd5318f46334f75e97e0cffa40afa8a215c4a33559cddeba227138ba"
+    },
+    "PHYSICAL_WORK_PROVENANCE.json": {
+      "bytes": 638,
+      "sha256": "77457738d1da536ddf6aa2079eb6e83cee84241f06aaf64ef748d007458fc431"
+    },
+    "audit_details/AUDIT_WORK_PUBLIC.json": {
+      "bytes": 1979,
+      "sha256": "2002230bba433e332fc1a3a12a48aa3f0d5695f6bf5b3be287ef0bc5df088f3e"
+    },
+    "audit_details/PUBLICATION_STORAGE_CHECK.json": {
+      "bytes": 1336,
+      "sha256": "c60dc51840180994aea9dbd3dce5b054dfa3c7952c7d8611e0d09e50d023c18f"
+    },
+    "audit_details/AUDIT_RESOURCES_PUBLIC.json": {
+      "bytes": 2198,
+      "sha256": "36f6fa2a39355ef068c20a7e96fa3f2b46cfb6938dbc491668dbd2a801ffcf1f"
+    },
+    "audit_details/STATISTICS_AUDIT.json": {
+      "bytes": 6845,
+      "sha256": "9cd2fd903066eed0ef42c7608dfc9a42735107fb85809b7788eccc5b45d5428c"
+    },
+    "audit_details/SERVING_VALIDITY_AUDIT.json": {
+      "bytes": 1054,
+      "sha256": "cd205425be23338657a3a66b6ae70ac8f7591ec5b97ece30d7a05d01d024a28a"
+    },
+    "audit_details/POSTFLIGHT.json": {
+      "bytes": 6044,
+      "sha256": "668f29a8aeb7ff131ae8851cfd2e38398142d34a53b0b4c365f5dcf79eff5841"
+    },
+    "audit_details/AUDIT_WORK.json": {
+      "bytes": 6457,
+      "sha256": "9709cb68c6d0bb659168b4639d0bf3132f458750d4a95f025bfd065b16f43ec5"
+    }
+  },
+  "decision": {
+    "selected": "TAIL",
+    "practical_rule_met": true,
+    "degradation_bound_supported": true,
+    "speed_improvement_supported": false,
+    "observed_degradation_pct": -0.1867966372669172,
+    "upper_95_pct": 0.08923089468647945,
+    "equivalence_claim": false,
+    "call_superiority_claim": false
+  },
+  "cost_review": {
+    "extra_training_seconds": 2864.2579224333167,
+    "extra_training_percent": 8.622981696370855,
+    "request_saving_seconds": 1.979548409580957,
+    "cache_saving_seconds": 1.874993598709504,
+    "cache_share_of_observed_saving_percent": 94.71824935599399,
+    "same_input_intrinsic_overhead_claim": false
+  },
+  "privacy_scope": "Schema, private-path and exact-value scans of the actual generated package plus sanitized audit receipts and serving/statistics narrative. Private PLAN/raw inventories/model artifacts are not publication inputs. No claim of semantic de-identification beyond these checks.",
+  "publication_conditions": [
+    "Publish the generated public_002 files unchanged, with the inspected actual sanitized audit details, narratives and physical-work supplement.",
+    "Keep PLAN, PRIVATE_INPUTS inventories, PRIVATE_DETAILS, FINAL_TENSOR_INVENTORY, raw requests/tokens/features/states outside Git.",
+    "Review any subsequently added files separately; this receipt identifies only the inspected bytes."
+  ],
+  "limitations": [
+    "No new model execution, training or remote access.",
+    "No independent tensor numerical reconstruction or repeated raw-token audit here; those scopes rely on the separately identified passed audits.",
+    "No bootstrap rerun by this final reviewer; public totals and decision logic were independently reconciled with its passed audit."
+  ],
+  "new_model_work": 0,
+  "checks_detail": [
+    {
+      "check": "Published identity: SERVING_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: WORK_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: RESOURCE_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: POSTFLIGHT_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: COMPACT_EVENTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published identity: COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: SERVING_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Published identity: REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Published identity: STATISTICAL_REVIEW.md",
+      "passed": true
+    },
+    {
+      "check": "Completed build binds actual report",
+      "passed": true
+    },
+    {
+      "check": "Actual serving audit passed",
+      "passed": true
+    },
+    {
+      "check": "Actual serving audit binds scientific source and plan",
+      "passed": true
+    },
+    {
+      "check": "Actual serving audit matches published identity",
+      "passed": true
+    },
+    {
+      "check": "Actual statistics audit passed",
+      "passed": true
+    },
+    {
+      "check": "Actual statistics audit binds scientific source and plan",
+      "passed": true
+    },
+    {
+      "check": "Actual statistics audit matches published identity",
+      "passed": true
+    },
+    {
+      "check": "Actual work audit passed",
+      "passed": true
+    },
+    {
+      "check": "Actual work audit binds scientific source and plan",
+      "passed": true
+    },
+    {
+      "check": "Actual work audit matches published identity",
+      "passed": true
+    },
+    {
+      "check": "Actual resource audit passed",
+      "passed": true
+    },
+    {
+      "check": "Actual resource audit binds scientific source and plan",
+      "passed": true
+    },
+    {
+      "check": "Actual resource audit matches published identity",
+      "passed": true
+    },
+    {
+      "check": "Actual postflight audit passed",
+      "passed": true
+    },
+    {
+      "check": "Actual postflight audit binds scientific source and plan",
+      "passed": true
+    },
+    {
+      "check": "Actual postflight audit matches published identity",
+      "passed": true
+    },
+    {
+      "check": "Original and amended source chain disclosed without rewriting scientific binding",
+      "passed": true
+    },
+    {
+      "check": "Published request/repeat/warmup coverage",
+      "passed": true
+    },
+    {
+      "check": "Public ordinal coverage and order",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/verification_calls",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/output_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/committed_progress",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: BASE/cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/verification_calls",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/output_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/committed_progress",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: TAIL/cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/verification_calls",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/output_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/committed_progress",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: AREPO/cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/verification_calls",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/output_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/committed_progress",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "Public totals: F/cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "BASE events 1..58",
+      "passed": true
+    },
+    {
+      "check": "BASE full trajectory counts",
+      "passed": true
+    },
+    {
+      "check": "BASE every presentation has effective-component reconciliation",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: training_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: checkpoint_save_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: export_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: teacher_preparation_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: activation_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: compact_persistence_s",
+      "passed": true
+    },
+    {
+      "check": "BASE cost-table reconciliation: feedback_serve_call_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL events 1..58",
+      "passed": true
+    },
+    {
+      "check": "TAIL full trajectory counts",
+      "passed": true
+    },
+    {
+      "check": "TAIL every presentation has effective-component reconciliation",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: training_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: checkpoint_save_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: export_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: teacher_preparation_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: activation_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: compact_persistence_s",
+      "passed": true
+    },
+    {
+      "check": "TAIL cost-table reconciliation: feedback_serve_call_s",
+      "passed": true
+    },
+    {
+      "check": "Shared training witness has 72 forwards",
+      "passed": true
+    },
+    {
+      "check": "Witness decomposition",
+      "passed": true
+    },
+    {
+      "check": "Packaging failure distinct from model-work failure",
+      "passed": true
+    },
+    {
+      "check": "Only BASE event-one compaction timer reconstructed",
+      "passed": true
+    },
+    {
+      "check": "Recovered timer includes both failed and completed cleanup",
+      "passed": true
+    },
+    {
+      "check": "Three separate unrounded decisions",
+      "passed": true
+    },
+    {
+      "check": "Retention and degradation bound supported; faster serving unestablished",
+      "passed": true
+    },
+    {
+      "check": "Call improvement not demonstrated",
+      "passed": true
+    },
+    {
+      "check": "Wins, regressions, ties and gross changes preserved",
+      "passed": true
+    },
+    {
+      "check": "Cache accounting not presented as causal algorithm benefit",
+      "passed": true
+    },
+    {
+      "check": "Trajectory cost and nested-timer limits disclosed",
+      "passed": true
+    },
+    {
+      "check": "Training witness is not presented as held-out mechanism proof",
+      "passed": true
+    },
+    {
+      "check": "Original packaging failure and no repeated training disclosed",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: COMPACT_EVENTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: STATISTICAL_REVIEW.md",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: POSTFLIGHT_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: WORK_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: RESOURCE_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: BUILD_STATUS.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: SERVING_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Published bytes match public_002: SERVING_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Published builder is actual public_002 builder",
+      "passed": true
+    },
+    {
+      "check": "Prior review remains separately preserved",
+      "passed": true
+    },
+    {
+      "check": "Full sanitized audit unchanged: serving",
+      "passed": true
+    },
+    {
+      "check": "Full sanitized audit unchanged: statistics",
+      "passed": true
+    },
+    {
+      "check": "Full sanitized audit unchanged: work",
+      "passed": true
+    },
+    {
+      "check": "Full sanitized audit unchanged: resource",
+      "passed": true
+    },
+    {
+      "check": "Full sanitized audit unchanged: postflight",
+      "passed": true
+    },
+    {
+      "check": "Fresh publication storage receipt unchanged",
+      "passed": true
+    },
+    {
+      "check": "Fresh publication storage and idle-card evidence",
+      "passed": true
+    },
+    {
+      "check": "Physical-work 116-event coverage",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/1",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/2",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/3",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/4",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/5",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/6",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/7",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/8",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/9",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/10",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/11",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/12",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/13",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/14",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/15",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/16",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/17",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/18",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/19",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/20",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/21",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/22",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/23",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/24",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/25",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/26",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/27",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/28",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/29",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/30",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/31",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/32",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/33",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/34",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/35",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/36",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/37",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/38",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/39",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/40",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/41",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/42",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/43",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/44",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/45",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/46",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/47",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/48",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/49",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/50",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/51",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/52",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/53",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/54",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/55",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/56",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/57",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV BASE/58",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/1",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/2",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/3",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/4",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/5",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/6",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/7",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/8",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/9",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/10",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/11",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/12",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/13",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/14",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/15",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/16",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/17",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/18",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/19",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/20",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/21",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/22",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/23",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/24",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/25",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/26",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/27",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/28",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/29",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/30",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/31",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/32",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/33",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/34",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/35",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/36",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/37",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/38",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/39",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/40",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/41",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/42",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/43",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/44",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/45",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/46",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/47",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/48",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/49",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/50",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/51",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/52",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/53",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/54",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/55",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/56",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/57",
+      "passed": true
+    },
+    {
+      "check": "Physical-work JSON/CSV TAIL/58",
+      "passed": true
+    },
+    {
+      "check": "Physical-work totals BASE",
+      "passed": true
+    },
+    {
+      "check": "Physical-work totals TAIL",
+      "passed": true
+    },
+    {
+      "check": "Physical-work provenance binds extracted result",
+      "passed": true
+    },
+    {
+      "check": "Physical-work extractor identity",
+      "passed": true
+    },
+    {
+      "check": "Revised report limits instrumented physical-work claims",
+      "passed": true
+    },
+    {
+      "check": "Physical-work narrative avoids additive and exact-recomputation claims",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> EVENT_PHYSICAL_WORK.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> SERVING_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> WORK_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> RESOURCE_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> POSTFLIGHT_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> STATISTICAL_REVIEW.md",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: REPORT.md -> PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> SERVING_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> EVENT_PHYSICAL_WORK.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> AUDIT_SUMMARY_SERVING_STATISTICS.md",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> AUDIT_SUMMARY_WORK_RESOURCES.md",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> audit_details/",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: README.md -> AUDIT_EXECUTION.md",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: AUDIT_SUMMARY_SERVING_STATISTICS.md -> audit_details/SERVING_VALIDITY_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "Local citation target: AUDIT_SUMMARY_SERVING_STATISTICS.md -> audit_details/STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private columns: WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: WITNESS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private columns: COMPACT_EVENTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: COMPACT_EVENTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private columns: ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: ALL_REPEATS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: STATISTICAL_REVIEW.md",
+      "passed": true
+    },
+    {
+      "check": "No private columns: REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: REPEAT_TOTALS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: RETIREMENT_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "No private columns: WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: WARMUPS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private columns: PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: PER_REQUEST.csv",
+      "passed": true
+    },
+    {
+      "check": "No private columns: PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: PHASE_PROCESSES.csv",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: COSTS.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: POSTFLIGHT_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: POSTFLIGHT_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private columns: CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: CONTRASTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: WORK_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: WORK_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private columns: EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: EVENT_COSTS.csv",
+      "passed": true
+    },
+    {
+      "check": "No private columns: EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: EVENT_TRAINING.csv",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: RESOURCE_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: RESOURCE_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: BUILD_STATUS.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: BUILD_STATUS.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: SOURCE_CHAIN.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: BOOTSTRAP.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: WORK_ACCOUNTING.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: SERVING_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: SERVING_SUMMARY.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: SERVING_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: SERVING_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: README.md",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: AUDIT_EXECUTION.md",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: AUDIT_SUMMARY_SERVING_STATISTICS.md",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: AUDIT_SUMMARY_WORK_RESOURCES.md",
+      "passed": true
+    },
+    {
+      "check": "No private columns: EVENT_PHYSICAL_WORK.csv",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: EVENT_PHYSICAL_WORK.csv",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: RECORDED_PHYSICAL_WORK.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: RECORDED_PHYSICAL_WORK.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: PHYSICAL_WORK_PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: PHYSICAL_WORK_PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/AUDIT_WORK_PUBLIC.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/AUDIT_WORK_PUBLIC.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/PUBLICATION_STORAGE_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/PUBLICATION_STORAGE_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/AUDIT_RESOURCES_PUBLIC.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/AUDIT_RESOURCES_PUBLIC.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/STATISTICS_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/SERVING_VALIDITY_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/SERVING_VALIDITY_AUDIT.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/POSTFLIGHT.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/POSTFLIGHT.json",
+      "passed": true
+    },
+    {
+      "check": "No private data keys: audit_details/AUDIT_WORK.json",
+      "passed": true
+    },
+    {
+      "check": "No private paths or key material: audit_details/AUDIT_WORK.json",
+      "passed": true
+    },
+    {
+      "check": "No exact private panel IDs, prompt texts or serialized prompt tokens in inspected package",
+      "passed": true
+    }
+  ]
+}

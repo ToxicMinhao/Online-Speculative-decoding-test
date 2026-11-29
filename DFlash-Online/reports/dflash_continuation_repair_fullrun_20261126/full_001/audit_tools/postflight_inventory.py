@@ -31,7 +31,8 @@ AMENDMENT_FILES = [
     for name in ('compact.py','entry.py','launch.py','source_amendment.py')]
 
 LIMITS = dict(elapsed_s=259200, occupied_card_s=432000,
-              new_allocated_bytes=90_000_000_000, free_reserve_bytes=400_000_000_000)
+              new_allocated_bytes=90_000_000_000, free_reserve_bytes=400_000_000_000,
+              forecast_multiplier=1.25, forecast_fixed_s=3600)
 
 
 def digest(value):

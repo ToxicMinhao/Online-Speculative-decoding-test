@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "BASE": {
+      "training_s": 33216.56038814038,
+      "checkpoint_save_s": 1487.7149242907763,
+      "export_s": 971.8727184385061,
+      "update_call_s": 38338.95962153375,
+      "teacher_preparation_s": 518.8798618093133,
+      "feature_persistence_s": 631.666313432157,
+      "retirement_s": 4896.002839580178,
+      "compact_persistence_s": 109.45947043225169,
+      "activation_s": 274.17921639606357,
+      "feedback_serve_call_s": 12141.26876821369,
+      "feedback_buffer_persistence_s": 3295.276757322252,
+      "feedback_generation_validation_and_recording_s": 8845.992010891438,
+      "feedback_native_request_latency_s": 8785.945267949253,
+      "feedback_native_generate_s": 8014.886542454362,
+      "feedback_cache_maintenance_s": 6.179436806589365,
+      "failed_compaction_wall_s": 0.865856409072876,
+      "recovery_compaction_wall_s": 0.5038514137268066,
+      "worker_wall_s": 58404.970306720585,
+      "backend_loading_s": 39.01438007503748,
+      "disposable_startup_wall_s": 59.78389200568199,
+      "disposable_startup_attempts": 2,
+      "disposable_startup_failed_attempts": 0,
+      "trainer_construction_only_s": null,
+      "max_training_allocated_bytes": 20742979072,
+      "max_training_reserved_bytes": 27783069696
+    },
+    "TAIL": {
+      "training_s": 36080.8183105737,
+      "checkpoint_save_s": 1443.116717144847,
+      "export_s": 831.2573355548084,
+      "update_call_s": 40865.14134487882,
+      "teacher_preparation_s": 502.83638210594654,
+      "feature_persistence_s": 616.9116757325828,
+      "retirement_s": 4868.73160059005,
+      "compact_persistence_s": 108.54892438650131,
+      "activation_s": 235.63149367272854,
+      "feedback_serve_call_s": 11970.173521868885,
+      "feedback_buffer_persistence_s": 3205.1218853592873,
+      "feedback_generation_validation_and_recording_s": 8765.051636509597,
+      "feedback_native_request_latency_s": 8709.236553490162,
+      "feedback_native_generate_s": 7968.654808655381,
+      "feedback_cache_maintenance_s": 4.052264057099819,
+      "failed_compaction_wall_s": 0.0,
+      "recovery_compaction_wall_s": 0.0,
+      "worker_wall_s": 60590.53059716523,
+      "backend_loading_s": 21.006813511252403,
+      "disposable_startup_wall_s": 19.105448991060257,
+      "disposable_startup_attempts": 1,
+      "disposable_startup_failed_attempts": 0,
+      "trainer_construction_only_s": null,
+      "max_training_allocated_bytes": 20742995456,
+      "max_training_reserved_bytes": 23056089088
+    }
+  },
+  "tail_versus_base": {
+    "worker_wall_s": {
+      "tail_minus_base_s": 2185.5602904446423,
+      "tail_degradation_pct": 3.7420792767583144
+    },
+    "training_s": {
+      "tail_minus_base_s": 2864.2579224333167,
+      "tail_degradation_pct": 8.622981696370857
+    },
+    "update_call_s": {
+      "tail_minus_base_s": 2526.181723345071,
+      "tail_degradation_pct": 6.589072182141842
+    },
+    "feedback_serve_call_s": {
+      "tail_minus_base_s": -171.09524634480476,
+      "tail_degradation_pct": -1.409204009985665
+    },
+    "teacher_preparation_s": {
+      "tail_minus_base_s": -16.043479703366756,
+      "tail_degradation_pct": -3.0919449537748056
+    }
+  },
+  "comparison_scope": "Fresh complete trajectories with own evolving feedback; not a same-input isolated overhead estimate",
+  "final_serving": {
+    "loading_s": 19.756799191236496,
+    "canonical_activation_s": 4.334291748702526,
+    "activation_s": 195.00322569534183,
+    "canonical_request_latency_s": 1183.6703804917634,
+    "canonical_native_generate_s": 1175.1465203650296,
+    "canonical_cache_maintenance_s": 0.6490103118121624,
+    "warmup_request_latency_s": 132.50056405365467,
+    "scored_request_latency_s": 13164.233533091843,
+    "resume_warmup_request_latency_s": 0,
+    "actual_scoring_phase_activations": 48,
+    "actual_canonical_activations": 1,
+    "canonical_generations": 1024,
+    "resume_warmup_generations": 0,
+    "retry_cost_scope": "Any additional activation/warmup is charged separately; planned slots are never repeated"
+  },
+  "elapsed_s": 135714.134660244,
+  "occupied_card_s": 253955.05262875557,
+  "witness_wall_s": 7.278820924460888,
+  "capture_only_overhead_s": null,
+  "capture_scope": "Included in feedback serving; no isolated capture-only timing was recorded",
+  "timer_scope": "Nested timers, not an additive decomposition; recovered compact timers include failed and CPU repair work",
+  "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+  "actual_execution_commit": "6bfc2820bcdaeace26d4370a803dc8d3eaa9a77b"
+}

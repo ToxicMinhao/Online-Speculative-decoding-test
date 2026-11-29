@@ -22,6 +22,11 @@ def put(path, data):
 
 
 class PostflightTests(unittest.TestCase):
+    def test_sealed_production_limits_include_forecast_policy(self):
+        self.assertEqual(m.LIMITS, dict(elapsed_s=259200, occupied_card_s=432000,
+            new_allocated_bytes=90_000_000_000, free_reserve_bytes=400_000_000_000,
+            forecast_multiplier=1.25, forecast_fixed_s=3600))
+
     def setUp(self):
         self.temporary=tempfile.TemporaryDirectory()
         self.root=Path(self.temporary.name)

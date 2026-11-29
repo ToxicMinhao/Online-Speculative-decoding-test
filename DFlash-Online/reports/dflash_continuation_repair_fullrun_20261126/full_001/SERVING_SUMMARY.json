@@ -1,0 +1,527 @@
+{
+  "requests": 1024,
+  "totals": {
+    "BASE": {
+      "request_latency_s": 1059.7344997984667,
+      "native_generate_s": 1024.6880185951788,
+      "cache_maintenance_s": 6.823606653759877,
+      "output_tokens": 433642.0,
+      "verification_calls": 59061.0,
+      "accepted_draft_tokens": 374548.0,
+      "native_accepted_draft_tokens": 373557.0,
+      "committed_progress": 432618.0,
+      "native_accepted_per_call": 6.324935236450449,
+      "stop_clipped_accepted_per_call": 6.341714498569276,
+      "committed_per_call": 7.324935236450449,
+      "tokens_per_s": 409.19871919095505,
+      "repeat_totals": {
+        "request_latency_s": [
+          1052.0449127666652,
+          1075.2981269098818,
+          1051.8604597188532
+        ],
+        "native_generate_s": [
+          1023.4035514593124,
+          1027.4326841570437,
+          1023.2278201691806
+        ],
+        "cache_maintenance_s": [
+          0.4417239837348461,
+          19.585044749081135,
+          0.44405122846364975
+        ]
+      },
+      "termination_counts": {
+        "eos": 1017,
+        "length": 7
+      },
+      "output_length": {
+        "min": 87,
+        "max": 2048,
+        "mean": 423.478515625,
+        "median": 376.0
+      }
+    },
+    "TAIL": {
+      "request_latency_s": 1057.7549513888857,
+      "native_generate_s": 1024.48023168991,
+      "cache_maintenance_s": 4.948613055050373,
+      "output_tokens": 433642.0,
+      "verification_calls": 59041.0,
+      "accepted_draft_tokens": 374568.0,
+      "native_accepted_draft_tokens": 373577.0,
+      "committed_progress": 432618.0,
+      "native_accepted_per_call": 6.3274165410477465,
+      "stop_clipped_accepted_per_call": 6.3442014871021835,
+      "committed_per_call": 7.3274165410477465,
+      "tokens_per_s": 409.9645191266712,
+      "repeat_totals": {
+        "request_latency_s": [
+          1052.097905818373,
+          1069.4184909909964,
+          1051.7484573572874
+        ],
+        "native_generate_s": [
+          1023.3767860941589,
+          1027.090772856027,
+          1022.9731361195445
+        ],
+        "cache_maintenance_s": [
+          0.4477319195866585,
+          13.957803670316935,
+          0.44030357524752617
+        ]
+      },
+      "termination_counts": {
+        "eos": 1017,
+        "length": 7
+      },
+      "output_length": {
+        "min": 87,
+        "max": 2048,
+        "mean": 423.478515625,
+        "median": 376.0
+      }
+    },
+    "AREPO": {
+      "request_latency_s": 1061.6829634731016,
+      "native_generate_s": 1030.3003327349822,
+      "cache_maintenance_s": 2.986757642279069,
+      "output_tokens": 433642.0,
+      "verification_calls": 59472.0,
+      "accepted_draft_tokens": 374107.0,
+      "native_accepted_draft_tokens": 373146.0,
+      "committed_progress": 432618.0,
+      "native_accepted_per_call": 6.2743139628732845,
+      "stop_clipped_accepted_per_call": 6.290472827549099,
+      "committed_per_call": 7.2743139628732845,
+      "tokens_per_s": 408.44773338117767,
+      "repeat_totals": {
+        "request_latency_s": [
+          1059.1321504116058,
+          1066.4664745405316,
+          1059.450265467167
+        ],
+        "native_generate_s": [
+          1030.3165137954056,
+          1030.0160379596055,
+          1030.5684464499354
+        ],
+        "cache_maintenance_s": [
+          0.44951433688402176,
+          8.063472755253315,
+          0.44728583469986916
+        ]
+      },
+      "termination_counts": {
+        "eos": 1017,
+        "length": 7
+      },
+      "output_length": {
+        "min": 87,
+        "max": 2048,
+        "mean": 423.478515625,
+        "median": 376.0
+      }
+    },
+    "F": {
+      "request_latency_s": 1208.9054297034938,
+      "native_generate_s": 1172.2844724295041,
+      "cache_maintenance_s": 3.923030624787013,
+      "output_tokens": 433642.0,
+      "verification_calls": 68001.0,
+      "accepted_draft_tokens": 365586.0,
+      "native_accepted_draft_tokens": 364617.0,
+      "committed_progress": 432618.0,
+      "native_accepted_per_call": 5.361935853884502,
+      "stop_clipped_accepted_per_call": 5.37618564432876,
+      "committed_per_call": 6.361935853884502,
+      "tokens_per_s": 358.7063051791889,
+      "repeat_totals": {
+        "request_latency_s": [
+          1204.5821117982268,
+          1215.4269889891148,
+          1206.7071883231401
+        ],
+        "native_generate_s": [
+          1171.4755657166243,
+          1171.858548823744,
+          1173.5193027481437
+        ],
+        "cache_maintenance_s": [
+          0.44992971792817116,
+          10.864834010601044,
+          0.45432814583182335
+        ]
+      },
+      "termination_counts": {
+        "eos": 1017,
+        "length": 7
+      },
+      "output_length": {
+        "min": 87,
+        "max": 2048,
+        "mean": 423.478515625,
+        "median": 376.0
+      }
+    }
+  },
+  "contrasts": {
+    "TAIL_vs_BASE": {
+      "candidate": "TAIL",
+      "baseline": "BASE",
+      "request_latency_s_degradation_pct": {
+        "value": -0.1867966372669172,
+        "ci95": [
+          -0.4660499275068816,
+          0.08923089468647945
+        ],
+        "status": "prespecified_primary"
+      },
+      "request_latency_s_request_outcomes": {
+        "wins": 520,
+        "regressions": 504,
+        "ties": 0
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.020278065274326185,
+        "ci95": [
+          -0.2795061209384528,
+          0.24269052206768332
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_request_outcomes": {
+        "wins": 501,
+        "regressions": 523,
+        "ties": 0
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -27.47804341383546,
+        "ci95": [
+          -40.5863520760375,
+          -12.08236217475381
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_request_outcomes": {
+        "wins": 549,
+        "regressions": 475,
+        "ties": 0
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.03386329388259668,
+        "ci95": [
+          -0.2154139196327914,
+          0.28205910246054566
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 372,
+      "regressions": 388,
+      "ties": 264,
+      "gross_calls_saved": 763,
+      "gross_calls_added": 743,
+      "net_calls_saved": 20
+    },
+    "BASE_vs_AREPO": {
+      "candidate": "BASE",
+      "baseline": "AREPO",
+      "request_latency_s_degradation_pct": {
+        "value": -0.18352594340036443,
+        "ci95": [
+          -0.649522603411122,
+          0.39007454706156897
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "request_latency_s_request_outcomes": {
+        "wins": 534,
+        "regressions": 490,
+        "ties": 0
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.544726033903653,
+        "ci95": [
+          -0.9974216679977821,
+          0.015424553129647385
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_request_outcomes": {
+        "wins": 567,
+        "regressions": 457,
+        "ties": 0
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 128.4620136956633,
+        "ci95": [
+          76.82042621374117,
+          201.45407173449865
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_request_outcomes": {
+        "wins": 442,
+        "regressions": 582,
+        "ties": 0
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.6910815173526985,
+        "ci95": [
+          0.1523080111836922,
+          1.1292881357789903
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 488,
+      "regressions": 370,
+      "ties": 166,
+      "gross_calls_saved": 1391,
+      "gross_calls_added": 980,
+      "net_calls_saved": 411
+    },
+    "TAIL_vs_AREPO": {
+      "candidate": "TAIL",
+      "baseline": "AREPO",
+      "request_latency_s_degradation_pct": {
+        "value": -0.36997976037649316,
+        "ci95": [
+          -0.7940350409417118,
+          0.11358046503003015
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "request_latency_s_request_outcomes": {
+        "wins": 554,
+        "regressions": 470,
+        "ties": 0
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.564893639277253,
+        "ci95": [
+          -0.9885116804135641,
+          -0.07782744845150545
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_request_outcomes": {
+        "wins": 575,
+        "regressions": 449,
+        "ties": 0
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 65.68512238824624,
+        "ci95": [
+          27.712241463129423,
+          118.64286969865772
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_request_outcomes": {
+        "wins": 481,
+        "regressions": 543,
+        "ties": 0
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.7247107882701109,
+        "ci95": [
+          0.2571981364498452,
+          1.1366003971764589
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 507,
+      "regressions": 365,
+      "ties": 152,
+      "gross_calls_saved": 1422,
+      "gross_calls_added": 991,
+      "net_calls_saved": 431
+    },
+    "BASE_vs_F": {
+      "candidate": "BASE",
+      "baseline": "F",
+      "request_latency_s_degradation_pct": {
+        "value": -12.339338234390596,
+        "ci95": [
+          -13.120780465611467,
+          -11.471212628564782
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "request_latency_s_request_outcomes": {
+        "wins": 969,
+        "regressions": 55,
+        "ties": 0
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -12.59049806643251,
+        "ci95": [
+          -13.37438190691865,
+          -11.725424947879063
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_request_outcomes": {
+        "wins": 978,
+        "regressions": 46,
+        "ties": 0
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 73.93712428972793,
+        "ci95": [
+          36.26276626161624,
+          125.2041170462705
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_request_outcomes": {
+        "wins": 465,
+        "regressions": 559,
+        "ties": 0
+      },
+      "verification_call_reduction_pct": {
+        "value": 13.14686548727224,
+        "ci95": [
+          12.288665223988733,
+          13.94488509046352
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 966,
+      "regressions": 35,
+      "ties": 23,
+      "gross_calls_saved": 9162,
+      "gross_calls_added": 222,
+      "net_calls_saved": 8940
+    },
+    "TAIL_vs_F": {
+      "candidate": "TAIL",
+      "baseline": "F",
+      "request_latency_s_degradation_pct": {
+        "value": -12.503085402774683,
+        "ci95": [
+          -13.262551489584418,
+          -11.687664251998395
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "request_latency_s_request_outcomes": {
+        "wins": 964,
+        "regressions": 60,
+        "ties": 0
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -12.608223022290566,
+        "ci95": [
+          -13.36353276694855,
+          -11.797251176926562
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_request_outcomes": {
+        "wins": 970,
+        "regressions": 54,
+        "ties": 0
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 26.142605764619553,
+        "ci95": [
+          -2.3228869487163615,
+          64.78255705554623
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_request_outcomes": {
+        "wins": 548,
+        "regressions": 476,
+        "ties": 0
+      },
+      "verification_call_reduction_pct": {
+        "value": 13.176276819458533,
+        "ci95": [
+          12.371512832928824,
+          13.941556834080641
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 964,
+      "regressions": 38,
+      "ties": 22,
+      "gross_calls_saved": 9198,
+      "gross_calls_added": 238,
+      "net_calls_saved": 8960
+    }
+  },
+  "generation_accounting": {
+    "returned": 12384,
+    "valid": 12384,
+    "scored": 12288,
+    "warmups": 96,
+    "planned_activations": 48
+  },
+  "sign_convention": "Positive timing degradation is slower; positive call reduction is fewer calls",
+  "serving_costs": {
+    "loading_s": 19.756799191236496,
+    "canonical_activation_s": 4.334291748702526,
+    "activation_s": 195.00322569534183,
+    "canonical_request_latency_s": 1183.6703804917634,
+    "canonical_native_generate_s": 1175.1465203650296,
+    "canonical_cache_maintenance_s": 0.6490103118121624,
+    "warmup_request_latency_s": 132.50056405365467,
+    "scored_request_latency_s": 13164.233533091843,
+    "resume_warmup_request_latency_s": 0,
+    "actual_scoring_phase_activations": 48,
+    "actual_canonical_activations": 1,
+    "canonical_generations": 1024,
+    "resume_warmup_generations": 0,
+    "retry_cost_scope": "Any additional activation/warmup is charged separately; planned slots are never repeated"
+  },
+  "identical_native_trajectories": false,
+  "decision": {
+    "status": "completed",
+    "selected": "TAIL",
+    "practical_rule_met": true,
+    "degradation_bound_supported": true,
+    "speed_improvement_supported": false,
+    "observed_degradation_pct": -0.1867966372669172,
+    "ci95": [
+      -0.4660499275068816,
+      0.08923089468647945
+    ],
+    "threshold_pct": 0.1,
+    "identical_serving_weights": false,
+    "identical_native_trajectories": false,
+    "mechanism_benefit_established": null,
+    "interpretation": "Apply the separate observed, bound and speed criteria",
+    "call_count_is_adoption_gate": false,
+    "automatic_followup": false
+  },
+  "parameter_identities": {
+    "BASE": {
+      "sha256": "1395c8da68e2c355e332903994d0a52d98a839c0bb4546e4fc4aa109b443bf73",
+      "tensors": 58,
+      "elements": 1048626432,
+      "representation": "sorted names/shapes/dtypes/native tensor bytes; header metadata excluded"
+    },
+    "TAIL": {
+      "sha256": "9f14ce3e6aa795f218e79d2bbc01eb455838fdcc789069fb1439d89a070963ab",
+      "tensors": 58,
+      "elements": 1048626432,
+      "representation": "sorted names/shapes/dtypes/native tensor bytes; header metadata excluded"
+    },
+    "F": {
+      "sha256": "14e812236d742efaafba5825dd2159c9ba10bf4895657873459af06caae32fa5",
+      "tensors": 58,
+      "elements": 1048626432,
+      "representation": "sorted names/shapes/dtypes/native tensor bytes; header metadata excluded"
+    },
+    "AREPO": {
+      "sha256": "1659aa492a7ddd85bc5855a4074299bda8044381082eebf33a0f4aed74e9bc2e",
+      "tensors": 58,
+      "elements": 1048626432,
+      "representation": "sorted names/shapes/dtypes/native tensor bytes; header metadata excluded"
+    }
+  },
+  "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff"
+}

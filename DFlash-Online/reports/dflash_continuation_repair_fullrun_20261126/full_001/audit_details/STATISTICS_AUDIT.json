@@ -1,0 +1,242 @@
+{
+  "status": "passed",
+  "plan_binding": "0997159a261799b3ba99b31cda0f7f699aa7daaca307c1b503b64cf7deab94c4",
+  "execution_commit": "ef792694a52395a6c13ea5dabcf7ae64dd1d04ff",
+  "scope": "Independent arithmetic only; canonical/native validity and live endpoint identities require companion audits",
+  "independence": "Standard-library/NumPy reducer without production analysis imports; shared context and earlier serving implementation authorship disclosed",
+  "new_model_work": 0,
+  "requests": 1024,
+  "draw_sha256": "cfd4aa9aa5032ed499fb8c411f7d67b64a4b0f881ff74146d72423e337b5191e",
+  "contrasts": {
+    "TAIL_vs_BASE": {
+      "request_latency_s_degradation_pct": {
+        "value": -0.1867966372669394,
+        "ci95": [
+          -0.4660499275068816,
+          0.08923089468647945
+        ]
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.02027806527430398,
+        "ci95": [
+          -0.2795061209384528,
+          0.24269052206768332
+        ]
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -27.47804341383546,
+        "ci95": [
+          -40.5863520760375,
+          -12.08236217475381
+        ]
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.03386329388259668,
+        "ci95": [
+          -0.2154139196327914,
+          0.28205910246054566
+        ]
+      },
+      "wins": 372,
+      "regressions": 388,
+      "ties": 264,
+      "gross_calls_saved": 763,
+      "gross_calls_added": 743,
+      "net_calls_saved": 20
+    },
+    "BASE_vs_AREPO": {
+      "request_latency_s_degradation_pct": {
+        "value": -0.18352594340034223,
+        "ci95": [
+          -0.649522603411122,
+          0.39007454706156897
+        ]
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.544726033903653,
+        "ci95": [
+          -0.9974216679977821,
+          0.015424553129647385
+        ]
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 128.46201369566336,
+        "ci95": [
+          76.82042621374117,
+          201.45407173449865
+        ]
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.6910815173526985,
+        "ci95": [
+          0.1523080111836922,
+          1.1292881357789903
+        ]
+      },
+      "wins": 488,
+      "regressions": 370,
+      "ties": 166,
+      "gross_calls_saved": 1391,
+      "gross_calls_added": 980,
+      "net_calls_saved": 411
+    },
+    "TAIL_vs_AREPO": {
+      "request_latency_s_degradation_pct": {
+        "value": -0.36997976037649316,
+        "ci95": [
+          -0.7940350409417118,
+          0.11358046503003015
+        ]
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.5648936392772308,
+        "ci95": [
+          -0.9885116804135641,
+          -0.07782744845150545
+        ]
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 65.68512238824627,
+        "ci95": [
+          27.712241463129423,
+          118.64286969865772
+        ]
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.7247107882701109,
+        "ci95": [
+          0.2571981364498452,
+          1.1366003971764589
+        ]
+      },
+      "wins": 507,
+      "regressions": 365,
+      "ties": 152,
+      "gross_calls_saved": 1422,
+      "gross_calls_added": 991,
+      "net_calls_saved": 431
+    },
+    "BASE_vs_F": {
+      "request_latency_s_degradation_pct": {
+        "value": -12.339338234390596,
+        "ci95": [
+          -13.120780465611467,
+          -11.471212628564782
+        ]
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -12.590498066432499,
+        "ci95": [
+          -13.37438190691865,
+          -11.725424947879063
+        ]
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 73.93712428972796,
+        "ci95": [
+          36.26276626161624,
+          125.2041170462705
+        ]
+      },
+      "verification_call_reduction_pct": {
+        "value": 13.14686548727224,
+        "ci95": [
+          12.288665223988733,
+          13.94488509046352
+        ]
+      },
+      "wins": 966,
+      "regressions": 35,
+      "ties": 23,
+      "gross_calls_saved": 9162,
+      "gross_calls_added": 222,
+      "net_calls_saved": 8940
+    },
+    "TAIL_vs_F": {
+      "request_latency_s_degradation_pct": {
+        "value": -12.503085402774705,
+        "ci95": [
+          -13.262551489584418,
+          -11.687664251998395
+        ]
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -12.60822302229052,
+        "ci95": [
+          -13.36353276694855,
+          -11.797251176926562
+        ]
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": 26.142605764619574,
+        "ci95": [
+          -2.3228869487163615,
+          64.78255705554623
+        ]
+      },
+      "verification_call_reduction_pct": {
+        "value": 13.176276819458533,
+        "ci95": [
+          12.371512832928824,
+          13.941556834080641
+        ]
+      },
+      "wins": 964,
+      "regressions": 38,
+      "ties": 22,
+      "gross_calls_saved": 9198,
+      "gross_calls_added": 238,
+      "net_calls_saved": 8960
+    }
+  },
+  "totals": {
+    "BASE": {
+      "request_latency_s": 1059.7344997984667,
+      "native_generate_s": 1024.6880185951788,
+      "cache_maintenance_s": 6.823606653759877,
+      "output_tokens": 433642.0,
+      "verification_calls": 59061.0,
+      "accepted_draft_tokens": 374548.0,
+      "native_accepted_draft_tokens": 373557.0,
+      "committed_progress": 432618.0
+    },
+    "TAIL": {
+      "request_latency_s": 1057.7549513888855,
+      "native_generate_s": 1024.4802316899102,
+      "cache_maintenance_s": 4.948613055050373,
+      "output_tokens": 433642.0,
+      "verification_calls": 59041.0,
+      "accepted_draft_tokens": 374568.0,
+      "native_accepted_draft_tokens": 373577.0,
+      "committed_progress": 432618.0
+    },
+    "AREPO": {
+      "request_latency_s": 1061.6829634731014,
+      "native_generate_s": 1030.3003327349822,
+      "cache_maintenance_s": 2.9867576422790685,
+      "output_tokens": 433642.0,
+      "verification_calls": 59472.0,
+      "accepted_draft_tokens": 374107.0,
+      "native_accepted_draft_tokens": 373146.0,
+      "committed_progress": 432618.0
+    },
+    "F": {
+      "request_latency_s": 1208.9054297034938,
+      "native_generate_s": 1172.284472429504,
+      "cache_maintenance_s": 3.9230306247870126,
+      "output_tokens": 433642.0,
+      "verification_calls": 68001.0,
+      "accepted_draft_tokens": 365586.0,
+      "native_accepted_draft_tokens": 364617.0,
+      "committed_progress": 432618.0
+    }
+  },
+  "decision": {
+    "selected": "TAIL",
+    "practical_rule_met": true,
+    "degradation_bound_supported": true,
+    "speed_improvement_supported": false
+  },
+  "checks": 128,
+  "input_manifest_digest": "d0517298b0a642de5964b5009782b77c566b5c0b758aa790ec9c0334aea9bccc"
+}
