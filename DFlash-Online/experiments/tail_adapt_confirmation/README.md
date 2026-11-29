@@ -22,28 +22,21 @@ Its full input paths and invocation are retained alongside the sealed plan.
 
 ```bash
 source /data/sources/minhao/EAGLE_SPEC/setup/a800/a800_env.sh || exit 1
-cd /data/sources/minhao/tail_adapt_confirmation_source_20261128_001/DFlash-Online || exit 1
+CONFIRM_OPS=/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation
 CONFIRM_RUN=/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001
-CONFIRM_PYTHON=/data/conda_envs/minhao/dflash_specforge_20261022/bin/python
-export PYTHONPATH="$PWD:$PWD/training:$PWD/inference"
 
-# CPU preparation: the script retains all exact input/receipt arguments.
-bash /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation/prepare_remote.sh \
-  "$(git rev-parse HEAD)"
+# CPU preparation; the approved script contains the exact source/data arguments.
+# This source is a verified Git archive, so the execution commit comes from SOURCE.json.
+bash "$CONFIRM_OPS/prepare_remote.sh" 2c32c1b159d70cb20693afbf2c1bca28314db48a
 
-# Start once; both arms and final evaluation follow the sealed plan.
-$CONFIRM_PYTHON -u -m experiments.tail_adapt_confirmation.launch \
-  --plan "$CONFIRM_RUN/sealed/PLAN.json"
+# Run and resume scripts activate the pinned environment, compiler and source paths.
+bash "$CONFIRM_OPS/run_remote.sh"
+bash "$CONFIRM_OPS/run_remote.sh" --resume
 
-# Resume from an explicitly reconciled complete boundary, preserving the clock.
-$CONFIRM_PYTHON -u -m experiments.tail_adapt_confirmation.launch \
-  --plan "$CONFIRM_RUN/sealed/PLAN.json" --resume
-
-# CPU-only reduction after successful completion; automatically run by launch.
-CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
-  $CONFIRM_PYTHON -m experiments.tail_adapt_confirmation.report \
-  --plan "$CONFIRM_RUN/sealed/PLAN.json"
+# Report reduction runs automatically after both trajectories and evaluation finish.
+# Its Python module also supports --plan and --output for a CPU-only reduction.
 ```
+
 
 An interrupted in-flight update is not an implicitly valid recovery. Preserve
 its evidence and reconcile the latest complete boundary before using `--resume`.
