@@ -1,0 +1,74 @@
+{
+  "execution_commit": "fa7f4da5bb70c4f6a7b5f732f0d447214255bfee",
+  "base_commit": "e8bd6a434f25d3e5464891903972fd720f1947c9",
+  "binding": "38a075e73093175aece42c8177ef853409d58c3e35c033034ff63f6bd303e76d",
+  "root": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001",
+  "source_root": "/data/sources/minhao/adaptive_continuation_source_20261128_001/DFlash-Online",
+  "parent_recovery": "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/arms/CONTROL/trainer/training_state.pt",
+  "parent_recovery_identity": {
+    "bytes": 6301108315,
+    "sha256": "3f3e5075926e3f08c06958c7ab77eb0eb9bf9af2cd5b8ea2cb77aeab70750ddd"
+  },
+  "parent_export": "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/arms/CONTROL/trainer/events/event_002/export",
+  "parent_export_identity": {
+    "bytes": 2097259104,
+    "sha256": "b675b559c0fe2f7db4251a585a53740c7ea66868137cdf3be432c5cb6e634cc6"
+  },
+  "parent_plan": "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/sealed/PLAN.json",
+  "configs": {
+    "TAIL": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/TAIL.yaml",
+    "CONST": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/CONST.yaml",
+    "ADAPT": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/ADAPT.yaml"
+  },
+  "feedback_inputs": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/FEEDBACK_INPUTS.json",
+  "evaluation_inputs": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/EVALUATION_INPUTS.json",
+  "historical_records": "/data/sources/minhao/runs/dflash_continuation_value_diagnostic_20261126/diagnostic_001",
+  "discount_model": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/DISCOUNT_MODEL.json",
+  "training_gpu": "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1",
+  "serving_gpu": "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+  "budgets": {
+    "feedback_generations": 128,
+    "teacher_preparations": 128,
+    "training_presentations": 768,
+    "training_adam": 384,
+    "qualification_adam": 3,
+    "qualification_presentations": 6,
+    "readout_response_forwards_max": 512,
+    "scored_generations": 1152,
+    "warmup_generations": 36,
+    "activations": 18
+  },
+  "bootstrap_seed": 20261128,
+  "execution_command": "python -m experiments.adaptive_continuation_pilot.launch --plan /data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/PLAN.json",
+  "cpu_analysis_command": "python -m experiments.adaptive_continuation_pilot.finish --plan /data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/PLAN.json --output /data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/report",
+  "python": "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+  "environment_helper": "/data/sources/minhao/EAGLE_SPEC/setup/a800/a800_env.sh",
+  "restored_state": {
+    "updates": 256,
+    "presentations": 512,
+    "completed_events": 2,
+    "same_complete_parent_for_all_arms": true
+  },
+  "final_state": {
+    "updates": 384,
+    "presentations": 768,
+    "completed_events": 3
+  },
+  "feedback_stream_ordinals": {
+    "first": 256,
+    "last": 383,
+    "count": 128,
+    "new_to_parent": true,
+    "globally_unused_project_data": false
+  },
+  "final_identity_receipt": "ENDPOINT_IDENTITIES.json",
+  "publication_change": {
+    "scientific_execution_unchanged": true,
+    "report_only_code_files": [
+      "experiments/adaptive_continuation_pilot/report.py",
+      "tests/test_adaptive_continuation_analysis.py"
+    ],
+    "details": "REPORT_ONLY_CORRECTION.json",
+    "publication_revision": "Resolve the Git commit containing this report; it is distinct from the execution commit"
+  }
+}

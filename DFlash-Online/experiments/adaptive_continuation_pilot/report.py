@@ -34,8 +34,8 @@ def public_startup(receipt):
             'work': {key: work[key] for key in ('attempts', 'completed', 'unknown')}}
 
 
-def training_tables(training):
-    """Consume each original response observation once, not accumulated rows."""
+def training_tables(training, *, response_ordinals=None):
+    """Use sealed response ordinals when publishing alongside fixed readouts."""
     costs, activity = {}, []
     for arm in METHODS:
         receipt = training[arm]
@@ -45,7 +45,14 @@ def training_tables(training):
                 'global_step', 'presentations', 'completed_event')})
         costs[arm]['startup'] = public_startup(receipt.get('startup'))
         records = receipt['training']['records']
-        ids = {record_id: ordinal for ordinal, record_id in enumerate(sorted({row['record_id'] for row in records}))}
+        record_ids = {row['record_id'] for row in records}
+        if response_ordinals is None:
+            ids = {record_id: ordinal for ordinal, record_id in enumerate(sorted(record_ids))}
+        else:
+            ids = response_ordinals
+            if (set(ids) != record_ids or len(set(ids.values())) != len(ids)
+                    or any(type(value) is not int or value < 0 for value in ids.values())):
+                raise ValueError('Sealed response ordinals must cover every training response exactly once')
         for ordinal, row in enumerate(records):
             observation = row['response_observation']
             if observation['record_id'] != row['record_id']:
@@ -98,7 +105,9 @@ def write_report(public, plan, serving, mechanism, prediction, training, discoun
                                              for row in prediction['response_losses']])
     # The fitted values are public; private historical paths are recorded in RUN.
     _json(public / 'DISCOUNT_MODEL.json', {key: value for key, value in discount_model.items() if key != 'source'})
-    costs, activity = training_tables(training)
+    response_ordinals = ({row['record_id']: row['response_ordinal']
+                          for row in parent_scoring.values()} if parent_scoring is not None else None)
+    costs, activity = training_tables(training, response_ordinals=response_ordinals)
     _json(public / 'TRAINING_COSTS.json', costs)
     _table(public / 'POOL_ACTIVITY.csv', activity)
     _json(public / 'RECOMMENDATION.json', recommendation)

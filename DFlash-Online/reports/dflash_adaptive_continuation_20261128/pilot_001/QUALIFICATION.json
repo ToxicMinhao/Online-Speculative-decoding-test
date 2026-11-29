@@ -1,0 +1,482 @@
+{
+  "execution_commit": "fa7f4da5bb70c4f6a7b5f732f0d447214255bfee",
+  "cpu_tests_passed": 103,
+  "status": "passed",
+  "cases": {
+    "TAIL": {
+      "status": "completed",
+      "wall_s": 151.08878180012107,
+      "loading_s": 47.95010655745864,
+      "counters": [
+        257,
+        514
+      ],
+      "restoration_exact": true,
+      "native_parameters_and_adam_finite": true,
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      },
+      "versus_TAIL": null,
+      "coefficient_checks": [
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 153,
+          "high_count": 55,
+          "changed_high_positions": 55,
+          "structurally_active": true,
+          "coefficient_max_error": 1.1522608334146867e-07,
+          "high_mass_error": 1.7527404736483732e-06,
+          "oracle_kappa": 0.20250887058323952,
+          "scalar_correction_not_used_as_activity": true
+        },
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 256,
+          "high_count": 102,
+          "changed_high_positions": 102,
+          "structurally_active": true,
+          "coefficient_max_error": 6.469760416294434e-08,
+          "high_mass_error": 8.468456442756178e-07,
+          "oracle_kappa": 0.2087685110163175,
+          "scalar_correction_not_used_as_activity": true
+        }
+      ],
+      "startup": {
+        "status": "completed",
+        "wall_s": 42.961251214146614,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "activity": [
+        {
+          "continuation_kappa": 0.20250888168811798,
+          "continuation_mean": 0.20231875777244568,
+          "continuation_high_count": 55.0,
+          "continuation_low_count": 98.0,
+          "continuation_changed_high_positions": 55.0,
+          "continuation_moved_weight": 0.49114882946014404,
+          "continuation_high_mass_before": 39.34152603149414,
+          "continuation_high_mass_after": 39.34152603149414,
+          "continuation_total_mass_error": 0.0,
+          "continuation_high_mass_error": 0.0,
+          "continuation_score_min": 0.017494190484285355,
+          "continuation_score_max": 0.7876919507980347,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": 0.20105713605880737,
+          "continuation_pair_correction": -0.029952678829431534,
+          "continuation_total_correction": 0.17110450565814972
+        },
+        {
+          "continuation_kappa": 0.20876853168010712,
+          "continuation_mean": 0.11858481913805008,
+          "continuation_high_count": 102.0,
+          "continuation_low_count": 154.0,
+          "continuation_changed_high_positions": 102.0,
+          "continuation_moved_weight": 0.5475007891654968,
+          "continuation_high_mass_before": 62.64826965332031,
+          "continuation_high_mass_after": 62.64827346801758,
+          "continuation_total_mass_error": 0.0,
+          "continuation_high_mass_error": 3.814697265625e-06,
+          "continuation_score_min": 0.0,
+          "continuation_score_max": 0.5694496631622314,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": -0.31743109226226807,
+          "continuation_pair_correction": -0.010292017832398415,
+          "continuation_total_correction": -0.32772311568260193
+        }
+      ]
+    },
+    "CONST": {
+      "status": "completed",
+      "wall_s": 133.34087882936,
+      "loading_s": 43.810079108923674,
+      "counters": [
+        257,
+        514
+      ],
+      "restoration_exact": true,
+      "native_parameters_and_adam_finite": true,
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      },
+      "versus_TAIL": {
+        "gradient_changed": true,
+        "BF16_weights_changed": true
+      },
+      "coefficient_checks": [
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 153,
+          "high_count": 55,
+          "changed_high_positions": 55,
+          "structurally_active": true,
+          "coefficient_max_error": 1.0425066432340202e-07,
+          "high_mass_error": 1.633531184097592e-06,
+          "oracle_kappa": 0.20250887058323952,
+          "scalar_correction_not_used_as_activity": true
+        },
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 256,
+          "high_count": 102,
+          "changed_high_positions": 102,
+          "structurally_active": true,
+          "coefficient_max_error": 7.645291799640574e-08,
+          "high_mass_error": 1.144868868152571e-06,
+          "oracle_kappa": 0.2087685110163175,
+          "scalar_correction_not_used_as_activity": true
+        }
+      ],
+      "startup": {
+        "status": "completed",
+        "wall_s": 33.47791840136051,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "activity": [
+        {
+          "continuation_kappa": 0.20250888168811798,
+          "continuation_mean": 0.2088705599308014,
+          "continuation_high_count": 55.0,
+          "continuation_low_count": 98.0,
+          "continuation_changed_high_positions": 55.0,
+          "continuation_moved_weight": 0.5069319605827332,
+          "continuation_high_mass_before": 39.34152603149414,
+          "continuation_high_mass_after": 39.341529846191406,
+          "continuation_total_mass_error": -7.62939453125e-06,
+          "continuation_high_mass_error": 3.814697265625e-06,
+          "continuation_score_min": 0.01796906068921089,
+          "continuation_score_max": 0.7876919507980347,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": 0.19256512820720673,
+          "continuation_pair_correction": -0.03176036477088928,
+          "continuation_total_correction": 0.16080473363399506,
+          "adaptive_tail_moved_weight": 0.027098655700683594,
+          "adaptive_tail_high_mass": 39.34152603149414,
+          "adaptive_tail_moved_share": 0.000688805419486016,
+          "adaptive_tail_normalized_moved_weight": 1.7845792172010988e-05,
+          "adaptive_tail_changed_high_positions": 55.0,
+          "adaptive_score_count": 55.0,
+          "adaptive_score_sum": 10.01058292388916,
+          "adaptive_score_square_sum": 3.5814311504364014,
+          "adaptive_score_min": 0.01796906068921089,
+          "adaptive_score_max": 0.7876919507980347,
+          "adaptive_old_score_count": 55.0,
+          "adaptive_old_score_sum": 9.709442138671875,
+          "adaptive_old_score_square_sum": 3.4260237216949463,
+          "adaptive_old_score_min": 0.017494190484285355,
+          "adaptive_old_score_max": 0.7876919507980347,
+          "adaptive_score_increase_count": 55.0,
+          "adaptive_score_increase_sum": 0.3011419177055359,
+          "adaptive_score_increase_square_sum": 0.007192406803369522,
+          "adaptive_score_increase_min": 0.0,
+          "adaptive_score_increase_max": 0.040347784757614136,
+          "adaptive_discount_count": 60.0,
+          "adaptive_discount_sum": 25.56226921081543,
+          "adaptive_discount_square_sum": 10.890493392944336,
+          "adaptive_discount_min": 0.42603781819343567,
+          "adaptive_discount_max": 0.42603781819343567
+        },
+        {
+          "continuation_kappa": 0.20876853168010712,
+          "continuation_mean": 0.12301000207662582,
+          "continuation_high_count": 102.0,
+          "continuation_low_count": 154.0,
+          "continuation_changed_high_positions": 102.0,
+          "continuation_moved_weight": 0.5468342304229736,
+          "continuation_high_mass_before": 62.64826965332031,
+          "continuation_high_mass_after": 62.64826965332031,
+          "continuation_total_mass_error": -7.62939453125e-06,
+          "continuation_high_mass_error": 0.0,
+          "continuation_score_min": 0.0,
+          "continuation_score_max": 0.5694496631622314,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": -0.3334241807460785,
+          "continuation_pair_correction": -0.011028173379600048,
+          "continuation_total_correction": -0.3444523811340332,
+          "adaptive_tail_moved_weight": 0.03217512369155884,
+          "adaptive_tail_high_mass": 62.64826965332031,
+          "adaptive_tail_moved_share": 0.0005135835963301361,
+          "adaptive_tail_normalized_moved_weight": 1.730134681565687e-05,
+          "adaptive_tail_changed_high_positions": 102.0,
+          "adaptive_score_count": 102.0,
+          "adaptive_score_sum": 11.747037887573242,
+          "adaptive_score_square_sum": 2.8309831619262695,
+          "adaptive_score_min": 0.0,
+          "adaptive_score_max": 0.5694496631622314,
+          "adaptive_old_score_count": 102.0,
+          "adaptive_old_score_sum": 11.399516105651855,
+          "adaptive_old_score_square_sum": 2.752307415008545,
+          "adaptive_old_score_min": 0.0,
+          "adaptive_old_score_max": 0.5694496631622314,
+          "adaptive_score_increase_count": 102.0,
+          "adaptive_score_increase_sum": 0.3475208878517151,
+          "adaptive_score_increase_square_sum": 0.00866321474313736,
+          "adaptive_score_increase_min": 0.0,
+          "adaptive_score_increase_max": 0.050784118473529816,
+          "adaptive_discount_count": 99.0,
+          "adaptive_discount_sum": 42.1777458190918,
+          "adaptive_discount_square_sum": 17.969314575195312,
+          "adaptive_discount_min": 0.42603781819343567,
+          "adaptive_discount_max": 0.42603781819343567
+        }
+      ]
+    },
+    "ADAPT": {
+      "status": "completed",
+      "wall_s": 133.4173286817968,
+      "loading_s": 44.056697867810726,
+      "counters": [
+        257,
+        514
+      ],
+      "restoration_exact": true,
+      "native_parameters_and_adam_finite": true,
+      "actual_work": {
+        "draft_forwards": 2,
+        "layer_forwards": 10,
+        "objective_chunks": 166,
+        "vocabulary_head_calls": 332,
+        "response_forwards": 2,
+        "backwards_attempted": 2,
+        "backwards_completed": 2
+      },
+      "versus_TAIL": {
+        "gradient_changed": true,
+        "BF16_weights_changed": true
+      },
+      "coefficient_checks": [
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 153,
+          "high_count": 55,
+          "changed_high_positions": 55,
+          "structurally_active": true,
+          "coefficient_max_error": 9.990239302481996e-08,
+          "high_mass_error": 1.6037288617098966e-06,
+          "oracle_kappa": 0.20250887058323952,
+          "scalar_correction_not_used_as_activity": true
+        },
+        {
+          "status": "passed",
+          "checks": {
+            "finite": true,
+            "score_bounds": true,
+            "native_coefficient_oracle": true,
+            "coefficient_oracle": true,
+            "high_mass": true,
+            "low_exact": true,
+            "high_bounds": true
+          },
+          "repair_count": 256,
+          "high_count": 102,
+          "changed_high_positions": 102,
+          "structurally_active": true,
+          "coefficient_max_error": 7.010981195598731e-08,
+          "high_mass_error": 6.829328711432936e-07,
+          "oracle_kappa": 0.2087685110163175,
+          "scalar_correction_not_used_as_activity": true
+        }
+      ],
+      "startup": {
+        "status": "completed",
+        "wall_s": 33.102355133742094,
+        "optimizer_steps": 0,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "activity": [
+        {
+          "continuation_kappa": 0.20250888168811798,
+          "continuation_mean": 0.21202166378498077,
+          "continuation_high_count": 55.0,
+          "continuation_low_count": 98.0,
+          "continuation_changed_high_positions": 55.0,
+          "continuation_moved_weight": 0.5168083906173706,
+          "continuation_high_mass_before": 39.34152603149414,
+          "continuation_high_mass_after": 39.34152603149414,
+          "continuation_total_mass_error": 0.0,
+          "continuation_high_mass_error": 0.0,
+          "continuation_score_min": 0.01758132316172123,
+          "continuation_score_max": 0.7876919507980347,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": 0.19027994573116302,
+          "continuation_pair_correction": -0.032650258392095566,
+          "continuation_total_correction": 0.15762971341609955,
+          "adaptive_tail_moved_weight": 0.04194702208042145,
+          "adaptive_tail_high_mass": 39.34152603149414,
+          "adaptive_tail_moved_share": 0.001066227676346898,
+          "adaptive_tail_normalized_moved_weight": 2.762416988844052e-05,
+          "adaptive_tail_changed_high_positions": 55.0,
+          "adaptive_score_count": 55.0,
+          "adaptive_score_sum": 10.168295860290527,
+          "adaptive_score_square_sum": 3.6780309677124023,
+          "adaptive_score_min": 0.01758132316172123,
+          "adaptive_score_max": 0.7876919507980347,
+          "adaptive_old_score_count": 55.0,
+          "adaptive_old_score_sum": 9.709442138671875,
+          "adaptive_old_score_square_sum": 3.4260237216949463,
+          "adaptive_old_score_min": 0.017494190484285355,
+          "adaptive_old_score_max": 0.7876919507980347,
+          "adaptive_score_increase_count": 55.0,
+          "adaptive_score_increase_sum": 0.45885413885116577,
+          "adaptive_score_increase_square_sum": 0.01837116666138172,
+          "adaptive_score_increase_min": 0.0,
+          "adaptive_score_increase_max": 0.0699000358581543,
+          "adaptive_discount_count": 60.0,
+          "adaptive_discount_sum": 32.61018753051758,
+          "adaptive_discount_square_sum": 20.489030838012695,
+          "adaptive_discount_min": 0.07439426332712173,
+          "adaptive_discount_max": 0.8293115496635437
+        },
+        {
+          "continuation_kappa": 0.20876853168010712,
+          "continuation_mean": 0.12516380846500397,
+          "continuation_high_count": 102.0,
+          "continuation_low_count": 154.0,
+          "continuation_changed_high_positions": 102.0,
+          "continuation_moved_weight": 0.5539649724960327,
+          "continuation_high_mass_before": 62.64826965332031,
+          "continuation_high_mass_after": 62.64826965332031,
+          "continuation_total_mass_error": -7.62939453125e-06,
+          "continuation_high_mass_error": 0.0,
+          "continuation_score_min": 0.0,
+          "continuation_score_max": 0.5694496631622314,
+          "continuation_active_response": 1.0,
+          "continuation_fk_correction": -0.3432624638080597,
+          "continuation_pair_correction": -0.01160961203277111,
+          "continuation_total_correction": -0.35487210750579834,
+          "adaptive_tail_moved_weight": 0.050700463354587555,
+          "adaptive_tail_high_mass": 62.64826965332031,
+          "adaptive_tail_moved_share": 0.0008092875359579921,
+          "adaptive_tail_normalized_moved_weight": 2.7262873118161224e-05,
+          "adaptive_tail_changed_high_positions": 102.0,
+          "adaptive_score_count": 102.0,
+          "adaptive_score_sum": 11.932109832763672,
+          "adaptive_score_square_sum": 2.8889265060424805,
+          "adaptive_score_min": 0.0,
+          "adaptive_score_max": 0.5694496631622314,
+          "adaptive_old_score_count": 102.0,
+          "adaptive_old_score_sum": 11.399516105651855,
+          "adaptive_old_score_square_sum": 2.752307415008545,
+          "adaptive_old_score_min": 0.0,
+          "adaptive_old_score_max": 0.5694496631622314,
+          "adaptive_score_increase_count": 102.0,
+          "adaptive_score_increase_sum": 0.5325933694839478,
+          "adaptive_score_increase_square_sum": 0.024031102657318115,
+          "adaptive_score_increase_min": 0.0,
+          "adaptive_score_increase_max": 0.09013534337282181,
+          "adaptive_discount_count": 99.0,
+          "adaptive_discount_sum": 50.18833923339844,
+          "adaptive_discount_square_sum": 31.15810775756836,
+          "adaptive_discount_min": 0.05280900001525879,
+          "adaptive_discount_max": 0.8826475143432617
+        }
+      ]
+    }
+  }
+}

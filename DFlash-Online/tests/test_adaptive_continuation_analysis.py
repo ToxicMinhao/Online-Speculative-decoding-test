@@ -203,9 +203,14 @@ def test_public_report_keeps_tables_and_omits_private_identities(tmp_path):
                  source={'private_path': '/not-for-publication'})
     write_report(tmp_path, dict(execution_commit='fixture'), serving, readout['mechanism'],
         readout['prediction'], training, model, measurement_rows=rows,
-        recommendation=dict(selected='TAIL', reason='Fixture report only.'))
+        recommendation=dict(selected='TAIL', reason='Fixture report only.'),
+        parent_scoring={'private-response': dict(record_id='private-response',
+            response_ordinal=8, blocks=[], allocations={}, followers=[])})
     assert len((tmp_path / 'ALL_REPEATS.csv').read_text().splitlines()) == 19
     assert 'private-response' not in (tmp_path / 'POOL_ACTIVITY.csv').read_text()
+    import csv
+    with (tmp_path / 'POOL_ACTIVITY.csv').open() as stream:
+        assert {row['response_ordinal'] for row in csv.DictReader(stream)} == {'8'}
     assert '/not-for-publication' not in (tmp_path / 'DISCOUNT_MODEL.json').read_text()
     assert 'record_id' not in (tmp_path / 'PER_RESPONSE_MECHANISM.csv').read_text()
     report = (tmp_path / 'REPORT.md').read_text()
@@ -250,3 +255,19 @@ def test_startup_work_and_publication_keep_counts_without_private_paths():
     receipt['work']['unknown']['response_backwards'] = 1
     with pytest.raises(ValueError, match='zero Adam'):
         check_startup(receipt)
+
+
+def test_training_activity_uses_sealed_order_and_requires_complete_unique_mapping():
+    from experiments.adaptive_continuation_pilot.report import training_tables
+    training = {arm: dict(training=dict(costs={'training_s': 1.}, records=[dict(
+        record_id=record_id, **{'pass': 0}, optimizer_step_after=257,
+        response_observation=dict(record_id=record_id, continuation_repair={'moved': .1}))
+        for record_id in ('z-first', 'a-second')])) for arm in METHODS}
+    mapping = {'z-first': 0, 'a-second': 1}
+    _, activity = training_tables(training, response_ordinals=mapping)
+    for arm in METHODS:
+        assert [row['response_ordinal'] for row in activity if row['arm'] == arm] == [0, 1]
+    for invalid in ({'z-first': 0}, {**mapping, 'extra': 2},
+                    {'z-first': 0, 'a-second': 0}, {'z-first': -1, 'a-second': 1}):
+        with pytest.raises(ValueError, match='cover every training response'):
+            training_tables(training, response_ordinals=invalid)

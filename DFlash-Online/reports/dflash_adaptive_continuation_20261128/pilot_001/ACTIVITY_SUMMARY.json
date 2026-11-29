@@ -1,0 +1,29 @@
+{
+  "source": "POOL_ACTIVITY.csv",
+  "comparison": "Candidate versus old TAIL computed on the same current training forward",
+  "normalization": "100 * sum(moved coefficient mass) / sum(native HIGH mass); repeated block appearances are occurrences",
+  "arms": {
+    "CONST": {
+      "presentations": 256,
+      "nonzero_movement_presentations": 256,
+      "moved_coefficient_mass": 6.7311252653598785,
+      "native_high_mass": 13618.958492279053,
+      "moved_percent_of_native_high_mass": 0.049424669802583886,
+      "changed_high_position_occurrences": 20694.0,
+      "mean_discount_per_eligible_follower_occurrence": 0.42603783164821896,
+      "mean_score_increase_per_high_block_occurrence": 0.003507831610251406,
+      "normalized_moved_weight_sum": 0.003981067661229076
+    },
+    "ADAPT": {
+      "presentations": 256,
+      "nonzero_movement_presentations": 256,
+      "moved_coefficient_mass": 9.584253899753094,
+      "native_high_mass": 13630.80289554596,
+      "moved_percent_of_native_high_mass": 0.07031320145407481,
+      "changed_high_position_occurrences": 20723.0,
+      "mean_discount_per_eligible_follower_occurrence": 0.47023884464945215,
+      "mean_score_increase_per_high_block_occurrence": 0.0048079832485274174,
+      "normalized_moved_weight_sum": 0.005640780372772269
+    }
+  }
+}
