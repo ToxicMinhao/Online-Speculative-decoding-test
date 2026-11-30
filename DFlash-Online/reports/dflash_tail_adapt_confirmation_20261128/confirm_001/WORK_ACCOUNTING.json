@@ -1,0 +1,179 @@
+{
+  "committed": {
+    "adam": 14080,
+    "presentations": 28160,
+    "feedback": 14080
+  },
+  "inherited_per_arm": [
+    384,
+    768,
+    3
+  ],
+  "final_per_arm": [
+    7424,
+    14848,
+    58
+  ],
+  "temporary_adam": 2,
+  "temporary_presentations": 4,
+  "diagnostic_response_forwards": 256,
+  "serving": {
+    "scored": 6144,
+    "warmups": 48,
+    "activations": 24,
+    "completed": 6192,
+    "valid": 6192
+  },
+  "canonical_generations": 1024,
+  "resume_warmup_generations": 0,
+  "physical": {
+    "TAIL": {
+      "attempted": {
+        "production.feedback_generation": 7040,
+        "production.teacher_preparation": 7040,
+        "qualification.response_forward": 2,
+        "qualification.response_backward": 2,
+        "qualification.presentation": 2,
+        "qualification.adam": 1,
+        "production.diagnostic_response_forward": 144,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "production.response_forward": 14080,
+        "production.response_backward": 14080,
+        "production.presentation": 14080,
+        "production.adam": 7040
+      },
+      "completed": {
+        "production.feedback_generation": 7040,
+        "production.teacher_preparation": 7040,
+        "qualification.response_forward": 2,
+        "qualification.response_backward": 2,
+        "qualification.presentation": 2,
+        "qualification.adam": 1,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "production.diagnostic_response_forward": 128,
+        "production.response_forward": 14080,
+        "production.response_backward": 14080,
+        "production.presentation": 14080,
+        "production.adam": 7040
+      },
+      "failures": [
+        {
+          "epoch": 1795936774.6237533,
+          "phase": "production",
+          "operation": "2869855:production:256",
+          "state": "failed",
+          "error": "AttributeError(\"'WarmConfirmationTrainer' object has no attribute 'config'\")"
+        }
+      ],
+      "separately_observed_work": [
+        {
+          "epoch": 1795936774.442972,
+          "phase": "startup",
+          "state": "observation",
+          "label": "loader_compile_startup",
+          "counts": {
+            "response_forward": 2,
+            "response_backward": 2,
+            "adam": 0
+          }
+        }
+      ],
+      "reconciled_failures": [
+        {
+          "epoch": 1795937469.5341523,
+          "phase": "production",
+          "state": "reconciled",
+          "operation": "2869855:production:256",
+          "actual_counts": {
+            "diagnostic_response_forward": 0
+          },
+          "receipt": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/recovery/readout_setup_001/ADMISSION.json"
+        }
+      ],
+      "unresolved": [],
+      "completed_excess_over_committed": {
+        "adam": 0,
+        "presentation": 0,
+        "response_forward": 0,
+        "response_backward": 0,
+        "feedback_generation": 0,
+        "teacher_preparation": 0
+      }
+    },
+    "ADAPT": {
+      "attempted": {
+        "production.feedback_generation": 7040,
+        "production.teacher_preparation": 7040,
+        "qualification.response_forward": 2,
+        "qualification.response_backward": 2,
+        "qualification.presentation": 2,
+        "qualification.adam": 1,
+        "production.diagnostic_response_forward": 128,
+        "production.response_forward": 14080,
+        "production.response_backward": 14080,
+        "production.presentation": 14080,
+        "production.adam": 7040
+      },
+      "completed": {
+        "production.feedback_generation": 7040,
+        "production.teacher_preparation": 7040,
+        "qualification.response_forward": 2,
+        "qualification.response_backward": 2,
+        "qualification.presentation": 2,
+        "qualification.adam": 1,
+        "production.diagnostic_response_forward": 128,
+        "production.response_forward": 14080,
+        "production.response_backward": 14080,
+        "production.presentation": 14080,
+        "production.adam": 7040
+      },
+      "failures": [],
+      "separately_observed_work": [
+        {
+          "epoch": 1795988534.7156894,
+          "phase": "startup",
+          "state": "observation",
+          "label": "loader_compile_startup",
+          "counts": {
+            "response_forward": 2,
+            "response_backward": 2,
+            "adam": 0
+          }
+        }
+      ],
+      "reconciled_failures": [],
+      "unresolved": [],
+      "completed_excess_over_committed": {
+        "adam": 0,
+        "presentation": 0,
+        "response_forward": 0,
+        "response_backward": 0,
+        "feedback_generation": 0,
+        "teacher_preparation": 0
+      }
+    },
+    "serving": {
+      "attempted": {
+        "production.canonical_activation": 1,
+        "production.canonical_generation": 1024,
+        "production.activation": 24,
+        "production.warmup_generation": 48,
+        "production.scored_generation": 6144
+      },
+      "completed": {
+        "production.canonical_activation": 1,
+        "production.canonical_generation": 1024,
+        "production.activation": 24,
+        "production.warmup_generation": 48,
+        "production.scored_generation": 6144
+      },
+      "failures": [],
+      "separately_observed_work": [],
+      "reconciled_failures": [],
+      "unresolved": []
+    }
+  },
+  "scope": "Committed trajectory versus physical attempts; failed/replayed work is not erased"
+}

@@ -1,0 +1,186 @@
+{
+  "arm": "ADAPT",
+  "event": 32,
+  "mechanism": {
+    "status": "complete",
+    "responses": 16,
+    "blocks": 512,
+    "groups": {
+      "HIGH": {
+        "totals": {
+          "blocks": 107,
+          "origin_errors": 107,
+          "next_error_eligible": 78,
+          "Y_full": 439,
+          "useful_repair": 79,
+          "lost_prefix": 6,
+          "beyond_K": 120,
+          "crossed_next": 36,
+          "useful_repair_rate": 0.7383177570093458,
+          "crossed_next_rate": 0.46153846153846156
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 27.4375,
+            "ci95": [
+              19.4375,
+              35.62812499999998
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 4.9375,
+            "ci95": [
+              3.625,
+              6.3125
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 0.375,
+            "ci95": [
+              0.0,
+              0.9375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 7.5,
+            "ci95": [
+              3.625,
+              12.5625
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 2.25,
+            "ci95": [
+              1.4375,
+              3.125
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "LOW": {
+        "totals": {
+          "blocks": 222,
+          "origin_errors": 222,
+          "next_error_eligible": 195,
+          "Y_full": 339,
+          "useful_repair": 118,
+          "lost_prefix": 13,
+          "beyond_K": 234,
+          "crossed_next": 64,
+          "useful_repair_rate": 0.5315315315315315,
+          "crossed_next_rate": 0.3282051282051282
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 21.1875,
+            "ci95": [
+              16.5,
+              26.25
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 7.375,
+            "ci95": [
+              6.3125,
+              8.5625
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 0.8125,
+            "ci95": [
+              0.0,
+              1.9375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 14.625,
+            "ci95": [
+              10.1234375,
+              19.375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 4.0,
+            "ci95": [
+              3.25,
+              4.75
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "NO_ERROR": {
+        "totals": {
+          "blocks": 183,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -6,
+          "useful_repair": 0,
+          "lost_prefix": 6,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": -0.375,
+            "ci95": [
+              -0.875,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 0.375,
+            "ci95": [
+              0.0,
+              0.875
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      }
+    },
+    "bootstrap": {
+      "seed": 20261128,
+      "draws": 2000,
+      "generator": "PCG64",
+      "unit": "whole response"
+    },
+    "scope": "Within-trajectory before/after observations; different arms do not share a common origin or feedback cohort"
+  }
+}

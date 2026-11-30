@@ -1,0 +1,232 @@
+{
+  "arm": "TAIL",
+  "event": 4,
+  "mechanism": {
+    "status": "complete",
+    "responses": 16,
+    "blocks": 512,
+    "groups": {
+      "HIGH": {
+        "totals": {
+          "blocks": 159,
+          "origin_errors": 159,
+          "next_error_eligible": 138,
+          "Y_full": 691,
+          "useful_repair": 124,
+          "lost_prefix": 31,
+          "beyond_K": 245,
+          "crossed_next": 77,
+          "useful_repair_rate": 0.779874213836478,
+          "crossed_next_rate": 0.5579710144927537
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 43.1875,
+            "ci95": [
+              33.184375,
+              54.37812499999998
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 7.75,
+            "ci95": [
+              6.375,
+              9.1875
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 1.9375,
+            "ci95": [
+              0.6875,
+              3.375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 15.3125,
+            "ci95": [
+              10.9375,
+              20.5
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 4.8125,
+            "ci95": [
+              3.5,
+              6.375
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "LOW": {
+        "totals": {
+          "blocks": 240,
+          "origin_errors": 240,
+          "next_error_eligible": 227,
+          "Y_full": 609,
+          "useful_repair": 177,
+          "lost_prefix": 26,
+          "beyond_K": 458,
+          "crossed_next": 114,
+          "useful_repair_rate": 0.7375,
+          "crossed_next_rate": 0.5022026431718062
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 38.0625,
+            "ci95": [
+              28.6859375,
+              48.75
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 11.0625,
+            "ci95": [
+              9.625,
+              12.75
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 1.625,
+            "ci95": [
+              0.3125,
+              3.4375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 28.625,
+            "ci95": [
+              20.0609375,
+              38.5
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 7.125,
+            "ci95": [
+              5.5625,
+              8.75
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "NO_ERROR": {
+        "totals": {
+          "blocks": 113,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -7,
+          "useful_repair": 0,
+          "lost_prefix": 7,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": -0.4375,
+            "ci95": [
+              -1.3125,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 0.4375,
+            "ci95": [
+              0.0,
+              1.3125
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      }
+    },
+    "bootstrap": {
+      "seed": 20261128,
+      "draws": 2000,
+      "generator": "PCG64",
+      "unit": "whole response"
+    },
+    "scope": "Within-trajectory before/after observations; different arms do not share a common origin or feedback cohort"
+  },
+  "prediction": {
+    "status": "complete",
+    "eligible_rows": 220,
+    "eligible_blocks": 83,
+    "eligible_responses": 16,
+    "metrics": {
+      "CONST": {
+        "log_loss": 0.6801311736990754,
+        "brier": 0.24351958859763048
+      },
+      "ADAPT": {
+        "log_loss": 0.5817496582385104,
+        "brier": 0.20051833669773403
+      }
+    },
+    "ADAPT_over_CONST": {
+      "log_loss": {
+        "value": 0.09838151546056507,
+        "ci95": [
+          0.0027661430241322665,
+          0.18734558960799652
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "brier": {
+        "value": 0.04300125189989649,
+        "ci95": [
+          -2.1965680005875164e-05,
+          0.08263189352869385
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    },
+    "forecast_check": {
+      "source": "Saved pre-training FP32 parent forecasts",
+      "saved_vs_cpu_max_abs_difference": 1.1920928955078125e-07,
+      "comparison_scope": "Numerical diagnostic only; retained native forecast values define prediction evaluation"
+    },
+    "bootstrap": {
+      "seed": 20261128,
+      "generator": "PCG64",
+      "draws": 2000,
+      "unit": "whole eligible response"
+    },
+    "scope": "Frozen historical native-CONTROL fit tested on new parent features and TAIL child labels; no refit or causal allocation-utility claim"
+  }
+}

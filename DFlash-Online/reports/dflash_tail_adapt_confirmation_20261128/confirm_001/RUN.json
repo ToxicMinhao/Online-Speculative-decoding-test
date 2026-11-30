@@ -1,0 +1,463 @@
+{
+  "status": "completed",
+  "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+  "base_commit": "c70620a438a52c86a539022b4bbc54eec4ea7eac",
+  "binding": "82b5a9e4bca1687d7760ea7c62b67a14cde6c85b655623d12e4868ffcf1d1a12",
+  "parents": {
+    "TAIL": {
+      "recovery": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/TAIL/trainer/training_state.pt",
+      "export": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/TAIL/trainer/events/event_003/export",
+      "recovery_bytes": 6305984923,
+      "weight_bytes": 2097259104,
+      "historical_export_identity": {
+        "bytes": 2097259104,
+        "sha256": "259b90d3807375b45757e773e2f780e6037fcf3dfbf7287d4bd64f1b4ad9f28d"
+      }
+    },
+    "ADAPT": {
+      "recovery": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/ADAPT/trainer/training_state.pt",
+      "export": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/ADAPT/trainer/events/event_003/export",
+      "recovery_bytes": 6306401307,
+      "weight_bytes": 2097259104,
+      "historical_export_identity": {
+        "bytes": 2097259104,
+        "sha256": "af84396c292a37dd7f6c0fde37d0ca792a933699d10666d24a801d3368c129bf"
+      }
+    }
+  },
+  "resources": {
+    "elapsed_s": 0.0,
+    "occupied_card_s": 0.0,
+    "free_bytes": 493305831424,
+    "charged_bytes": 1372920320,
+    "remaining_reserved_bytes": 71794782820,
+    "peak_bytes": 73167703140
+  },
+  "forecast": {
+    "status": "planning_estimate_not_execution",
+    "source_files": [
+      "/home/minhao2/EAGLE_SPEC/research/dflash_continuation_repair_fullrun_20261126/implementation_checkout/DFlash-Online/reports/dflash_continuation_repair_fullrun_20261126/full_001/REPORT.md",
+      "/home/minhao2/EAGLE_SPEC/research/dflash_continuation_repair_fullrun_20261126/implementation_checkout/DFlash-Online/reports/dflash_continuation_repair_fullrun_20261126/full_001/COSTS.json",
+      "/home/minhao2/EAGLE_SPEC/research/dflash_continuation_repair_fullrun_20261126/implementation_checkout/DFlash-Online/reports/dflash_continuation_repair_fullrun_20261126/full_001/PHASE_PROCESSES.csv",
+      "/home/minhao2/EAGLE_SPEC/research/dflash_adaptive_continuation_20261128/implementation_checkout/DFlash-Online/reports/dflash_adaptive_continuation_20261128/pilot_001/TRAINING_COSTS.json"
+    ],
+    "basis": {
+      "new_events_per_arm": 55,
+      "historical_events": 58,
+      "pr66_tail_worker_s": 60590.53059716523,
+      "pr66_tail_training_s": 36080.8183105737,
+      "pr68_adapt_training_overhead_fraction": 0.08643353823231803,
+      "pr66_four_arm_evaluation_phase_s": 15147.008457660675,
+      "canonical_and_loading_held_fixed_s": 1207.7614714317024
+    },
+    "forecast_s": {
+      "TAIL_worker": 57456.53763524289,
+      "ADAPT_worker": 60413.82390057937,
+      "ADAPT_added_training_vs_TAIL": 2957.2862653364837,
+      "two_arm_final_evaluation": 8177.384964546189,
+      "qualification_diagnostics_initialization_allowance": 900,
+      "raw_elapsed": 126947.74650036845,
+      "raw_occupied_card": 244818.1080361907
+    },
+    "forecast_hours": {
+      "raw_elapsed": 35.263262916769015,
+      "raw_occupied_card": 68.00503001005298,
+      "existing_1_25_plus_1h_elapsed": 45.07907864596126,
+      "existing_1_25_plus_1h_occupied_card": 86.00628751256622,
+      "illustrative_1_5_elapsed": 52.89489437515352,
+      "illustrative_1_5_occupied_card": 102.00754501507946
+    },
+    "fixed_caps_hours": {
+      "elapsed": 72,
+      "occupied_card": 120
+    },
+    "assumptions": [
+      "PR66TAILworker scaled55/58; own-feedback response lengths and storage speed can differ",
+      "PR68ADAPT8.64percent overhead applied only totraining subsection, not entireworker",
+      "SequentialTAILthenADAPT; two physical cards occupied during eachworker asPR66",
+      "Finaltwo-arm score/warmup/activation workload halfPR66four-arm evaluation, same1024canonicalgeneration cost",
+      "No extra feedback for two disposable checks; no newalgorithmqualification campaign"
+    ],
+    "scope": "This records evidence-based duration only; root performs live resource admission and actual peakstorage calculation. Historical paired costs do not guarantee new throughput."
+  },
+  "continuation_history": "two common events, PR68 method-specific event3 on shared feedback,55own-feedback newevents",
+  "commands": {
+    "run": "bash /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation/run_repair_remote.sh",
+    "resume": "bash /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation/run_repair_remote.sh",
+    "report": "python -m experiments.tail_adapt_confirmation.report --plan /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/EXECUTION_REPAIR_001.json"
+  },
+  "initial_execution_commit": "2c32c1b159d70cb20693afbf2c1bca28314db48a",
+  "execution_amendments": [
+    {
+      "kind": "readout_interface_and_prepared_buffer_recovery",
+      "epoch": 1795937467.994688,
+      "original_commit": "2c32c1b159d70cb20693afbf2c1bca28314db48a",
+      "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+      "original_source": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_001/DFlash-Online",
+      "source": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/DFlash-Online",
+      "old_binding": "82b5a9e4bca1687d7760ea7c62b67a14cde6c85b655623d12e4868ffcf1d1a12",
+      "scientific_settings_unchanged": true,
+      "original_plan": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/PLAN.json",
+      "source_check": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/STAGING_CHECK.json",
+      "retained_loader_check": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/qualification/RESULT.json",
+      "reused_feedback": 128,
+      "reused_teacher_features": 128,
+      "additional_qualification_adam": 0,
+      "repeated_disposable_startup": {
+        "response_forward": 2,
+        "response_backward": 2,
+        "adam": 0
+      }
+    }
+  ],
+  "final_endpoints": {
+    "TAIL": {
+      "final_check": {
+        "status": "passed",
+        "method": "TAIL",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      },
+      "boundaries": [
+        {
+          "status": "completed",
+          "event": 57,
+          "global_step": 7296,
+          "presentations": 14592,
+          "state": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_057/training_state.pt",
+          "export": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_057/export",
+          "state_bytes": 6571345919,
+          "weight_bytes": 2097259104
+        },
+        {
+          "status": "completed",
+          "event": 58,
+          "global_step": 7424,
+          "presentations": 14848,
+          "state": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_058/training_state.pt",
+          "export": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_058/export",
+          "state_bytes": 6576257791,
+          "weight_bytes": 2097259104
+        }
+      ]
+    },
+    "ADAPT": {
+      "final_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      },
+      "boundaries": [
+        {
+          "status": "completed",
+          "event": 57,
+          "global_step": 7296,
+          "presentations": 14592,
+          "state": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_057/training_state.pt",
+          "export": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_057/export",
+          "state_bytes": 6594247191,
+          "weight_bytes": 2097259104
+        },
+        {
+          "status": "completed",
+          "event": 58,
+          "global_step": 7424,
+          "presentations": 14848,
+          "state": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_058/training_state.pt",
+          "export": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_058/export",
+          "state_bytes": 6599575447,
+          "weight_bytes": 2097259104
+        }
+      ]
+    }
+  },
+  "frozen_predictor": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/DISCOUNT_MODEL.json",
+  "frozen_predictor_identity": {
+    "bytes": 4374,
+    "sha256": "0d6f73a415dd7e9ff45f2fedae0c65c192b7aa5082644759f7d9bca0187a61d2"
+  },
+  "model_identities": [
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/.gitattributes",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 1570,
+        "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/LICENSE",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 11343,
+        "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/README.md",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 16660,
+        "sha256": "0f36caaff9c2516411a7738db384606263ba653c1e63e61d72f511606164d5a6"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/config.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 728,
+        "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/generation_config.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 239,
+        "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/merges.txt",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 1671853,
+        "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model-00001-of-00005.safetensors",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 3996250744,
+        "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model-00002-of-00005.safetensors",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 3993160032,
+        "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model-00003-of-00005.safetensors",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 3959604768,
+        "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model-00004-of-00005.safetensors",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 3187841392,
+        "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model-00005-of-00005.safetensors",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 1244659840,
+        "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/model.safetensors.index.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 32878,
+        "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/tokenizer.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/tokenizer_config.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 9732,
+        "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/target/vocab.json",
+      "role": "released_target",
+      "expected_identity": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft/config.json",
+      "role": "released_draft",
+      "expected_identity": {
+        "bytes": 1099,
+        "sha256": "9834d608c9ca53d5548b415471ae9e8ebc9aab6cedfc2a7af95b6bd097373102"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft/dflash.py",
+      "role": "released_draft",
+      "expected_identity": {
+        "bytes": 12340,
+        "sha256": "17ab761ba665a41965b27bdc3a1c6795d1b07b285ec1f0789ad146f2ee9c1cc5"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft/model.safetensors",
+      "role": "released_draft",
+      "expected_identity": {
+        "bytes": 2097259104,
+        "sha256": "c702878094f38ad5843e6ac40b327720b3147ffbf669a5d9ca1974865ca6c080"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft/modeling_dflash.py",
+      "role": "released_draft",
+      "expected_identity": {
+        "bytes": 13271,
+        "sha256": "d2b61a1fa5d469830c2285b552d75773274943fae5ac66dc2713beddea338528"
+      }
+    },
+    {
+      "path": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft/utils.py",
+      "role": "released_draft",
+      "expected_identity": {
+        "bytes": 5731,
+        "sha256": "00b91431932c94b87443d9e2c0cf4d743846bd6c9666c9c736008df7bbd0faf1"
+      }
+    }
+  ],
+  "configuration": {
+    "TAIL": "model:\n  target_model_path: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/target\n  draft_model_config: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft\n  draft_checkpoint_path: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft\n  target_backend: sglang\n  embedding_key: model.embed_tokens.weight\n  lm_head_key: lm_head.weight\n  torch_dtype: bfloat16\n  use_liger_kernel: false\ndata:\n  hidden_states_path: /data/sources/minhao/runs/dflash_online_foundation_20261022/features\n  max_length: 4096\n  chat_template: qwen\n  dataloader_num_workers: 0\n  cache_dir: /data/sources/minhao/.cache/dflash_online_foundation\ntraining:\n  strategy: dflash\n  num_epochs: 1\n  max_steps: 7424\n  batch_size: 1\n  accumulation_steps: 2\n  fsdp_sharding: NO_SHARD\n  optimizer_cpu_offload: false\n  learning_rate: 0.0003\n  lr_scheduler: constant\n  warmup_ratio: 0.0\n  max_grad_norm: 1.0\n  attention_backend: flex_attention\n  num_anchors: 512\n  objective_chunk_blocks: 8\n  loss_type: dflash\n  lk_loss_type: null\n  loss_decay_gamma: 7.0\n  log_interval: 1\n  dist_timeout: 30\n  seed: 17\ntracking:\n  report_to: none\nrun_id: tail-adapt-confirmation-tail\noutput_dir: /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer\ndeployment:\n  mode: local_colocated\n  trainer:\n    nnodes: 1\n    nproc_per_node: 1\nonline_feedback:\n  responses_per_event: 128\n  passes_per_event: 2\n  max_events: 58\n  optimizer: bf16_adamw\n  weight_decay: 0.01\n  shuffle_responses: true\n  kl_precision: bfloat16\n",
+    "ADAPT": "model:\n  target_model_path: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/target\n  draft_model_config: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft\n  draft_checkpoint_path: /data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft\n  target_backend: sglang\n  embedding_key: model.embed_tokens.weight\n  lm_head_key: lm_head.weight\n  torch_dtype: bfloat16\n  use_liger_kernel: false\ndata:\n  hidden_states_path: /data/sources/minhao/runs/dflash_online_foundation_20261022/features\n  max_length: 4096\n  chat_template: qwen\n  dataloader_num_workers: 0\n  cache_dir: /data/sources/minhao/.cache/dflash_online_foundation\ntraining:\n  strategy: dflash\n  num_epochs: 1\n  max_steps: 7424\n  batch_size: 1\n  accumulation_steps: 2\n  fsdp_sharding: NO_SHARD\n  optimizer_cpu_offload: false\n  learning_rate: 0.0003\n  lr_scheduler: constant\n  warmup_ratio: 0.0\n  max_grad_norm: 1.0\n  attention_backend: flex_attention\n  num_anchors: 512\n  objective_chunk_blocks: 8\n  loss_type: dflash\n  lk_loss_type: null\n  loss_decay_gamma: 7.0\n  log_interval: 1\n  dist_timeout: 30\n  seed: 17\ntracking:\n  report_to: none\nrun_id: tail-adapt-confirmation-adapt\noutput_dir: /data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer\ndeployment:\n  mode: local_colocated\n  trainer:\n    nnodes: 1\n    nproc_per_node: 1\nonline_feedback:\n  responses_per_event: 128\n  passes_per_event: 2\n  max_events: 58\n  optimizer: bf16_adamw\n  weight_decay: 0.01\n  shuffle_responses: true\n  kl_precision: bfloat16\n"
+  },
+  "serving_configuration": {
+    "precision": "bfloat16",
+    "attention": "fa3",
+    "greedy": true,
+    "draft_layers": 5,
+    "block_size": 16,
+    "max_new_tokens": 2048,
+    "context_limit": 4096,
+    "physical_context_length": 4112,
+    "concurrency": 1,
+    "feedback_capture": false,
+    "cuda_graphs": true
+  },
+  "selection": {
+    "selection_seed": 20261128,
+    "selection_role": "tail_adapt_long_confirmation_v1",
+    "source_revision": "9819cc0464bf7312883763f93751749007b5bbcf",
+    "evaluation_reservoir": [
+      30000,
+      50000
+    ],
+    "eligible_evaluation_requests": 17856,
+    "selected_evaluation_requests": 1024,
+    "additional_input_manifests": 3,
+    "exclusion_reasons": {
+      "known_project_exposure_or_reservation": 9499,
+      "duplicate_across_source_pools": 162,
+      "duplicate_within_source_pool": 33
+    },
+    "fingerprint_counts": {
+      "source_identity_sha256": 10514,
+      "normalized_raw_sha256": 72329,
+      "rendered_prompt_sha256": 68886,
+      "prompt_ids_sha256": 38669
+    },
+    "original_training_order_digest": "c9fa532810173d6ec8651e3ed7948b55d7ec82a59e5bc70f474471982e03f609",
+    "training_reselected": false,
+    "answers_used": false,
+    "generated_lengths_used": false,
+    "ranking": "SHA256 canonical JSON {seed,role,source_identity}; canonical source identity tie-break",
+    "freshness": "Recorded project exposure and reservations; not unknown history or semantic near-duplicates",
+    "historical_inventory": "/data/sources/minhao/runs/dflash_continuation_repair_fullrun_20261126/full_001/sealed/panel_001/EXPOSURE.json",
+    "recorded_input_manifests": [
+      "/data/sources/minhao/runs/dflash_continuation_repair_fullrun_20261126/full_001/sealed/panel_001/EVALUATION_INPUTS.json",
+      "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/FEEDBACK_INPUTS.json",
+      "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/EVALUATION_INPUTS.json"
+    ],
+    "inherited_coverage": {
+      "through_pr": 65,
+      "scanned_studies": [
+        "dflash_continuation_repair_pilot_20261126",
+        "dflash_continuation_value_diagnostic_20261126",
+        "dflash_frontier_preservation_20261125",
+        "dflash_opencode_native_comparison_20261120",
+        "dflash_pair_one_event_20261124",
+        "dflash_point1_update_fidelity_20261125",
+        "dflash_point2a_c_reference_20261125",
+        "dflash_point3_cumulative_max_20261125",
+        "dflash_repair_conditional_kl_20261124"
+      ],
+      "scope": "enumerated retained project inputs and reservations; no unselected cached source catalog counted as exposure",
+      "all_known_post_PR56_history_read": true,
+      "unknown_or_deleted_only_history_excluded_from_freshness_claim": true,
+      "semantic_near_duplicates_checked": false
+    },
+    "current_inventory": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/preparation/PREPARATION_INVENTORY.json"
+  },
+  "bootstrap": {
+    "seed": 20261128,
+    "generator": "PCG64",
+    "draws": 10000,
+    "unit": "paired whole request",
+    "percentiles": "linear2.5/97.5",
+    "draw_sha256": "cb710fafcb388df22a7685277bdfc83ca4931620c491834ac92bce96e8b92668",
+    "shared_across_metrics": true,
+    "public_request_order": "PER_REQUEST.csv row order"
+  },
+  "final_export_identities": {
+    "TAIL": {
+      "bytes": 2097259104,
+      "sha256": "47e06d5a5e66890551992ea0fca80cc4ed3a7ef14c7bb534e8f2da1d4036232a"
+    },
+    "ADAPT": {
+      "bytes": 2097259104,
+      "sha256": "846cb1423a7940004e0547b18227eaf82d90eefe598aa16460cc32c698390aa5"
+    }
+  }
+}

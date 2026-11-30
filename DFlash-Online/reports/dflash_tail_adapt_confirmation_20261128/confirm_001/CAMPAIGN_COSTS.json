@@ -1,0 +1,99 @@
+{
+  "elapsed_s": 113569.13247776031,
+  "occupied_card_s": 217887.20010113716,
+  "processes": [
+    {
+      "phase": "training_TAIL",
+      "attempt": 0,
+      "pid": 2869855,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.tail_adapt_confirmation.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/PLAN.json",
+        "--arm",
+        "TAIL"
+      ],
+      "started_epoch": 1795936371.2919126,
+      "ended_epoch": 1795936781.394317,
+      "exit_code": 1,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "training_TAIL",
+      "attempt": 1,
+      "pid": 2881831,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.tail_adapt_confirmation.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/EXECUTION_REPAIR_001.json",
+        "--arm",
+        "TAIL",
+        "--resume"
+      ],
+      "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+      "source_root": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/DFlash-Online",
+      "started_epoch": 1795937514.2111006,
+      "ended_epoch": 1795988140.8672614,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "training_ADAPT",
+      "attempt": 0,
+      "pid": 3136652,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.tail_adapt_confirmation.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/EXECUTION_REPAIR_001.json",
+        "--arm",
+        "ADAPT"
+      ],
+      "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+      "source_root": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/DFlash-Online",
+      "started_epoch": 1795988141.677916,
+      "ended_epoch": 1796042158.2426188,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "evaluation",
+      "attempt": 0,
+      "pid": 3202913,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.tail_adapt_confirmation.serving",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/sealed/EXECUTION_REPAIR_001.json"
+      ],
+      "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+      "source_root": "/data/sources/minhao/tail_adapt_confirmation_source_20261128_002/DFlash-Online",
+      "started_epoch": 1796042159.3892546,
+      "ended_epoch": 1796049939.9428198,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e"
+      ]
+    }
+  ],
+  "scope": "Training reserves both cards; occupied-card time includes waits and failures"
+}
