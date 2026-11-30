@@ -1,0 +1,232 @@
+{
+  "arm": "TAIL",
+  "event": 58,
+  "mechanism": {
+    "status": "complete",
+    "responses": 16,
+    "blocks": 512,
+    "groups": {
+      "HIGH": {
+        "totals": {
+          "blocks": 119,
+          "origin_errors": 119,
+          "next_error_eligible": 102,
+          "Y_full": 561,
+          "useful_repair": 96,
+          "lost_prefix": 1,
+          "beyond_K": 141,
+          "crossed_next": 44,
+          "useful_repair_rate": 0.8067226890756303,
+          "crossed_next_rate": 0.43137254901960786
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 35.0625,
+            "ci95": [
+              26.9359375,
+              44.12656249999999
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 6.0,
+            "ci95": [
+              4.8125,
+              7.1875
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 0.0625,
+            "ci95": [
+              0.0,
+              0.1875
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 8.8125,
+            "ci95": [
+              5.75,
+              12.25
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 2.75,
+            "ci95": [
+              2.0,
+              3.4375
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "LOW": {
+        "totals": {
+          "blocks": 254,
+          "origin_errors": 254,
+          "next_error_eligible": 236,
+          "Y_full": 410,
+          "useful_repair": 148,
+          "lost_prefix": 20,
+          "beyond_K": 282,
+          "crossed_next": 87,
+          "useful_repair_rate": 0.5826771653543307,
+          "crossed_next_rate": 0.3686440677966102
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": 25.625,
+            "ci95": [
+              20.2484375,
+              31.190624999999983
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 9.25,
+            "ci95": [
+              7.9375,
+              10.625
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 1.25,
+            "ci95": [
+              0.375,
+              2.375
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 17.625,
+            "ci95": [
+              12.6875,
+              22.6875
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 5.4375,
+            "ci95": [
+              4.1875,
+              6.7515624999999915
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      },
+      "NO_ERROR": {
+        "totals": {
+          "blocks": 139,
+          "origin_errors": 0,
+          "next_error_eligible": 0,
+          "Y_full": -24,
+          "useful_repair": 0,
+          "lost_prefix": 24,
+          "beyond_K": 0,
+          "crossed_next": 0,
+          "useful_repair_rate": null,
+          "crossed_next_rate": null
+        },
+        "mean_per_response": {
+          "Y_full": {
+            "value": -1.5,
+            "ci95": [
+              -3.625,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "useful_repair": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "lost_prefix": {
+            "value": 1.5,
+            "ci95": [
+              0.0,
+              3.625
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "beyond_K": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "crossed_next": {
+            "value": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        }
+      }
+    },
+    "bootstrap": {
+      "seed": 20261128,
+      "draws": 2000,
+      "generator": "PCG64",
+      "unit": "whole response"
+    },
+    "scope": "Within-trajectory before/after observations; different arms do not share a common origin or feedback cohort"
+  },
+  "prediction": {
+    "status": "complete",
+    "eligible_rows": 93,
+    "eligible_blocks": 44,
+    "eligible_responses": 13,
+    "metrics": {
+      "CONST": {
+        "log_loss": 0.6601591800029303,
+        "brier": 0.23360685828707545
+      },
+      "ADAPT": {
+        "log_loss": 0.5517669251363995,
+        "brier": 0.1891778736274108
+      }
+    },
+    "ADAPT_over_CONST": {
+      "log_loss": {
+        "value": 0.10839225486653101,
+        "ci95": [
+          -0.0390669189944712,
+          0.24804322583957555
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "brier": {
+        "value": 0.04442898465966469,
+        "ci95": [
+          -0.021517307178123654,
+          0.10746578199578848
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    },
+    "forecast_check": {
+      "source": "Saved pre-training FP32 parent forecasts",
+      "saved_vs_cpu_max_abs_difference": 1.1920928955078125e-07,
+      "comparison_scope": "Numerical diagnostic only; retained native forecast values define prediction evaluation"
+    },
+    "bootstrap": {
+      "seed": 20261128,
+      "generator": "PCG64",
+      "draws": 2000,
+      "unit": "whole eligible response"
+    },
+    "scope": "Frozen historical native-CONTROL fit tested on new parent features and TAIL child labels; no refit or causal allocation-utility claim"
+  }
+}

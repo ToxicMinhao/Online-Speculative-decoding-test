@@ -1,0 +1,232 @@
+{
+  "checked_epoch": 1796062046.9531124,
+  "free_bytes": 455676395520,
+  "supervisor": {
+    "phases": [
+      {
+        "phase": "training_TAIL",
+        "status": "completed",
+        "wall_s": 50626.65616083145
+      },
+      {
+        "phase": "training_ADAPT",
+        "status": "completed",
+        "wall_s": 54016.56470274925
+      },
+      {
+        "phase": "evaluation",
+        "status": "completed",
+        "wall_s": 7780.553565263748
+      }
+    ],
+    "status": "completed",
+    "execution_commit": "39c2ece73227d30b6f3d3b639ee31db1da1f34d2",
+    "clock": {
+      "elapsed_s": 113589.52869987488,
+      "occupied_card_s": 217887.20010113716
+    }
+  },
+  "exit_code": "0",
+  "arms": {
+    "TAIL": {
+      "status": "completed",
+      "events_completed": 58,
+      "global_step": 7424,
+      "presentations": 14848,
+      "worker_wall_s": 51012.39940307662,
+      "final_state_check": {
+        "status": "passed",
+        "method": "TAIL",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      }
+    },
+    "ADAPT": {
+      "status": "completed",
+      "events_completed": 58,
+      "global_step": 7424,
+      "presentations": 14848,
+      "worker_wall_s": 54008.65330377966,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      }
+    }
+  },
+  "canonicals": {
+    "status": "completed",
+    "planned": 1024,
+    "attempted": 1024,
+    "returned": 1024,
+    "completed": 1024,
+    "pending": null,
+    "invalid": 0,
+    "unknown": 0,
+    "unattempted": 0
+  },
+  "evaluation": {
+    "status": "completed",
+    "planned": 6192,
+    "attempted": 6192,
+    "returned": 6192,
+    "completed_valid": 6192,
+    "invalid": 0,
+    "unknown": 0,
+    "pending": null,
+    "automatic_retry": false,
+    "unattempted": 0,
+    "previous_wall_s": 0.0,
+    "resume_warmup_generations": 0,
+    "wall_s": 6397.7061971277
+  },
+  "report_files": {
+    "ALLOCATION_ACTIVITY.csv": {
+      "bytes": 13165600,
+      "sha256": "7762783fbf2161845dd60947945f0532c5620d28425cdf637c4b178a1f30fc81"
+    },
+    "ALLOCATION_SUMMARY.json": {
+      "bytes": 1029,
+      "sha256": "fbfbc0f08f347225317b7df184a561541023740a8d3c8f59d773dd3ebef64eb7"
+    },
+    "ALL_REPEATS.csv": {
+      "bytes": 773872,
+      "sha256": "2d4c470da87b23e712ebb94c3bd21264f192e809d8b6b1b369606a02c9378c96"
+    },
+    "CAMPAIGN_COSTS.json": {
+      "bytes": 3365,
+      "sha256": "31913c5596ea96734146dc06a5fb176862bc37b155318ff2ceecf23bc9cb3acf"
+    },
+    "DECISION.json": {
+      "bytes": 377,
+      "sha256": "06fc1435264113aa8b5e679dda1d5a45afa57c3c4252497cb8e4b7f6f86fdd11"
+    },
+    "DIAGNOSTICS.json": {
+      "bytes": 60292,
+      "sha256": "970ece5818f798c662955978023f883105c31e35797e7a2ff59efcf30fc141e4"
+    },
+    "DIAGNOSTIC_ADAPT_004.json": {
+      "bytes": 4593,
+      "sha256": "9203435d942379345e683492bbadfc5ce7ec4047d7a49ab1c56116ceeb4d6e2f"
+    },
+    "DIAGNOSTIC_ADAPT_016.json": {
+      "bytes": 4576,
+      "sha256": "b86896bb15e4e476175d094560815b854086d8e9508730bea4817e27c88824be"
+    },
+    "DIAGNOSTIC_ADAPT_032.json": {
+      "bytes": 4552,
+      "sha256": "9c55204c454063d1f06a048762bdae71a3eededd051ebb7401912cdfadb03918"
+    },
+    "DIAGNOSTIC_ADAPT_058.json": {
+      "bytes": 4565,
+      "sha256": "773d9fb5e12778d57235733fe47c321a7bebe47930f55d6f67a8ea2a839bbf5e"
+    },
+    "DIAGNOSTIC_COSTS.json": {
+      "bytes": 8244,
+      "sha256": "efdf2446d7928afb569206721d9192e94c899d36a8559d955cb3e530869f7dd2"
+    },
+    "DIAGNOSTIC_RESPONSES.csv": {
+      "bytes": 14021,
+      "sha256": "e854c6ed0d95ee9d7c9154b3288ce93201dca0ac4c1c270a257d06ea0f958b74"
+    },
+    "DIAGNOSTIC_TAIL_004.json": {
+      "bytes": 5915,
+      "sha256": "b97c2b61b40548595dde83ddb270a6b8694162c37230ce69e9d486c9154f60f0"
+    },
+    "DIAGNOSTIC_TAIL_016.json": {
+      "bytes": 5943,
+      "sha256": "ae45b34dca0b56568540f3a1044f3e5e358937d11ec4a37acf252e7e0b16e7e6"
+    },
+    "DIAGNOSTIC_TAIL_032.json": {
+      "bytes": 5937,
+      "sha256": "fd1c8134fc1af17ea70d011ace4cf0bdf2329688a922dab648c0f1d4c3cab0ab"
+    },
+    "DIAGNOSTIC_TAIL_058.json": {
+      "bytes": 5933,
+      "sha256": "9877b62fd6c5b807804db3ee6d86c153ad8c2d3ed729896a1329205a6badbc13"
+    },
+    "ENDPOINTS.json": {
+      "bytes": 3165,
+      "sha256": "151336180983f58951c089e640a7415aea181b0d37ea68e185eb4b34a8d516fd"
+    },
+    "EVENT_SUMMARY.csv": {
+      "bytes": 42495,
+      "sha256": "db0f737540f477b8539a7e9433f3571806902321d23b3a4e974797a4e4354488"
+    },
+    "FORECAST_FOLLOWERS.csv": {
+      "bytes": 82288,
+      "sha256": "a321f0f816a88751a25220f52d5c8fba1115df79992f9ae1f8ae3fa05723c401"
+    },
+    "FORECAST_RESPONSES.csv": {
+      "bytes": 4624,
+      "sha256": "1e1ceea33500771eb9cff3bfc721cfdc8306f1231621945102d1428fd9bc19f9"
+    },
+    "PER_REQUEST.csv": {
+      "bytes": 218387,
+      "sha256": "bc0a5537d6ee3741939812a0db1e4f1a0269015b0d020855b1652905422805e1"
+    },
+    "QUALIFICATION.json": {
+      "bytes": 4564,
+      "sha256": "45b54244e46d0380198c9678feaaa867b43142f0215649c60de44fd4e5681e39"
+    },
+    "REPEAT_TOTALS.csv": {
+      "bytes": 578,
+      "sha256": "91b5f112affff7cefa590926cea0b928318bb5d3782b8f22a03dd8c8b96a829d"
+    },
+    "REPORT.md": {
+      "bytes": 4930,
+      "sha256": "70570ba4030d846dc9fdb5646648831d4e0ca581bd63118fcbe55dd853430df8"
+    },
+    "RUN.json": {
+      "bytes": 22613,
+      "sha256": "bfdfa0d5e185e2acc422a14578c081919aa5bc780f4ad08b5983869a2420611f"
+    },
+    "SERVING_SUMMARY.json": {
+      "bytes": 5214,
+      "sha256": "3d3063f915c1fe0ce1ef574ffdf0c9705cb52a060a694e1dd0fb1d1c53564067"
+    },
+    "TRAINING_COSTS.json": {
+      "bytes": 384876,
+      "sha256": "f73c3439d7df451b5b3ed9c9d2cea51503042348be8753c0711ad173ef3da975"
+    },
+    "WARMUPS.csv": {
+      "bytes": 6179,
+      "sha256": "3674dbf9ceee3bd82f5d68adbd11bc3912352290061a49dd9e4ff91fd2332d93"
+    },
+    "WORK_ACCOUNTING.json": {
+      "bytes": 5476,
+      "sha256": "310e69e37575b69c335f244c9713b0cf394cfc436e34a226f4549e2713fd0d16"
+    }
+  }
+}

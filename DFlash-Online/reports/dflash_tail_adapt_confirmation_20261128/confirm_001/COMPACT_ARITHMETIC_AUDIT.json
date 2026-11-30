@@ -1,0 +1,113 @@
+{
+  "status": "ANALYZED",
+  "scope": "Independent CPU arithmetic and compact receipt consistency; no model rerun or raw token revalidation.",
+  "checks": [
+    "1024 unique paired request ordinals",
+    "6144 scored and48 warmup rows",
+    "Complete2048 request-arm groups",
+    "Every paired timing equals its3-repeat mean; counts/termination invariant; all valid",
+    "24 balanced activations each256 scheduled requests and2 valid warmups",
+    "Shared10000 PCG64 draw hash",
+    "Exact independent request_latency_s_degradation_pct",
+    "Exact independent native_generate_s_degradation_pct",
+    "Exact independent cache_maintenance_s_degradation_pct",
+    "Exact independent residual_s_degradation_pct",
+    "Exact independent verification_call_reduction_pct",
+    "Call outcome counts",
+    "Latency outcome counts",
+    "Gross/net call savings",
+    "TAIL exactly55 events4\u201358",
+    "TAIL committed presentation and finite loss summaries",
+    "TAIL qualification exact restore",
+    "TAIL event cost table agrees with receipts",
+    "ADAPT exactly55 events4\u201358",
+    "ADAPT committed presentation and finite loss summaries",
+    "ADAPT qualification exact restore",
+    "ADAPT event cost table agrees with receipts",
+    "No unresolved work or production replay excess",
+    "Final and committed counters",
+    "Two temporary updates and256 diagnostic forwards",
+    "Campaign card-hours include all4 attempts and original failure"
+  ],
+  "metrics": {
+    "request_latency_s_degradation_pct": {
+      "value": -0.11428040182759336,
+      "ci95": [
+        -0.31128753218369054,
+        0.08245703751863284
+      ]
+    },
+    "native_generate_s_degradation_pct": {
+      "value": -0.09808852178381233,
+      "ci95": [
+        -0.2979050810150538,
+        0.09979845421603666
+      ]
+    },
+    "cache_maintenance_s_degradation_pct": {
+      "value": -0.045570562667462955,
+      "ci95": [
+        -0.3697489314243521,
+        0.2731527825059131
+      ]
+    },
+    "residual_s_degradation_pct": {
+      "value": -0.679611003383418,
+      "ci95": [
+        -1.5186502399202162,
+        0.10828368113762338
+      ]
+    },
+    "verification_call_reduction_pct": {
+      "value": 0.1013737896319089,
+      "ci95": [
+        -0.1032331364447342,
+        0.3058290265104923
+      ]
+    }
+  },
+  "repeat_degradation_pct": {
+    "0": -0.11143696872556452,
+    "1": -0.10548012225745085,
+    "2": -0.12592202053159918
+  },
+  "group_degradation_pct": {
+    "0": -0.03481645215089868,
+    "1": -0.05314865340686481,
+    "2": 0.03369364638503569,
+    "3": -0.40208870669592445
+  },
+  "training_cost_s": {
+    "TAIL": {
+      "training_s": 34250.55413007364,
+      "teacher_preparation_s": 494.4830465391278,
+      "checkpoint_save_s": 1387.8302145712078,
+      "export_s": 1020.2644696496427
+    },
+    "ADAPT": {
+      "training_s": 37488.909049510956,
+      "teacher_preparation_s": 481.9138665162027,
+      "checkpoint_save_s": 1387.6714575514197,
+      "export_s": 1019.4251155406237
+    }
+  },
+  "elapsed_hours": 31.54698124382231,
+  "occupied_card_hours": 60.52422225031588,
+  "selection": "ADAPT",
+  "interpretation": "Observed latency reduction0.1142804%; degradation CI[-0.3112875%,+0.0824570%] supports predeclared+0.1% bound but includes zero and does not establish faster serving. Call-count reduction0.1013738% CI crosses zero.",
+  "reporting_caveat": "REPORT request wins/regressions/ties410/383/231 describes verifier calls. Timing wins/regressions/ties are534/490/0.",
+  "fallacy_scan": {
+    "coverage": "11/11",
+    "simpson": "No sign reversal between aggregate and any repeat; groups are heterogeneous and summarized separately.",
+    "ecological": "No per-request universal gain claimed; observed outcome counts retained.",
+    "berkson": "Input-only eligible OpenCode panel; inference limited to eligible population.",
+    "collider": "No post-outcome conditioning identified in compact evidence.",
+    "base_rate": "Forecast denominators reported elsewhere; primary result uses all1024requests.",
+    "regression_to_mean": "Fixed endpoints and panel, no outcome-selected extreme subgroup.",
+    "survivorship": "All6144 scored slots retained; original infrastructure failure retained.",
+    "look_elsewhere": "Single predeclared primary selection rule; other metrics descriptive.",
+    "forking_paths": "Declared signs/threshold/bootstrap reproduced without changes.",
+    "causal": "Within-trajectory diagnostics cannot identify causal benefit; serving comparison limited to these endpoints.",
+    "reverse_causality": "Fixed frozen forecast precedes one-event outcomes; no reverse-causal claim."
+  }
+}

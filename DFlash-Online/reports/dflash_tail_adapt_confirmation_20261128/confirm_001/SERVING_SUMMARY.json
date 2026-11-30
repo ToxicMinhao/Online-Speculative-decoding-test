@@ -1,0 +1,185 @@
+{
+  "requests": 1024,
+  "totals": {
+    "TAIL": {
+      "request_latency_s": 1019.9031243647138,
+      "native_generate_s": 991.0092957156401,
+      "cache_maintenance_s": 0.4546427552898725,
+      "residual_s": 28.439185893783964,
+      "output_tokens": 416977.0,
+      "verification_calls": 57214.0,
+      "accepted_draft_tokens": 359727.0,
+      "native_accepted_draft_tokens": 358739.0,
+      "committed_progress": 415953.0,
+      "native_accepted_per_call": 6.270126192889852,
+      "stop_clipped_accepted_per_call": 6.28739469360646,
+      "committed_per_call": 7.270126192889852,
+      "repeat_totals": {
+        "request_latency_s": [
+          1019.7306918464601,
+          1019.9208355024457,
+          1020.0578457452357
+        ],
+        "native_generate_s": [
+          990.8052484430373,
+          991.0432401932776,
+          991.1793985106051
+        ],
+        "cache_maintenance_s": [
+          0.449488740414381,
+          0.4567926600575447,
+          0.4576468653976917
+        ],
+        "residual_s": [
+          28.47595466300845,
+          28.420802649110556,
+          28.420800369232893
+        ]
+      },
+      "termination_counts": {
+        "eos": 1019,
+        "length": 5
+      }
+    },
+    "ADAPT": {
+      "request_latency_s": 1018.7375749759376,
+      "native_generate_s": 990.0372293467324,
+      "cache_maintenance_s": 0.4544355720281601,
+      "residual_s": 28.245910057177145,
+      "output_tokens": 416977.0,
+      "verification_calls": 57156.0,
+      "accepted_draft_tokens": 359775.0,
+      "native_accepted_draft_tokens": 358797.0,
+      "committed_progress": 415953.0,
+      "native_accepted_per_call": 6.277503674154945,
+      "stop_clipped_accepted_per_call": 6.29461473861012,
+      "committed_per_call": 7.277503674154945,
+      "repeat_totals": {
+        "request_latency_s": [
+          1018.5943348743021,
+          1018.8450217582285,
+          1018.7733682952821
+        ],
+        "native_generate_s": [
+          989.8565392903984,
+          990.1542431339622,
+          990.1009056158364
+        ],
+        "cache_maintenance_s": [
+          0.4498499147593975,
+          0.4558109976351261,
+          0.45764580368995667
+        ],
+        "residual_s": [
+          28.287945669144392,
+          28.23496762663126,
+          28.214816875755787
+        ]
+      },
+      "termination_counts": {
+        "eos": 1019,
+        "length": 5
+      }
+    }
+  },
+  "contrasts": {
+    "ADAPT_vs_TAIL": {
+      "candidate": "ADAPT",
+      "baseline": "TAIL",
+      "request_latency_s_degradation_pct": {
+        "value": -0.11428040182759336,
+        "ci95": [
+          -0.31128753218369054,
+          0.08245703751863284
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.09808852178381233,
+        "ci95": [
+          -0.2979050810150538,
+          0.09979845421603666
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -0.045570562667462955,
+        "ci95": [
+          -0.3697489314243521,
+          0.2731527825059131
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "residual_s_degradation_pct": {
+        "value": -0.679611003383418,
+        "ci95": [
+          -1.5186502399202162,
+          0.10828368113762338
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.1013737896319089,
+        "ci95": [
+          -0.1032331364447342,
+          0.3058290265104923
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 410,
+      "regressions": 383,
+      "ties": 231,
+      "gross_calls_saved": 745,
+      "gross_calls_added": 687,
+      "net_calls_saved": 58,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 534,
+          "regressions": 490,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 535,
+          "regressions": 489,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 500,
+          "regressions": 524,
+          "ties": 0
+        },
+        "residual_s": {
+          "wins": 496,
+          "regressions": 528,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "decision": {
+    "selected": "ADAPT",
+    "observed_degradation_pct": -0.11428040182759336,
+    "threshold_pct": 0.1,
+    "criterion": "Unrounded observed summed complete-request mean latency degradation <=+0.1%",
+    "degradation_bound_supported": true,
+    "speed_improvement_supported": false,
+    "uncertainty": "Confidence bounds are separate; no significance or secondary-metric veto is added"
+  },
+  "generation_accounting": {
+    "scored": 6144,
+    "warmups": 48,
+    "activations": 24,
+    "completed": 6192,
+    "valid": 6192
+  },
+  "bootstrap": {
+    "seed": 20261128,
+    "generator": "PCG64",
+    "draws": 10000,
+    "unit": "paired whole request",
+    "percentiles": "linear2.5/97.5",
+    "draw_sha256": "cb710fafcb388df22a7685277bdfc83ca4931620c491834ac92bce96e8b92668",
+    "shared_across_metrics": true
+  },
+  "timing_scope": "Residual=request-native-cache; measured components may overlap; no clipping"
+}
