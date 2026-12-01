@@ -1,0 +1,226 @@
+.........................FF...................................FFFF...... [ 54%]
+............................................................             [100%]
+=================================== FAILURES ===================================
+___ test_original_e4_metadata_checked_before_new_contract_and_exact_restore ____
+
+tmp_path = PosixPath('/data/sources/minhao/tmp/pytest-of-root/pytest-13/test_original_e4_metadata_chec0')
+
+    def test_original_e4_metadata_checked_before_new_contract_and_exact_restore(tmp_path):
+        from safetensors.torch import save_file
+        rng = capture_rng()
+        try:
+>           shared, context = boundary_fixture(event=4)
+
+tests/test_adapt_cumulative_training.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adapt_online_refresh_training.py:20: in boundary_fixture
+    state, _ = own_state('K', event)
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+____ test_own_boundary_preserves_four_original_events_and_explicit_metadata ____
+
+    def test_own_boundary_preserves_four_original_events_and_explicit_metadata():
+>       state, context = boundary_fixture(arm='CUMULATIVE', event=7)
+
+tests/test_adapt_cumulative_training.py:188: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adapt_online_refresh_training.py:20: in boundary_fixture
+    state, _ = own_state('K', event)
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_____ test_actual_adapt_history_and_bootstrap_are_identical_in_both_forks ______
+
+    def test_actual_adapt_history_and_bootstrap_are_identical_in_both_forks():
+>       state, trainer = boundary_fixture(event=4)
+
+tests/test_adapt_online_refresh_training.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adapt_online_refresh_training.py:20: in boundary_fixture
+    state, _ = own_state('K', event)
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_________ test_foreign_arm_partial_counters_and_changed_objective_fail _________
+
+    def test_foreign_arm_partial_counters_and_changed_objective_fail():
+        for mutate in (lambda s: s.update(experiment_arm='FROZEN'),
+                       lambda s: s.update(global_step=895),
+                       lambda s: s['events'][5].update(method='ONLINE'),
+                       lambda s: s['events'][5].update(event_id='event_007'),
+                       lambda s: s['events'][5]['records'][0]['response_observation']['prefix_allocation'].update(mass_violations=1)):
+>           state, trainer = boundary_fixture()
+
+tests/test_adapt_online_refresh_training.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_adapt_online_refresh_training.py:20: in boundary_fixture
+    state, _ = own_state('K', event)
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___ test_warm_bf16_state_and_rng_load_remain_independent_of_experiment_label ___
+
+    def test_warm_bf16_state_and_rng_load_remain_independent_of_experiment_label():
+        rng = capture_rng()
+        try:
+>           state, _ = own_state('K', 4)
+
+tests/test_adapt_online_refresh_training.py:82: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_ test_parent_restoration_checks_original_adapt_metadata_and_exact_loaded_state _
+
+tmp_path = PosixPath('/data/sources/minhao/tmp/pytest-of-root/pytest-13/test_parent_restoration_checks0')
+
+    def test_parent_restoration_checks_original_adapt_metadata_and_exact_loaded_state(tmp_path):
+        from safetensors.torch import save_file
+        rng = capture_rng()
+        try:
+>           source, _ = own_state('K', 3)
+
+tests/test_adapt_online_refresh_training.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_full_k_training.py:24: in own_state
+    original=configuration(17)
+tests/test_ok_coding_training.py:29: in configuration
+    raw = yaml.safe_load((Path(__file__).parents[1]/'configs/osd.yaml').read_text())
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+E       FileNotFoundError: [Errno 2] No such file or directory: '/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/configs/osd.yaml'
+
+/data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=============================== warnings summary ===============================
+training/specforge/modeling/draft/llama3_eagle.py:33
+  /data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/training/specforge/modeling/draft/llama3_eagle.py:33: UserWarning: flash_attn is not found, falling back to flex_attention. Please install flash_attn if you want to use the flash attention backend.
+    warnings.warn(
+
+../../../../conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/site-packages/torch/jit/_script.py:365: 14 warnings
+  /data/conda_envs/minhao/dflash_specforge_20261022/lib/python3.12/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_adapt_cumulative_training.py::test_original_e4_metadata_checked_before_new_contract_and_exact_restore
+FAILED tests/test_adapt_cumulative_training.py::test_own_boundary_preserves_four_original_events_and_explicit_metadata
+FAILED tests/test_adapt_online_refresh_training.py::test_actual_adapt_history_and_bootstrap_are_identical_in_both_forks
+FAILED tests/test_adapt_online_refresh_training.py::test_foreign_arm_partial_counters_and_changed_objective_fail
+FAILED tests/test_adapt_online_refresh_training.py::test_warm_bf16_state_and_rng_load_remain_independent_of_experiment_label
+FAILED tests/test_adapt_online_refresh_training.py::test_parent_restoration_checks_original_adapt_metadata_and_exact_loaded_state
+6 failed, 126 passed, 15 warnings in 58.96s

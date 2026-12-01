@@ -1,0 +1,212 @@
+{
+  "status": "completed",
+  "execution_commit": "74cf551b1616176d0339dd0a223875fde9abf49b",
+  "root": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001",
+  "scientific_reference": "6ce55605963aa2ec2dcbf5af41f03fd5c0f39a1e",
+  "endpoints": {
+    "CURRENT": {
+      "event": 6,
+      "checkpoint": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/trainer/events/event_006/export",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/trainer/events/event_006/training_state.pt",
+      "global_step": 768,
+      "presentations": 1536,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "CURRENT",
+        "completed_event": 6,
+        "global_step": 768,
+        "presentations": 1536,
+        "parent_history_unchanged": true,
+        "inherited_events": 4,
+        "cumulative_history": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      }
+    },
+    "JOINT_SOFT": {
+      "event": 6,
+      "checkpoint": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/trainer/events/event_006/export",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/trainer/events/event_006/training_state.pt",
+      "global_step": 768,
+      "presentations": 1536,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "JOINT_SOFT",
+        "completed_event": 6,
+        "global_step": 768,
+        "presentations": 1536,
+        "parent_history_unchanged": true,
+        "inherited_events": 4,
+        "cumulative_history": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      }
+    }
+  },
+  "commands": {
+    "COMMANDS.json": {
+      "prepare": {
+        "command": [
+          "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+          "/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/experiments/adapt_low_continuation_pilot/run.py",
+          "--shared-root",
+          "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+          "--cpu-root",
+          "/data/sources/minhao/runs/dflash_adapt_low_continuation_cpu_20261201/cpu_001",
+          "--root",
+          "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001",
+          "--prepare-only"
+        ],
+        "cwd": "/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online",
+        "status": "completed"
+      },
+      "launches": [
+        {
+          "command": [
+            "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+            "/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online/experiments/adapt_low_continuation_pilot/run.py",
+            "--shared-root",
+            "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+            "--cpu-root",
+            "/data/sources/minhao/runs/dflash_adapt_low_continuation_cpu_20261201/cpu_001",
+            "--root",
+            "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001"
+          ],
+          "cwd": "/data/sources/minhao/adapt_low_continuation_gpu_source_20261201_001/DFlash-Online",
+          "resume": false
+        }
+      ],
+      "report": {
+        "call": "experiments.adapt_low_continuation_pilot.report.write_report(plan)",
+        "invoked_by": "launch",
+        "epoch": 1796124001.2221382
+      }
+    }
+  },
+  "serving_configuration": {
+    "precision": "bfloat16",
+    "attention": "fa3",
+    "greedy": true,
+    "draft_layers": 5,
+    "block_size": 16,
+    "max_new_tokens": 2048,
+    "context_limit": 4096,
+    "physical_context_length": 4112,
+    "concurrency": 1,
+    "feedback_capture": false,
+    "cuda_graphs": true
+  },
+  "configs": {
+    "ADAPT": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/sealed/ADAPT.yaml"
+  },
+  "original_training_horizon": 7424,
+  "shared_root": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+  "cpu_root": "/data/sources/minhao/runs/dflash_adapt_low_continuation_cpu_20261201/cpu_001",
+  "new_work": {
+    "committed_new": {
+      "adam": 512,
+      "presentations": 1024,
+      "feedback": 512
+    },
+    "inherited_common_E4": [
+      512,
+      1024,
+      4
+    ],
+    "final_each_arm": [
+      768,
+      1536,
+      6
+    ],
+    "diagnostic_reads": 512,
+    "diagnostic_forwards": 512,
+    "serving": {
+      "scored": 768,
+      "warmups": 24,
+      "activations": 12,
+      "completed": 792,
+      "valid": 792
+    },
+    "physical": {
+      "CURRENT": {
+        "attempted": {
+          "production.feedback_generation": 256,
+          "production.teacher_preparation": 256,
+          "startup.response_forward": 2,
+          "startup.response_backward": 2,
+          "startup.adam": 0,
+          "production.diagnostic_response_forward": 256,
+          "production.response_forward": 512,
+          "production.response_backward": 512,
+          "production.presentation": 512,
+          "production.adam": 256
+        },
+        "completed": {
+          "production.feedback_generation": 256,
+          "production.teacher_preparation": 256,
+          "startup.response_forward": 2,
+          "startup.response_backward": 2,
+          "startup.adam": 0,
+          "production.diagnostic_response_forward": 256,
+          "production.response_forward": 512,
+          "production.response_backward": 512,
+          "production.presentation": 512,
+          "production.adam": 256
+        },
+        "failures": [],
+        "separately_observed_work": [],
+        "reconciled_failures": [],
+        "unresolved": []
+      },
+      "JOINT_SOFT": {
+        "attempted": {
+          "production.feedback_generation": 256,
+          "production.teacher_preparation": 256,
+          "startup.response_forward": 2,
+          "startup.response_backward": 2,
+          "startup.adam": 0,
+          "production.diagnostic_response_forward": 256,
+          "production.response_forward": 512,
+          "production.response_backward": 512,
+          "production.presentation": 512,
+          "production.adam": 256
+        },
+        "completed": {
+          "production.feedback_generation": 256,
+          "production.teacher_preparation": 256,
+          "startup.response_forward": 2,
+          "startup.response_backward": 2,
+          "startup.adam": 0,
+          "production.diagnostic_response_forward": 256,
+          "production.response_forward": 512,
+          "production.response_backward": 512,
+          "production.presentation": 512,
+          "production.adam": 256
+        },
+        "failures": [],
+        "separately_observed_work": [],
+        "reconciled_failures": [],
+        "unresolved": []
+      },
+      "serving": {
+        "attempted": {
+          "production.activation": 12,
+          "production.warmup_generation": 24,
+          "production.scored_generation": 768
+        },
+        "completed": {
+          "production.activation": 12,
+          "production.warmup_generation": 24,
+          "production.scored_generation": 768
+        },
+        "failures": [],
+        "separately_observed_work": [],
+        "reconciled_failures": [],
+        "unresolved": []
+      }
+    }
+  },
+  "predictor_policy": "Fixed within E5/E6; cumulative own labels; P7/J7 saved only"
+}

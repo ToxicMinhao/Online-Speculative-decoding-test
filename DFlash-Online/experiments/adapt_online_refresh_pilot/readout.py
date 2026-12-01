@@ -100,7 +100,7 @@ def seal_bindings(trainer, features, indices, path, *, event):
 
 
 def read_boundary(trainer, bindings, output, *, phase, event, p0_model=None,
-                  deployed_model=None, predictor_version=None):
+                  deployed_model=None, predictor_version=None, score_fn=None):
     """Reuse the current model; the wrapper creates neither model nor optimizer.
 
     Each response uses the native eval/no_grad path, preserving RNG, mode,
@@ -140,7 +140,8 @@ def read_boundary(trainer, bindings, output, *, phase, event, p0_model=None,
             receipt = adapter.read_response(binding, directory / name)
             validate_receipt(receipt, binding, endpoint)
             if forecasts is not None:
-                score = score_predictions(receipt, binding, forecasts, predictor_version)
+                scorer = score_predictions if score_fn is None else score_fn
+                score = scorer(receipt, binding, forecasts, predictor_version)
                 write_json(directory / ('SCORING_' + name), score)
                 status['parent_scoring_s'] += score['wall_s']
             status['receipts'].append(name)

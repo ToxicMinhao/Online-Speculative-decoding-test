@@ -239,6 +239,8 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
     refresh_predictor = continuation.refresh if continuation is not None else arm == 'ONLINE'
     if continuation is not None:
         boundary = continuation.boundary
+        read_boundary = getattr(continuation, 'read_boundary', read_boundary)
+        complete_transition = getattr(continuation, 'complete_transition', complete_transition)
     root, base = Path(plan['root']), Path(plan['root'])/'arms'/arm
     base.mkdir(parents=True, exist_ok=resume)
     previous = read(base/'STATUS.json') if resume and (base/'STATUS.json').exists() else {}
@@ -372,7 +374,9 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
                     completed_readout(output, ledger.call,
                         {'diagnostic_response_forward':sum(bool(row['anchors']) for row in bindings['features'])},
                         'pre_event_readout', read_boundary, trainer, bindings, output, phase='before', event=event,
-                        p0_model=p0, deployed_model=record['predictor_model'], predictor_version=record['predictor_version'])
+                        p0_model=p0, deployed_model=record['predictor_model'], predictor_version=record['predictor_version'],
+                        **(continuation.before_kwargs(history, event) if continuation is not None
+                           and hasattr(continuation, 'before_kwargs') else {}))
                 save_phase(state_path, record, 'before_ready')
             if not phase_at_least(record, 'trained'):
                 if record['phase'] == 'training':
