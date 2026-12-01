@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "reference_root": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001",
+  "output_root": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/cpu_replay",
+  "responses": 64,
+  "blocks": 4096,
+  "repairs": 2991,
+  "views": [
+    "BETA",
+    "CURRENT",
+    "JOINT_GATED",
+    "JOINT_SOFT",
+    "COMMON_SCORE"
+  ],
+  "tables": {
+    "REPAIR_ALLOCATIONS": 14955,
+    "RESPONSE_ALLOCATIONS": 320,
+    "SCORES": 15,
+    "COEFFICIENTS": 15,
+    "MOVEMENT": 10,
+    "MOVEMENT_RESPONSES": 640,
+    "CROSSOVERS": 320,
+    "PREVALENCE": 5
+  },
+  "shared_before_observations_exact": true,
+  "current_parity": true,
+  "common_ratios_monotone": true,
+  "predictor_fit_calls": 0,
+  "checkpoint_loads": 0,
+  "draft_forwards": 0,
+  "optimizer_steps": 0,
+  "generations": 0,
+  "predictor_versions": {
+    "CURRENT": "P5",
+    "JOINT": "J5"
+  },
+  "observation_scope": "PR73 shared-parent pre-E5 only; at most64 diagnostic anchors per response",
+  "arithmetic": "FP32 coefficients; FP64 descriptive summaries of realized coefficients",
+  "outcome_gate": false,
+  "wall_s": 3.321636840701103,
+  "process_peak_rss_bytes": 926654464
+}

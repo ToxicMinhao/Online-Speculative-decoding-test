@@ -1,0 +1,1627 @@
+{
+  "status": "passed",
+  "checks": 170614,
+  "failures": [],
+  "events": [
+    {
+      "arm": "COMMON_SCORE",
+      "event": 5,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 3234
+    },
+    {
+      "arm": "COMMON_SCORE",
+      "event": 6,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 3242
+    }
+  ],
+  "elapsed_s": 3.672299426048994,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261201,
+    "unit": "whole response",
+    "pooled": "stratified by event",
+    "weighting": "equal eligible responses; equal blocks within response; equal followers within block"
+  },
+  "independence": "Separate arithmetic implementation; same author and shared context as production report. No independent model replication.",
+  "scope": "Raw COMMON_SCORE matched-prefix outcomes and forecast joins/probabilities/losses/intervals only; CURRENT shadow models are read from the explicit retained reference root. Serving and budgets audited separately.",
+  "numerical_comparisons": {
+    "cpu_report_arithmetic": {
+      "rtol": 5e-12,
+      "atol": 5e-12
+    },
+    "inherited_fp32_forecast": {
+      "rtol": 2e-06,
+      "atol": 2e-07
+    }
+  },
+  "files": {
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/BINDINGS.json": {
+      "bytes": 95503,
+      "sha256": "0336e00bace8967289ba9c0cd599e71f25ba67027e998b319415b687ffe916c9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/TRANSITION.json": {
+      "bytes": 15736038,
+      "sha256": "6bed996d09456a65b8d8b5b708e84ac6a2f43da1c3ceac68f8908d67a70a17b2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/PREDICTOR_PUBLICATION.json": {
+      "bytes": 31122277,
+      "sha256": "9deed5e916cb88bf55a14d3f6e60c3844359f12a9066534ed1cbe8725f0005ac"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/STATE.json": {
+      "bytes": 39702531,
+      "sha256": "3f51ab2f561d7009080f59911a951a2e31b89e84200fb2c19f5fed10ba7e33c1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/STATE.json": {
+      "bytes": 24202989,
+      "sha256": "0a7c38e003712ef4df4f27465962d0f11990cf2f96b49234ef51ff3636df56d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/000.json": {
+      "bytes": 412046,
+      "sha256": "b6d97e02de364f7ec2d7145f32d866e9409a68c5fd56940bbed1ea35274b0ffc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/000.json": {
+      "bytes": 411710,
+      "sha256": "669d2824e9c8fe00216ea64cccfb134a63f3430a6b89627a845bd69fac61c3e2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_000.json": {
+      "bytes": 105088,
+      "sha256": "9b2a00e2c1472524adcd77db7ff90f16c6c2e2f28128f5fd9487d71d2d10f71c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/001.json": {
+      "bytes": 412222,
+      "sha256": "4e8ad5159a1a51d65d7ede5985f4cc2284ffb0f35739807ff5c86f48b3778e2f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/001.json": {
+      "bytes": 413120,
+      "sha256": "cfca55c3f2c83fab25a5cd4d06a6363cee89048381e8604ab9e477a82e9b8842"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_001.json": {
+      "bytes": 96748,
+      "sha256": "302bdd1055577995620f020f1cd2d7d791e12aaaf7e461471c3e1575d183f1ca"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/002.json": {
+      "bytes": 415615,
+      "sha256": "0fd361ec30310ef95859e53c05fc8e81774dc74e0f8715744c14fec80cb63d57"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/002.json": {
+      "bytes": 416730,
+      "sha256": "49568e1ea6fbe702d8602e643b8e2b3264fb46c21a389c1dfe66e64145793391"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_002.json": {
+      "bytes": 142543,
+      "sha256": "20dcaf81e35579dc0a476afc3e6084ea35e5fd18e94361bd7cedb9c1a7ab694e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/003.json": {
+      "bytes": 410829,
+      "sha256": "82cbc046effbffd18fb235cec1ed2fccbf1fef6b42afb3e2b3eab0c0f886de3b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/003.json": {
+      "bytes": 412442,
+      "sha256": "63f9e6028f98a3da4ae36a524bc2e050c1bf345a0dfc5d8a865882936e2c1176"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_003.json": {
+      "bytes": 120846,
+      "sha256": "e60d91994bd4e5c5ebee8b2160e11e0b4dce84388c572c86c4789f4affe3cf6a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/004.json": {
+      "bytes": 410606,
+      "sha256": "4e871009d8132603e92c261967dbea0776532b76f551e65957b94217d9cd8b49"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/004.json": {
+      "bytes": 412917,
+      "sha256": "7ca9e7035b2139bde58676e458d6a8ed518236b86ce223e653e1c806fc708732"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_004.json": {
+      "bytes": 134011,
+      "sha256": "fd425312bf6fbe71a9acb49982a32e50012bc6f0734bc9c9007fbb4786c11bc7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/005.json": {
+      "bytes": 404577,
+      "sha256": "6b7ea28fedf0e4f52b1741b76f5f7c66fc254dd721b1fba0275aa5f48ae101e3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/005.json": {
+      "bytes": 406046,
+      "sha256": "c94cb69167a0d18394b32244a74f3e4e82a6e5c6151cb1cf7e76edc956e06212"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_005.json": {
+      "bytes": 77781,
+      "sha256": "2b7cb1519acbc11d1955267569673c541c84f5a4eade212e457ac0f8fd6246db"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/006.json": {
+      "bytes": 411565,
+      "sha256": "6b00002a1b9be2649a4535ade51d9a91a616d1a6cfaa165aa6a4e7061ea7e7bb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/006.json": {
+      "bytes": 413150,
+      "sha256": "36e5ca2bcf62fa4140cbc15a67d26684abfc38b873c8f0e1b3e71f2c15c44891"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_006.json": {
+      "bytes": 100510,
+      "sha256": "3930974025358345cf3e931e474c8789930d59cc7f8cd67c58422b9b7b0f738a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/007.json": {
+      "bytes": 409833,
+      "sha256": "2ba45c7dab1b80e6e865a4724167baed1f365f8780f2ee04664a64884c812500"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/007.json": {
+      "bytes": 410651,
+      "sha256": "735a405675a02bb5828f7b32c75c118c6ca67d4199478c11152cbf5673314f6f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_007.json": {
+      "bytes": 67505,
+      "sha256": "77a661b762d9e6b2ac03032728e0acd56993353af0051a331735f2adcd117b00"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/008.json": {
+      "bytes": 416511,
+      "sha256": "c9a1eea3cfb27caf14a38730caea5a5061bd616f1262edc95801e3e7f817b65b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/008.json": {
+      "bytes": 417668,
+      "sha256": "2df6e30bdbf2b0a34968860e7285139b1791d2d5cdb142fbfa26431bb9135b5d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_008.json": {
+      "bytes": 81956,
+      "sha256": "cff15a8c6e2d414a73f2f10571325e3cc518d6dcb5697137154d1122c48231e8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/009.json": {
+      "bytes": 413736,
+      "sha256": "3dd912f35bb85c0679f79b6a2d2c376d06861e512d7cb25e87cc18b66f13e08d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/009.json": {
+      "bytes": 414983,
+      "sha256": "04246e49e4c23b7f0dc958828f351a4fab60fe40bed62324aa5daf9445a23dfa"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_009.json": {
+      "bytes": 115807,
+      "sha256": "b466637b8672074a328a8d9544b70a6eb6f59dbc5c8ae90c27ed241f7219381a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/010.json": {
+      "bytes": 411569,
+      "sha256": "3ff4e638c72db057cb30ca71a174e2e78fcfc604dc7d0600ae30f8c1eea23b1d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/010.json": {
+      "bytes": 412989,
+      "sha256": "692172c8d9ea645ff90bd6560814ee28edd667ef969904ea57a853b7db32008b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_010.json": {
+      "bytes": 103088,
+      "sha256": "24a7d155c673acba2a133106282ee9bd21e91eb3b8c8b0fe77d505c350de97cf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/011.json": {
+      "bytes": 408126,
+      "sha256": "531657580ebcb31a52380fa5b19aa3f46047aa902fd614b76c59f683b6b4f6ea"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/011.json": {
+      "bytes": 409795,
+      "sha256": "31888581cd38effac650dd4e2b86d1e8dd6a1942194f5460a24fec6026034f0e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_011.json": {
+      "bytes": 79871,
+      "sha256": "b61a00ac5b51c9decc69cd5e6b97ef32c1ef48fc316aaea9c90d7cbdb18ba172"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/012.json": {
+      "bytes": 404896,
+      "sha256": "073c93e46362f7f65baa733265edd287c394def604db519a9d79e9322c4f11ad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/012.json": {
+      "bytes": 407412,
+      "sha256": "797e64245e14e49b223233ece57adec53f2529a38a49c4ae65455cd8b1792965"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_012.json": {
+      "bytes": 97032,
+      "sha256": "9132caab4aa2cd59f0df9c925de1d4c79df6105a999ae92774901c16228401e1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/013.json": {
+      "bytes": 405337,
+      "sha256": "e789ab7406f0fcdf50e9d47dab2fe7a13716d0f92065698483349f6639125f2b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/013.json": {
+      "bytes": 406584,
+      "sha256": "f6f2113e911ea660796eecc71ae0320bec64432ab96455bfadf6001fce944b63"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_013.json": {
+      "bytes": 155283,
+      "sha256": "f02e32a1352c43728c48345d9015665821c14c2e1d88b4d4029e4ea97e6cf186"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/014.json": {
+      "bytes": 412421,
+      "sha256": "b505b6a6bd1b90aead6317b036bb3292147e524732858a9a18ef429f75d657c9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/014.json": {
+      "bytes": 413838,
+      "sha256": "3bec49999efc7b46f8644b07caab9d1c8f82ef0984d206590fb541c23d4ce4f8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_014.json": {
+      "bytes": 123054,
+      "sha256": "14f549f655f9072f2e80ff513f90c9cce70399e420c43cff0c511710f86396d7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/015.json": {
+      "bytes": 414562,
+      "sha256": "3dafe695256116c261db4d77a5fdb764f0120cae2c693c3bf9b464a6b466d367"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/015.json": {
+      "bytes": 416135,
+      "sha256": "32feffbdebedee0fa90de7bc869e796de63d3aee2af8d6ea44a818ee4ec076ba"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_015.json": {
+      "bytes": 81018,
+      "sha256": "ed06278770c4f4c85a60e86c1833e562c5c2cfa2efcab8438c6748793b4ef6e6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/016.json": {
+      "bytes": 414166,
+      "sha256": "39d0cc99016ebf538a1f9df7733e560e5ddaf7663afc4b874e61cd982478974c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/016.json": {
+      "bytes": 415576,
+      "sha256": "5bd1433d1af34e9778bfec94612b96cb4be468bce1940c28d54d107dcac39052"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_016.json": {
+      "bytes": 81487,
+      "sha256": "732b6256b73d2d49bced1002be35df444d0453cc1c099f864d81be1c21447ccc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/017.json": {
+      "bytes": 413465,
+      "sha256": "c8f128831ac1169900179e3ce72eb66d474474ee7d48dc168a5bb15153446c04"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/017.json": {
+      "bytes": 414055,
+      "sha256": "6db1df34f7a90e550dbc1f007114f64fcb55cad7dd4b057af9ad8c73c88697bb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_017.json": {
+      "bytes": 82387,
+      "sha256": "3b3a4e9cd98af173d50bf16e0f370099a6918274a0cbf4dcdb8f7c545b3d3443"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/018.json": {
+      "bytes": 405064,
+      "sha256": "62768fdccd9319a3dd984ca6e0a9cdf4d6408a2f319e478de0f6e1ac26a34312"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/018.json": {
+      "bytes": 408093,
+      "sha256": "aa84e2e19ab60ebc5447b781d7623fe59b7f6569dbd1afc66e3caa45247acbb7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_018.json": {
+      "bytes": 59540,
+      "sha256": "dbed65dcd879b366d415b8b3eb38a199ccb13b78ba4f6a3237ec8367b1de3970"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/019.json": {
+      "bytes": 406502,
+      "sha256": "ace5ea19dc0ccabe124e3d9628c55c369a298f45758cd3ec8e70e2aedbbeb18d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/019.json": {
+      "bytes": 407788,
+      "sha256": "9d5243228431a59a71de73c4d16d894d0e75c6bbab485c37eba382ee6a0b24f2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_019.json": {
+      "bytes": 85061,
+      "sha256": "eed25aaf3cf24c332ac42da35ccf7f423d7d17f52bf8504c037da4bc5b9bd4ed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/020.json": {
+      "bytes": 400600,
+      "sha256": "628865a15d600d2e055103c333b9ac702b3b394d5e6aa1312ea8254d70d79f7c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/020.json": {
+      "bytes": 402763,
+      "sha256": "de8215570dad5819b70f96c6e47c1b39d87bc64b1eb86ffcbbfeafd6183ffc56"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_020.json": {
+      "bytes": 108255,
+      "sha256": "c24bd8e105a99179626ad15b9b464b0a1567124777f9e29991e214ed2bdafdb2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/021.json": {
+      "bytes": 410346,
+      "sha256": "e52bf69e69e068f30275912a36b0e62bc10f734a0a558cfd3b3c5087e73bf6ff"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/021.json": {
+      "bytes": 411929,
+      "sha256": "7268a0f308c2e16ad8b2b48f94051a2bb9f42c27362c8f93835272fa3087eecc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_021.json": {
+      "bytes": 98873,
+      "sha256": "b3d4fd2335ad8b56c677591ffe1efff99ab660e926b83886b0fd7aba6b2d25c8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/022.json": {
+      "bytes": 405405,
+      "sha256": "2aefc4debcd0c34d09d44133d944902c6d6c2e94f341ffdfcb1eee1b97e2f483"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/022.json": {
+      "bytes": 406386,
+      "sha256": "7c07aae62c6279b99405bc26e073bfdc3b405eeff58c421d3e13a829b5955dc4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_022.json": {
+      "bytes": 105618,
+      "sha256": "4212fc82bf7807f7756705236454bd759d4b2a8441c74451ace4da82e5af7d24"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/023.json": {
+      "bytes": 400259,
+      "sha256": "4cf61567150bc94e6b27e4dac823408b75e239214dc3bba61f54d8b3490a6bbd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/023.json": {
+      "bytes": 401216,
+      "sha256": "40df10fc0b0036fcc2df8df3edbcb04998a7e759f32fb6713c2b5daeeb80a0a9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_023.json": {
+      "bytes": 95140,
+      "sha256": "04e01cb12896aeb10807432022f600ed7ae79ad07c2c6ac2e5358b2194873547"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/024.json": {
+      "bytes": 410224,
+      "sha256": "ba9ea210485e43d332240f3305a89528df3f527463246060ef40bbd5b5eb70e0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/024.json": {
+      "bytes": 411282,
+      "sha256": "8ce76b8d6199bd8c4f24693c4efcffe2cfaa3ceeeec8d6b8876249859e9fca07"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_024.json": {
+      "bytes": 42289,
+      "sha256": "a38d3544445b267d95bf42023579d6b788d3841442f2e44decf1bc21e91c2d1a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/025.json": {
+      "bytes": 411910,
+      "sha256": "d296b34542674dacb1ad3dbb4f73e6ac3185334e16bd19e496df5c77eba54b05"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/025.json": {
+      "bytes": 412481,
+      "sha256": "378d5cc0ecdc9ba8e6191bc2fffe543038bfe39dba659109ee50a9a319813f7b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_025.json": {
+      "bytes": 68097,
+      "sha256": "8233cdb80e1ed34df1dc9f21cc153b2a925a4aabe0c0b14fb9a61ba162d04921"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/026.json": {
+      "bytes": 414950,
+      "sha256": "abf77e1575a315d4cccafda581475cc81bba61a7fa80ff8f8967ca873f26a236"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/026.json": {
+      "bytes": 415659,
+      "sha256": "b17625ec7da2d7f17178e584eef1567968345907fc8e668bf614927ab64efa8a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_026.json": {
+      "bytes": 75723,
+      "sha256": "b4e10ff9a5eeac5d08e233b3f4cf2dba7b8119264409426b4d693e7926735e89"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/027.json": {
+      "bytes": 403243,
+      "sha256": "b559f9ff8c77d2a8d3b63dbb329fc53af0a4f7599d2002accd89d4a78a3340ec"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/027.json": {
+      "bytes": 404842,
+      "sha256": "a30260fb737653067ecb4f1626e8cd14d7a1520bed90c978de2ccbf99a032665"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_027.json": {
+      "bytes": 107695,
+      "sha256": "7bbc90c93f21c48c8a4b18a7a01df8e7df3fb9a6300bf6f799c110d8f181077a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/028.json": {
+      "bytes": 403648,
+      "sha256": "ba4864dcb2d84c9bcd36fbb465b15d2516e387abd93dd3739098beabe372c9b8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/028.json": {
+      "bytes": 404692,
+      "sha256": "5e8d553a09fae0e0c6deabbaffeffaa3a98edbdddd22194301e7d73d27d50b05"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_028.json": {
+      "bytes": 72038,
+      "sha256": "fee4efadf30dda566ad9f6a190e3cced4ed6759ec28c74a89fd9c4a9109658a5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/029.json": {
+      "bytes": 409966,
+      "sha256": "cd7ab0a3199e838ca57bf06c78742344a920e374ec384f42b4a1b2e09006c08c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/029.json": {
+      "bytes": 410878,
+      "sha256": "8712823348ab65b21bfd146254484a8baaf6e127ae1c65f36e2210ad2d508e4a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_029.json": {
+      "bytes": 70291,
+      "sha256": "537c44bc8b2b5e270d5ed71696962a2d3ae658db71bc4c9bd57ff32b1b5f1054"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/030.json": {
+      "bytes": 412952,
+      "sha256": "2c2f6cd84c468979a78d0f3dc8452a8a014bc96ad25da29ad65c85516f6a29f1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/030.json": {
+      "bytes": 414047,
+      "sha256": "26b48f7e88d3f83da610e7ad06b44f0116afddf605413dc633cc1f3182ea6221"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_030.json": {
+      "bytes": 113559,
+      "sha256": "380d62db9125eb1d8d7696723240f7034f23d1fa9ae5453158fa5b45f56d0ed4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/031.json": {
+      "bytes": 412828,
+      "sha256": "4e9820ac09f1233046b9268d88ed4254935a52a1072decb56cefcbb9f1523115"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/031.json": {
+      "bytes": 414266,
+      "sha256": "dd768d0a915961e60675201dbbce1a5590423770aee118410b6278fe872ddd68"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_031.json": {
+      "bytes": 109343,
+      "sha256": "a7cdab1f5303338452958d4d0c7dc3c7eb65cbc62be8daad46cea2d18578c89e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/032.json": {
+      "bytes": 407270,
+      "sha256": "5205a9a271b37c11416f0c75476dd7355f1a203f3746ee37de0197e3ee9db08c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/032.json": {
+      "bytes": 409048,
+      "sha256": "eb5bd961f2d519a6639e2b1039e295fb44d22566a38f8c147a2f8e708c5f0979"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_032.json": {
+      "bytes": 77865,
+      "sha256": "06b7ec03507c29fd3aac640dca4dee32434338ee385a31e76535a141d6143f9c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/033.json": {
+      "bytes": 407719,
+      "sha256": "a7b51a5df7dafec79c8a6e3c4a959e3251789eb0bce082af89782cbbd01797a1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/033.json": {
+      "bytes": 409618,
+      "sha256": "8c90698ea81f988639cdc2174f1c6e0605651fb7f21955e388485fdea2e86b64"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_033.json": {
+      "bytes": 95303,
+      "sha256": "dc9dd49611f82ff0bdad5eecd48e3f2655e45ac32052af780bf806721a422f78"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/034.json": {
+      "bytes": 402174,
+      "sha256": "5c696182313fc0f80ee2e3d24c5fcc62a8cbf38e4838a58813aebab9023e40e0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/034.json": {
+      "bytes": 404340,
+      "sha256": "0a864eb1a9c77e10a535e068943fa3ba4bc69634a3c368c3333dcedd33d41a39"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_034.json": {
+      "bytes": 87908,
+      "sha256": "a921655ea1cfa538199978a7e1e41124723e39ad7adc897b983b343263ba4356"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/035.json": {
+      "bytes": 413693,
+      "sha256": "c254c74f39975cafc1097ef53ca8044c995d0734c7301ce19c9564b78941e9e4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/035.json": {
+      "bytes": 413990,
+      "sha256": "7b212bfc916da3ec4625ecd351917e762199e53522225fc3774ee1b56d179f6d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_035.json": {
+      "bytes": 30625,
+      "sha256": "4cf64902958f9be2a478131b46fae5046c5409b18232cad2747321272aa79d4e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/036.json": {
+      "bytes": 407198,
+      "sha256": "e3b9f813d773677744229f6781d6a6594e52a9e27410ed8b8022ab1d65473ba0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/036.json": {
+      "bytes": 409128,
+      "sha256": "f896682d5ef7c20e59c8f9be0ac99bc13dc54c6cc66800d52265dae8a58a845a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_036.json": {
+      "bytes": 132153,
+      "sha256": "55c4932554831d7b0e42cae19c6f434f44e92f762c87ce0b10ac1fa8ee56555a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/037.json": {
+      "bytes": 414802,
+      "sha256": "6492fa9e9e4e9dade868a44ed9838727424b10b3fb85605a65f959ab77fb41a1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/037.json": {
+      "bytes": 415619,
+      "sha256": "fb97f32a8877d3b88ca6d175f2e71a832ec9e3cf9dfaf0c486a30cad9d552f9f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_037.json": {
+      "bytes": 56911,
+      "sha256": "5e6572b55c186904f6072611d90d9972521fd809d0d3b952559f10ff82eb930c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/038.json": {
+      "bytes": 409867,
+      "sha256": "2a16c78e700848da4e1c42bcdebe150e3c216ca8b306284473ece097b1911485"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/038.json": {
+      "bytes": 411579,
+      "sha256": "4221ee0745d388751cfb1dc265b4e351abf6bcfeb061b06183ab4c4d07344fdb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_038.json": {
+      "bytes": 83852,
+      "sha256": "f138f024501568015937a942506b4dad45139564159bf2c3070432dfe182423e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/039.json": {
+      "bytes": 406989,
+      "sha256": "fa7d7f3af9a100d9ec7dc55df4d7c90a863ed039932e1d246e676599fd823992"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/039.json": {
+      "bytes": 409355,
+      "sha256": "88b51cf46aa2cc1965a3e49b84c6aff7f909e2ed29f454538b6cdaf340ac2b31"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_039.json": {
+      "bytes": 129113,
+      "sha256": "41c0b2686f4e50502e0e1efff516e27997caa9824e83fa974d2c3906e8f5c355"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/040.json": {
+      "bytes": 410689,
+      "sha256": "c820939fd74c8665685458da7a4a360a717406f537c71c943f525371795ffa0a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/040.json": {
+      "bytes": 410916,
+      "sha256": "669236d5f2f7d98e318e7cc79a7749defdc650b5bffcfb8e8b407573daf6e9e6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_040.json": {
+      "bytes": 49112,
+      "sha256": "ff417ce69217442b4a2c33835aafd61cbb85e0c90ba67286a48e471ba19f7454"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/041.json": {
+      "bytes": 414291,
+      "sha256": "20b0ac293a56b70b8320fe83c7cfb7166638397405da0f21bd181cf7bd4bd35c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/041.json": {
+      "bytes": 414497,
+      "sha256": "e730223d5ef83183a5395438fc834f4c01851e8dcf7254130d9aab6ece765c06"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_041.json": {
+      "bytes": 56457,
+      "sha256": "9b95e7b96346935706bc904df352a97171c7955ae8e446e1905242bdbcbda843"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/042.json": {
+      "bytes": 406704,
+      "sha256": "3fdbdeef7416af61f6a45af5f2e382d5373a48aa595b31eb7bfe0a661e698af8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/042.json": {
+      "bytes": 408499,
+      "sha256": "673db74f26649b974cbc53f6b501222bcdef7ecb8b01aa00d984d7d15e75e3fe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_042.json": {
+      "bytes": 119560,
+      "sha256": "5f930ab6851abd6edf468cf07373d46122f0897547d7e4d03d33b315109b4e46"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/043.json": {
+      "bytes": 408881,
+      "sha256": "df3a78c84b8a2ee5718cc08f4b81e886e69a826e1c74950a4c0df3fd5b2c9629"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/043.json": {
+      "bytes": 410228,
+      "sha256": "e1ac6b7ac5f071b137bae0b3a05d3ce7319074b722a1d7c10b98f9be166e7097"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_043.json": {
+      "bytes": 104063,
+      "sha256": "fb9d0250b21455a768fc8f49ef29b9fed93309f5e3415fbb290d8c2c520440c4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/044.json": {
+      "bytes": 408472,
+      "sha256": "abaf9761355190883e49d99efdb41742de87aa64dc2ad46252f3295f5dc3bee3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/044.json": {
+      "bytes": 409603,
+      "sha256": "81d71cd477c675221eb8414811b99f9aec2ec87f80ffde946f184ace9d547724"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_044.json": {
+      "bytes": 75645,
+      "sha256": "aa6743408c2030fb4c322c681461cd9eba81be3b12f4c4eacea5804287b13b4a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/045.json": {
+      "bytes": 411607,
+      "sha256": "b9992ec37b345b9b2e4fb3b6b0dddbc9fe5cdda883e90953ebe06f07c8ffe749"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/045.json": {
+      "bytes": 413268,
+      "sha256": "c7c2957791881a23d737057d4b2223f00417ad0258ee9ce9d136339cb435372b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_045.json": {
+      "bytes": 101013,
+      "sha256": "e202a3400dafb95c7a3c63d34e7b2661d0dfc2557618aef90eee74da50624688"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/046.json": {
+      "bytes": 405925,
+      "sha256": "a1a536b02c64695d5c8159ada646e1ef292659c458cdc96c7eeb0f673d4d643b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/046.json": {
+      "bytes": 407228,
+      "sha256": "61f8a611ce168947a82f6103db57f517382bf4f3fd117e5ea0aba522e6bf8080"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_046.json": {
+      "bytes": 76123,
+      "sha256": "83eb7529908282fddcef4bb3702a3089754ff8ad5efc63416a9dfe8503622ff1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/047.json": {
+      "bytes": 405889,
+      "sha256": "ecce18cca6ff23d2bb8e9b519b6831f95cf7459871e5c223942aace1baa4cf8d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/047.json": {
+      "bytes": 406952,
+      "sha256": "ad6baa889af897b70e42c3abd92b259db649f7a021ce95d4d1d9cd9e0bfad907"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_047.json": {
+      "bytes": 118936,
+      "sha256": "7e46be9d38c0498c688c49e965fe4a3cc80d3239d7999d58599f867e14f7be54"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/048.json": {
+      "bytes": 413218,
+      "sha256": "fec53cc2650d332f1b17e24083dbb28aaa47f804e1ed123d4023d23a04895b50"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/048.json": {
+      "bytes": 414988,
+      "sha256": "e487fa25df1800d743a0e5104eb1cca30e25d4d5d6eefa521e5259cb4d6cdae6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_048.json": {
+      "bytes": 90131,
+      "sha256": "690f375a4e68ee2641a265fdf898acf41dd410d884fa337aadd3eb91a1724a29"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/049.json": {
+      "bytes": 408718,
+      "sha256": "1c1f93639610312b14c9dee2316fcee7076c2d749790b0e6bdf0eb97ef067d74"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/049.json": {
+      "bytes": 410607,
+      "sha256": "7a7fd8683d08089a6dce03fb436562a27a5ff15ebbd679d5fd34d60cff3840e4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_049.json": {
+      "bytes": 122098,
+      "sha256": "7f775b6053be078086e8548c3bdad5848d7c56bed31d6b77bbba1807ae1e3a7b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/050.json": {
+      "bytes": 403951,
+      "sha256": "538504e33cedf3262191ba9ff9d53dbac5feab3efd9e4f0366bb9070e2657bc9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/050.json": {
+      "bytes": 405962,
+      "sha256": "152e6bbc1a42fcbd3e58773b333bdf3a91a761d3f2a523f889971328598b31e7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_050.json": {
+      "bytes": 90358,
+      "sha256": "3501dd5a9f654684a79279ed9593a8f1f802736350383d66803b2bfa2e425f94"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/051.json": {
+      "bytes": 402337,
+      "sha256": "c844f141a1d9a6d2c20af27c4f4f025e7baffb44c76194f04d70de4ef5959789"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/051.json": {
+      "bytes": 405575,
+      "sha256": "8ba8f21c033ba0346153813d26f9a31bfea3f12732f2563b9766c27baedf2dd7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_051.json": {
+      "bytes": 86027,
+      "sha256": "2c028219e9f561c2a802d470be0d4204bd02fcdacfa47def06398022be13532b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/052.json": {
+      "bytes": 413045,
+      "sha256": "e7f8d9ff686277d41a632e2052dacff77d4b25ad88cd82987987bc1c5b290033"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/052.json": {
+      "bytes": 414251,
+      "sha256": "7bd440c0afa5458dd7b9264ee90c9e1d11db7f255875989bb20f0cf1eea3d757"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_052.json": {
+      "bytes": 117073,
+      "sha256": "84192fe0e90da56157b6ee5d2bb1b356a9f3ba3c9e028705b722b2511404876b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/053.json": {
+      "bytes": 414518,
+      "sha256": "dce4d1ebf37a9a0795e5873e70e9efcaf7dcbef2487df10c63c236386a9591ad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/053.json": {
+      "bytes": 415024,
+      "sha256": "51b545e7a924f5efba1619bfdd54e1fd66365127e5838e0f0bdb3064b1ed7db0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_053.json": {
+      "bytes": 96230,
+      "sha256": "5595c7a25bc8479fc9a0d8ea71583ff3363c3977fba581905af941295726651b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/054.json": {
+      "bytes": 405316,
+      "sha256": "ecc6d457d3507decfc817765288d60bd8b29bdfcb83c49ec842f2be09b1816d0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/054.json": {
+      "bytes": 406279,
+      "sha256": "aec98566cb0564d7070a48195f313c5917eeadce645c4e912ef1ef11501e340a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_054.json": {
+      "bytes": 71030,
+      "sha256": "b235c85b7a09cf9f77e51d8fe2f952a335a823f04bebdca25702becdfd5e61ce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/055.json": {
+      "bytes": 407640,
+      "sha256": "d538dfbf8f8250049c8721a01036ffa97ba8a647da9ae40e37aece425bb4635a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/055.json": {
+      "bytes": 409218,
+      "sha256": "1c108a8c1ef7de09921d2399d934acb59dffe282ea0b2fedd2012ae076042fd3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_055.json": {
+      "bytes": 96479,
+      "sha256": "31964896930a88f8c96bb433adb309227f0073c69270c040850d173b280c59da"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/056.json": {
+      "bytes": 403442,
+      "sha256": "d17eb280b7ec856bef44357dfb5cad4a0f90260a3dd329f04794b539a7c38163"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/056.json": {
+      "bytes": 405656,
+      "sha256": "a710912c31e430dab0f832c74047498a8dbe18ac0d6ae5977ddc9a27b5117c9a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_056.json": {
+      "bytes": 101510,
+      "sha256": "0758b87f083e02c9ca8ea090d9b212f810316a4cf9957030848f50042b68f133"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/057.json": {
+      "bytes": 413177,
+      "sha256": "a963bef8a4843a78828df7a8605fbcc8d0cd099e6ce467727cbd061460ab10ca"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/057.json": {
+      "bytes": 414322,
+      "sha256": "f342a7ffaba0e07bc9756b40c940d115677a35f291ec26a03ee76b6ed0c00018"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_057.json": {
+      "bytes": 57528,
+      "sha256": "75842ae2af9e26e78b80169afc8f8ae34f49deedbc739ca802dc4c95044704d5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/058.json": {
+      "bytes": 408476,
+      "sha256": "59cbe2677844cf87c9fa3684ae78a70c3a7e5cd54e7202521388a03c183a9413"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/058.json": {
+      "bytes": 410639,
+      "sha256": "9635001099fe5afd7ecf7c7cd337a9eefafe54577f80e96052d9adbefae20f5a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_058.json": {
+      "bytes": 96437,
+      "sha256": "b1ee92e39b5e954821a7833f845990de8c5e3b6c109bd4b96ccec197dbb8ff65"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/059.json": {
+      "bytes": 409674,
+      "sha256": "87174a5c02a61a4727b00c2763fb380eea809bb4b635a8442924ed3639e2b4cf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/059.json": {
+      "bytes": 411919,
+      "sha256": "d6a099fe789c70c6ad024bafd688d91d35393926c3c07a2e0c6a51ccc6780d03"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_059.json": {
+      "bytes": 115985,
+      "sha256": "8a9f08d481d726061e52e32cd339aa9cb926d7cda5b549f60f7ad36acf5ea3e8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/060.json": {
+      "bytes": 415492,
+      "sha256": "cbc9067de5bb87f35d8b2173be9cb51d2508598c1f13be26f900281c4fc2ff86"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/060.json": {
+      "bytes": 417318,
+      "sha256": "212f7665583d50e86b38454b74bed6a52d5092fc831921b8047df8916e72680a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_060.json": {
+      "bytes": 97563,
+      "sha256": "12cba48ec4ba79a0791b932bbef26e7bf49af4a2d2b1bc538c42cc45f6110fe5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/061.json": {
+      "bytes": 401249,
+      "sha256": "1e12af2b85d61a36fdf36aed45459124d21feeed1c2b5e0f14b3e0f23f4e4a1b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/061.json": {
+      "bytes": 403290,
+      "sha256": "9fbbfb62b470b81c50dedb63eb46f160150e2a420a47cca71e84b7e12a918d2d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_061.json": {
+      "bytes": 104629,
+      "sha256": "9701e87e14ce980e907b30ea8745a89b55adcbd3aa0ba4a30028000c4895350d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/062.json": {
+      "bytes": 414742,
+      "sha256": "a768a740cb89aaaa41768197e6a78519e52df1bed2542728d0cce1b1c1693769"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/062.json": {
+      "bytes": 415076,
+      "sha256": "313c6c2bc3a92212efe171ff70e91a1a00a790e19c8ee4e2dc2acf3b0c814f7a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_062.json": {
+      "bytes": 81724,
+      "sha256": "b43d24adcfcf35a8cf57cd2c94d838aba779c74df766d260d48f667bb154f7d8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/063.json": {
+      "bytes": 415309,
+      "sha256": "ad10d181342aedcbb90125e0818f95d9fb0e19750b24821068c8eae120052cc3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/after/063.json": {
+      "bytes": 416469,
+      "sha256": "e20850985a9008f79b440cdc15e44a423f8b24ef8f3462fdb31ff1dcb0dd5ae9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_005/diagnostics/before/SCORING_063.json": {
+      "bytes": 60793,
+      "sha256": "109778b4bbd4fdfa705f9260678ba5f9c6e8ad3034c552c1c9fd8739a6c08a3e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/BINDINGS.json": {
+      "bytes": 95516,
+      "sha256": "40b1f73445ef478e75be826ddf8e0ed198b2eb0d44a7d9844f88fdafa072e68a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/TRANSITION.json": {
+      "bytes": 15795592,
+      "sha256": "dc86648674e1b86de2d9529601496f47959513088d963fab45ca98b1ce8e916b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/PREDICTOR_PUBLICATION.json": {
+      "bytes": 50240560,
+      "sha256": "e025302d6686e62f169d1403f126fbc91eafc2d88f0dd0c10c13574a18a20628"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/STATE.json": {
+      "bytes": 40078017,
+      "sha256": "01436d7f589843808368095b0e440620a809461d66e5a87489f157cbf310b02b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/STATE.json": {
+      "bytes": 24233084,
+      "sha256": "9efd4086bf82dddcf6050d65fa2bd5a241d066edb6f99fb9c9336d8f95194924"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/000.json": {
+      "bytes": 407873,
+      "sha256": "d40aad3863a3ad136a5b8a8f71bdeaeba0a656c29fecad37c6754ab7917ded0c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/000.json": {
+      "bytes": 410089,
+      "sha256": "663c58c09a2165480b49b46a4deba9f04ef7cab252d5f11e69edc24e5c8dff68"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_000.json": {
+      "bytes": 86575,
+      "sha256": "70d97e24e9520ded13f9cc0c953e6fd329e46c39363c1d7bf35d9919bc394813"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/001.json": {
+      "bytes": 408410,
+      "sha256": "e5765c49aec9dfda53a8c2e71f21263356d04c9097af896b9bea6544b26723b3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/001.json": {
+      "bytes": 409227,
+      "sha256": "ac7904cd35fdce65fca547a91cf62ba12c5120c7dcad3c1a6782a112fc5b8cbe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_001.json": {
+      "bytes": 120047,
+      "sha256": "f87662b142d8261fd817d76398314996a409847ab0a37452ff5e1c6d820ba39a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/002.json": {
+      "bytes": 412336,
+      "sha256": "516be59859a9ee05e761d277ccf1b663061597fdc6879a7e81502c0b555a701d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/002.json": {
+      "bytes": 414038,
+      "sha256": "f3e33220f15271e507c89e4f62f235c922efd547a474431b39bc4b1360e10153"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_002.json": {
+      "bytes": 96162,
+      "sha256": "9a6fbc2f3d44543524232354388736e172930aeae2e56d9f09397977efdee99e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/003.json": {
+      "bytes": 408950,
+      "sha256": "34440d548b2a405f1314682223db1ddf67e791f89a65871ca25ca06a807486be"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/003.json": {
+      "bytes": 410905,
+      "sha256": "6a044bd725eb3dd544059319eef353391c30e7af5b47bbe94a9b3cdd3f095733"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_003.json": {
+      "bytes": 121707,
+      "sha256": "9260b78bad723e8391f6aad99bb1188914e8494397852592d49e271548b6006f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/004.json": {
+      "bytes": 411626,
+      "sha256": "32e84b2dc05466f8e305413b5dcc182d4fd260949ee442661fe44c3a69a1e22c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/004.json": {
+      "bytes": 412694,
+      "sha256": "269f2712f4f345b49a9e58ff70dee5da0551cb0bb42f56b51d08b900cc5ed08c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_004.json": {
+      "bytes": 79635,
+      "sha256": "e4727a2cb3082c323b342cdc2c80e97ccc1b147f014e0db3e7e430a5ae42a7ad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/005.json": {
+      "bytes": 408694,
+      "sha256": "087c6327dad14723171a2e952a3a4ed0162022de5d6e1fb79187ca0dc30628bf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/005.json": {
+      "bytes": 410473,
+      "sha256": "21b78f3c28804edbd0b968469d6dcbaf1d7c6d3b23bb422d52708222bf34bc4c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_005.json": {
+      "bytes": 87052,
+      "sha256": "80bac2a4d66c043400f6b967ed9ab16773da734750a01893449b1100c1d544e0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/006.json": {
+      "bytes": 407937,
+      "sha256": "c344095652b5abda40251df6969cee964dfbcfe0ea1f9f061fa7a95ccb4c682a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/006.json": {
+      "bytes": 410602,
+      "sha256": "3691f5265ea352068c6188812f9f4982ba8c68b53b5a8be6df62dbb0e6911369"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_006.json": {
+      "bytes": 100918,
+      "sha256": "e9b540724a8844aae048682c2ec955cd91ee8f2eb30c79a57b60aca53b55d514"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/007.json": {
+      "bytes": 414879,
+      "sha256": "f0e69fdd512b48656b3acca2ccd06628dc90f1289b7448b22151cc6aa774fe83"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/007.json": {
+      "bytes": 415717,
+      "sha256": "27ba7ee67fb23d0f56aa5b3c96905fc8960fd26f844870e7e6366211dc40f380"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_007.json": {
+      "bytes": 80048,
+      "sha256": "8d0f7564eb160d6745c2a267ff2ccb1086e0f8b5ac6cd4d467b22e088ec93586"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/008.json": {
+      "bytes": 416128,
+      "sha256": "f197c89bb626e9565e09625fe4c233998a6c860def62dfb3c276d2ddd9f81668"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/008.json": {
+      "bytes": 417029,
+      "sha256": "e4e79220de34e7d399e5372a94e4e345c116613f0d36b82732e4edec869577d3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_008.json": {
+      "bytes": 69689,
+      "sha256": "f15c802370637d8bc098fb2d1479aa90de2b7b1b02b31bca7317947af52927cb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/009.json": {
+      "bytes": 398554,
+      "sha256": "2e9d9268b3cc3a230cfb5e35cf475e9a3691857cf169b511a069e480112c411c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/009.json": {
+      "bytes": 400153,
+      "sha256": "f530db3ba30d622054d090371cb83c4e7814e27f89724ae409fa3766c1c82432"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_009.json": {
+      "bytes": 59197,
+      "sha256": "f2226126e76c0a58a5490b0109069d4fa69a1b90be47ca53f7c8cddd94309ac6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/010.json": {
+      "bytes": 413844,
+      "sha256": "2b6fe8d6107297e2d19d67995e3c7d19559b82dec58b9050905b01b3366ecd31"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/010.json": {
+      "bytes": 415051,
+      "sha256": "c0f934198e50d73a1619d74c876002a067925d590785cb5dc123b05d6bdbe62e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_010.json": {
+      "bytes": 65971,
+      "sha256": "30ed951ff74de07393e805173f78015989dbc85a5061c4721c39213b890acbd1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/011.json": {
+      "bytes": 412035,
+      "sha256": "97fbf9c02cd62aff61ad3db4b41c71591101661df8eae03be9010ce8e580fcce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/011.json": {
+      "bytes": 412918,
+      "sha256": "6d9685f988c574f1529738fcc69bf924cbb66d91a6032e9ad81e045ca28cbd27"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_011.json": {
+      "bytes": 55345,
+      "sha256": "bc518fe3792fdbf192a2f2c0cf0fc9e47bfafa0c62dbe942d555d1a531f829b3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/012.json": {
+      "bytes": 408994,
+      "sha256": "08b7680f6b1068bba2437bdc895ee69ec4fe22425dd899dce9d23a5717105a97"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/012.json": {
+      "bytes": 409796,
+      "sha256": "c726fa5c45998d68c5c24e9a4d6bc9c556ffdcd2e3ea57a908ef79f0f7b461b2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_012.json": {
+      "bytes": 81066,
+      "sha256": "cf62a242fc5fd922a33bc1819869883d121ab9d0a56bf0694db450a86d868cc1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/013.json": {
+      "bytes": 410695,
+      "sha256": "e55f6612bc6fbfdccc31936e14ac34db00938321ed4de6f36d988b16a20a5491"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/013.json": {
+      "bytes": 411584,
+      "sha256": "8b30b79b508197983f2db6e1ef761bb583fc08995de05489b8898fcd63369651"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_013.json": {
+      "bytes": 75944,
+      "sha256": "8ac61716cea8fdd08467ac9df5c10f424f585253d679043bc3104e4cb9fcf798"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/014.json": {
+      "bytes": 404051,
+      "sha256": "7219812e25c4e26fd173041ffcd6309e6a44eae4459672abfb61c4b9134b7c6c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/014.json": {
+      "bytes": 405525,
+      "sha256": "0cf9b507266874d7662818511ec78b06c9c95ee15cbee0d67ebe7cc52f8c3855"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_014.json": {
+      "bytes": 109504,
+      "sha256": "beb2e11f22de461f60a9219c63fa1ed5fc315330ad0db47d20fd6cd4141929f2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/015.json": {
+      "bytes": 403547,
+      "sha256": "d13943e9adc43c69a13fb38df21cafbce7848b9a2a2ab7b877ff82450f22da2b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/015.json": {
+      "bytes": 404030,
+      "sha256": "8740554364ebd5bf9014aa9abe0437a33e6a3a4080e63d199825b2d88b64cce6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_015.json": {
+      "bytes": 89101,
+      "sha256": "969a962497282dd156a204e32df58cf6ea5b651b7fdd5b31944e0580e51f8c89"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/016.json": {
+      "bytes": 412232,
+      "sha256": "bb6bdc948e96bbfcd78712ec2f69d023dba351cfa3316ceb4008a5e63062eaf6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/016.json": {
+      "bytes": 412915,
+      "sha256": "ec6accfb46238ffdbbff528c9ffe1303c4e9517bd0b05654b7946003b177fc51"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_016.json": {
+      "bytes": 89699,
+      "sha256": "954c24c25791eb311e59326ca965c1225a289f14aa76d41264ea7f82f9746e43"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/017.json": {
+      "bytes": 405045,
+      "sha256": "7a702fd5f98a57a96fe9d1679f9a298fa61e4995d313d3318ab82f457f669111"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/017.json": {
+      "bytes": 405624,
+      "sha256": "fef25236c457304fb2656ffc3d1637dd6428fc6ce16208a9622111f87144277d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_017.json": {
+      "bytes": 79141,
+      "sha256": "2956f4a01dde4c56fba233db3697cc860a139aab25bc54487df445fb57e8bebf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/018.json": {
+      "bytes": 411440,
+      "sha256": "c534e2c3f67513fb9e3146386dd6b7a31f5dd44f03bbd4c1adac7f73266a6800"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/018.json": {
+      "bytes": 412431,
+      "sha256": "61cf80f1845b3745ede02d4ac2d4d0c40d241f9043c754ca83584f3cd52b6bc7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_018.json": {
+      "bytes": 99518,
+      "sha256": "909a56cdab05ea383c4238015baf85153d276e7d360525c90b9ea59d26d8a054"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/019.json": {
+      "bytes": 413695,
+      "sha256": "df8f93774b513cfe4687952f94cef95cb587f8892ce0aacc0326a49c3f279f11"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/019.json": {
+      "bytes": 414951,
+      "sha256": "eb4735fe37c40f61959ac235c646ff4734f77313f9d082a427e681f4cec82cab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_019.json": {
+      "bytes": 96933,
+      "sha256": "49691d3b9cf028b0eb29e05a3e7a90e7ab85b54de2c82f0ee9dcb89ac2ce50a9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/020.json": {
+      "bytes": 405008,
+      "sha256": "aede75ff3aed05d0f79402c0ae7a32a52f0307d369945e731cd63fb512720fcf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/020.json": {
+      "bytes": 406817,
+      "sha256": "48877f79cc73bc4b39affff7209234c5ff403c7d78d9db8077731275d2e1b38a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_020.json": {
+      "bytes": 78039,
+      "sha256": "fd920638edc1ac5bcd22dceb5b432054ba58551d2384b8628ed0d99aac5b8556"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/021.json": {
+      "bytes": 410475,
+      "sha256": "d0096b82f52e7b84443e089ca070cfbb4265135ebfdaa610a8a07a7cb32ad089"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/021.json": {
+      "bytes": 412457,
+      "sha256": "3e6d37d7c10321032938f8c6488714b57ae3172f7ecfaaf826a7792a0a4b612f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_021.json": {
+      "bytes": 103849,
+      "sha256": "e009c49968d5074b958f169b6c6641a11c65f71781ac93f155f879cbda6f1154"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/022.json": {
+      "bytes": 411807,
+      "sha256": "a7a000fe0cd4447a77f2f39f8a964b74a3d08d7ba7e102a9d6dbda95b1a5aafe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/022.json": {
+      "bytes": 413441,
+      "sha256": "747b40cd6c0418962938267de3a52fc6dfb671bb2b9469cd6377989d846f0cc7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_022.json": {
+      "bytes": 80029,
+      "sha256": "b2e1c650ac6f4b2c47ab86c3f95afb2aff57f454055f3d33df4fc2d58716e991"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/023.json": {
+      "bytes": 401805,
+      "sha256": "bcc629897f35a269ffe30f1e7ca11ebd0c107711585b95a50f7012d92a7a4ff9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/023.json": {
+      "bytes": 403610,
+      "sha256": "70711b004c190ca89860f5eb919c40ad3829a3ebe13a293c9c9e16c4ae448827"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_023.json": {
+      "bytes": 73059,
+      "sha256": "709948b83fc8a95e49c6da1862b2cc9951d0153413ccdb2298689504fccad23a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/024.json": {
+      "bytes": 412837,
+      "sha256": "409354a565a721248b58ca655763d5fdc2b0847c556129f3b60df2846b0020fa"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/024.json": {
+      "bytes": 414057,
+      "sha256": "81d42128221f228bf7ce96c12b810a333c634971a6e4561fbab8593e97b7db54"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_024.json": {
+      "bytes": 155630,
+      "sha256": "88876dbe7725550132ca7150efdf79955d46b171cdf2aed4f53b59cee2f2269b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/025.json": {
+      "bytes": 415596,
+      "sha256": "a3e2e03b68a8f4e6ce9def092edd73fe8560ea13f9161167f50e9a2a7bae1e12"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/025.json": {
+      "bytes": 417144,
+      "sha256": "0eeb1e16fc0aa43e3f88a89eafa7e3bf918f1c798c5a9ad613ba941a73a95b33"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_025.json": {
+      "bytes": 82207,
+      "sha256": "8967ccc301f29af92d0eb864dd055e3354b33d1c52a85ceefd2fa27c63936cb2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/026.json": {
+      "bytes": 409293,
+      "sha256": "8923f6ddc80c95254ef24bacca5adf7ddc0d228eb2b89eb9f5ce038121b5f683"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/026.json": {
+      "bytes": 410012,
+      "sha256": "60a1ce0a235cad3c2499897d3592fa0de96364f8cccdc2299e8ddc57824a9c40"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_026.json": {
+      "bytes": 81757,
+      "sha256": "c7951bb328af2b67fa745208e00475dfaee0d92ae9d1ae9e4e5df440714a662d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/027.json": {
+      "bytes": 403488,
+      "sha256": "2e6708846305f5d210b268415c310666b3104cfb58c8031e24fdd0578bc0d4c7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/027.json": {
+      "bytes": 405366,
+      "sha256": "d804d5154c52b4d330faa341e2c211295c2102ff5fb6f3ce90e6411009426ce3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_027.json": {
+      "bytes": 93665,
+      "sha256": "3ef704da2f1db8769fe340f62bc7e951369de32f3a3b7269809029f42c1d93b9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/028.json": {
+      "bytes": 405957,
+      "sha256": "2866b89e42b43fad2861b2e5e28ff8e416996e9eee6b6752b454f4e487c1383c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/028.json": {
+      "bytes": 407844,
+      "sha256": "d8fc6ca7b76571e926a103f2141d69708eb7a2f2872995c3cb754f86f745685e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_028.json": {
+      "bytes": 98037,
+      "sha256": "de8e8e583acbce5d2f6769c043853800f25215b2851ceb6bbc0555be4951a1b7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/029.json": {
+      "bytes": 403567,
+      "sha256": "201bd17ba0d58da1d6f55061d6179df56191a1dc3cce4e8f4c2e8d3867b44efc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/029.json": {
+      "bytes": 404920,
+      "sha256": "236cfe4511aca5345dbfa31c12b8a9942dcd9db5bb74cd83ee7c7a4a759b8379"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_029.json": {
+      "bytes": 69117,
+      "sha256": "bd614e0702771b95c6c4a6eec9294f4da8d1dacea115d86ef340d38951e383ab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/030.json": {
+      "bytes": 405652,
+      "sha256": "8f56829c54ef599ef1022a5846f3ddcf65a3735b325ec52b507ff58f11733369"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/030.json": {
+      "bytes": 406855,
+      "sha256": "b9a61e025c50e2fdd9fc983f404ff97d223f1acafcbd81c3081de1994c2a90cb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_030.json": {
+      "bytes": 104906,
+      "sha256": "4c01812037b4080ea2fc9cf9564fd87fd32d799c9a31b8f2dffa2167eab4599e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/031.json": {
+      "bytes": 416655,
+      "sha256": "955d1d9e9599aed2ac53747dde9464d5aebe4e31eac5312e3b3042b486536bb7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/031.json": {
+      "bytes": 417813,
+      "sha256": "6d7b706c9d5a16d71d8208c0a65a6b2f885f889521d1b2d326367ff446be8e0a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_031.json": {
+      "bytes": 97722,
+      "sha256": "4a93402e5009046960ab90373e767f22aa31532b6b437f5eeb920038f63963d4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/032.json": {
+      "bytes": 405187,
+      "sha256": "ccd48c2f0b1c40b489ad95f687850b078637397235d083c0d35c513a89df8a50"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/032.json": {
+      "bytes": 406239,
+      "sha256": "0dba80198ae419d03ee21723a6411cbea9b12e18dae45ced5e65cb606e8dd816"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_032.json": {
+      "bytes": 91769,
+      "sha256": "7c3c69df2ffd3603c90537e28530c8f020c2228ad9501cdc7c56cdae147706ee"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/033.json": {
+      "bytes": 412047,
+      "sha256": "1389838d54236b26e1915d70768e16142d47ed1af786ce30e29885ab029ff503"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/033.json": {
+      "bytes": 413265,
+      "sha256": "2351303deb2bc463b404c2766298baa7e9f413158cadb6648ae35f0545a05cff"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_033.json": {
+      "bytes": 83851,
+      "sha256": "db5593e27bb7bf632e1c33d08093aa21f29438bcfc8990dd0a8a2f4f01beb92e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/034.json": {
+      "bytes": 410152,
+      "sha256": "5ea1475801b8e432ca804ea3330243a96d0e5f07fb15a843f8599aa20fa94be8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/034.json": {
+      "bytes": 411743,
+      "sha256": "8bf67809d73c999f2cb76bf467c982f5c45106bd20f223a3f0b36834aa23afad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_034.json": {
+      "bytes": 93179,
+      "sha256": "ee1df1650d9cb460b5235a9a013c5181991eb742e6e02472889cc64a5a6b045a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/035.json": {
+      "bytes": 414978,
+      "sha256": "d5daffaba2c925c3720cea7195553f4a703c189e057aab10158c2645ace49882"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/035.json": {
+      "bytes": 416509,
+      "sha256": "cc1834b3d21d275c5e5e927b14e7ed10dd205b1bbe9cbd6fb88986fe491dbc9f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_035.json": {
+      "bytes": 86842,
+      "sha256": "19d4e153935e1a67fb011569fc8898b96cf7cf764d938368bdc2730ead299070"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/036.json": {
+      "bytes": 409809,
+      "sha256": "ee053b886d3cdeb481782ebd08d8c9a4474db32eb6cc4735b478e9d579487c12"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/036.json": {
+      "bytes": 411967,
+      "sha256": "aeebc014c6d2a584b020b09da0ad0d3df05b18df41c5086df83160da70f06186"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_036.json": {
+      "bytes": 101769,
+      "sha256": "f082e1f80d974c9f6777ac146cfacb981d177a19e4ad82a33fba7e9dd4f0fa8e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/037.json": {
+      "bytes": 412944,
+      "sha256": "7728ca2460be9ecf353081e24adf9b0e8de84d4d9d1cf724cbe7dcaaf1811b3c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/037.json": {
+      "bytes": 415242,
+      "sha256": "761135339e6946dca5a25055c09994c78c63d3c8bb166de33e768b671e3c1e97"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_037.json": {
+      "bytes": 114652,
+      "sha256": "d91d0b9ac23fadb5b15ad6b221b4945a72c77344d0223478a30dac2627b06fe0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/038.json": {
+      "bytes": 414345,
+      "sha256": "9313191be7fd09a09da9c35a53afc2fd70c762f3d37ccd0f3ead6f6e875552a0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/038.json": {
+      "bytes": 415567,
+      "sha256": "0a24dbc00fdb41d40d05f820eb9191d5af387b3162751af22d03402adbce1489"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_038.json": {
+      "bytes": 93686,
+      "sha256": "684b14fecbdcef70a7a5800d60acb6ab401078df48a73e4b3c472550d6ab790d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/039.json": {
+      "bytes": 404659,
+      "sha256": "9d0afd2e9cd9d5c4a282847898f39a5edd0c5c684216b40f4f5c70d8f8cc7e2d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/039.json": {
+      "bytes": 406162,
+      "sha256": "d73f104a35ebd042a5a34271eb7789aad09bd597c0b91bdc094b5fb6f5ce8bc4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_039.json": {
+      "bytes": 105304,
+      "sha256": "dd4283186c22ea2676c49c4c4c76665f50a4525b4168c2a8dd8042232a0e6685"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/040.json": {
+      "bytes": 411964,
+      "sha256": "2b5e7b6a7295bc5e4aa1967ca11d88db7be1ec533ba374f2b00a7bbc315e844b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/040.json": {
+      "bytes": 413650,
+      "sha256": "db272d4848ceb720f74038b1c91f3c64f358ea85cf58f261a71d988738bf313e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_040.json": {
+      "bytes": 100260,
+      "sha256": "e9f09f8dbf6464e026799dcbfba54a49fc620e66514e123ede49f613f219e45f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/041.json": {
+      "bytes": 404973,
+      "sha256": "84662cd260bbe73e1a8b42e8f66a229a251a58d46f4a83d590d982b1ba50641b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/041.json": {
+      "bytes": 408250,
+      "sha256": "df623473f5ea81015a02541e34d3c40a17799aebc3b395a0386d539e959c761e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_041.json": {
+      "bytes": 96926,
+      "sha256": "856a5370cd44b207b86ba981d8e2d529b139b6590649af143c9c2b6b8a6591a1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/042.json": {
+      "bytes": 406618,
+      "sha256": "9939c6fbc437b6cb8adba3a767c1efc94a6714de01f46fc3f57f98209f4249ce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/042.json": {
+      "bytes": 408272,
+      "sha256": "198c56719fb2512da1fc06657265c75f5b79c98c42ca75f2eb4cb05ab2497d46"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_042.json": {
+      "bytes": 109277,
+      "sha256": "f585393f79bf2b8afe3ca7d9485ce4388a29a3427633e5e365a0265816e023ad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/043.json": {
+      "bytes": 413730,
+      "sha256": "82965594c79a6f5aeca557aa9e503e1b9f06585d892241518fc23c62dc6eb55e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/043.json": {
+      "bytes": 414358,
+      "sha256": "9ea49b6a834476408a82cbd19af348f1acf9146063e58d8915543880b20796b5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_043.json": {
+      "bytes": 67860,
+      "sha256": "e9ca5fc430c68f2b25fcd13e848de66c9b31b162d458231f9344ef5ede157a42"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/044.json": {
+      "bytes": 412769,
+      "sha256": "d3981cd6625f0b350f98a6459b23d4a05a97269a82d7c2282c7b40619fcdab3e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/044.json": {
+      "bytes": 414316,
+      "sha256": "debe4e15ebdd865a5c5e68f3fa038c085bfa0de76c534d907e853530a6b43152"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_044.json": {
+      "bytes": 93075,
+      "sha256": "e111589332f7d976e242fe55c1bb36b46695a72863c0bcaffccf4d7153b44379"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/045.json": {
+      "bytes": 406501,
+      "sha256": "05a71590984fe2f41f298fd880eae30de730219e1f60376aeff3e0eadd202f0e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/045.json": {
+      "bytes": 407591,
+      "sha256": "92374b9a71a8ca2cfe82965c5b37070be694d7773d2b443367374d5e4d65ed24"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_045.json": {
+      "bytes": 105038,
+      "sha256": "c566d25538ad8a3cf603f58e4a86c5ac9abada4916b76d51d994ae6da482ad16"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/046.json": {
+      "bytes": 410132,
+      "sha256": "b5b22c46b5ca086291f9489263287ef2edce5d1e2c6e1f810d2ccdaa8dd18668"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/046.json": {
+      "bytes": 412010,
+      "sha256": "2f1ff39d5974068103fdaa9c72d641b9c95d52b2e9e260d93f8eb8d00b8e7769"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_046.json": {
+      "bytes": 98272,
+      "sha256": "b25d533686e08ec09bea73e53e91c4b48f17574e0b45aa28ceb76da50c08b102"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/047.json": {
+      "bytes": 414064,
+      "sha256": "a2a521018fb8a2b59315957f305013ea221b711f8b090ca3d7421f035fa00ac9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/047.json": {
+      "bytes": 415701,
+      "sha256": "22e9d4292a2ad567e6c66a8fe33f7435d9720e365264f7180c2806b7f5e977aa"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_047.json": {
+      "bytes": 112216,
+      "sha256": "b6ff5f5338ff677a93b0184fe6efe138baff571bd697eb9c4c55667baecefe7a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/048.json": {
+      "bytes": 416817,
+      "sha256": "fb4ea4eb4a11f67a6c5b42feb339f2a2e05294621ed16c394aead0b2079d1c7a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/048.json": {
+      "bytes": 418219,
+      "sha256": "69e4f4fbd1abecfdb132d56cbda4baa51534c1282adbda4e3c0b869d10c884ae"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_048.json": {
+      "bytes": 109975,
+      "sha256": "a7f0af0a38da40ce87c24cd5d2252d0f30de08b0df3f4adc4d3ec497a426c457"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/049.json": {
+      "bytes": 404484,
+      "sha256": "d7d4b301050da53924839986f6661de1936cdf235a9f56e6a3032c0f3f3a144b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/049.json": {
+      "bytes": 405798,
+      "sha256": "af2f9f6a314412c17075885c7d3ed6cb483b104f34ae7edcf7cf822b4c8a81af"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_049.json": {
+      "bytes": 103640,
+      "sha256": "3e1d89a762d28ecabe616d88af582584187faa83ea2d1eab5f95119ce9c32c6e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/050.json": {
+      "bytes": 410361,
+      "sha256": "8bebdc5b275624c1207768f16fed4bb0d014c4263d9656ecc7b0b05025e965c9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/050.json": {
+      "bytes": 411728,
+      "sha256": "c6edb627c02466aae40127ca145f4b79ff4563ff7a8d9a0347d15e5a77ea2a25"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_050.json": {
+      "bytes": 83788,
+      "sha256": "92944f0386a8ff65c74738494fac1ec6fd56c51954094e7f70e3b72dfe426407"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/051.json": {
+      "bytes": 414251,
+      "sha256": "585ab73a6ac62d04fea4b698d55232b5011aecb67f6888d33ff99cbb53a534ba"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/051.json": {
+      "bytes": 415134,
+      "sha256": "fb22a212f1ee99906c56bc72b25c3ae17a0e69025f52fd6326b622b0a81a8a0c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_051.json": {
+      "bytes": 83947,
+      "sha256": "720442265c8566fb4407dd39799c2fe2a70f12dd606725127fab6e3ab3c1e1b6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/052.json": {
+      "bytes": 408890,
+      "sha256": "8974b1042bd62cd16d762b483a0e47cde288f57299eec477217e4808b8a1924b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/052.json": {
+      "bytes": 410857,
+      "sha256": "bdfe7a5ea7d9fc70086694cabc0fdc11e874c555ecd241a3ad18c40d823aeb83"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_052.json": {
+      "bytes": 96703,
+      "sha256": "5cda0c155878d616137a6484da5b255df6614554cea2fbe57ca9cd2cdf563eee"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/053.json": {
+      "bytes": 408289,
+      "sha256": "50a5b8f0f3e8241e0418e58b83623857136e7a8d3593b97a5963be7f62a06690"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/053.json": {
+      "bytes": 409005,
+      "sha256": "a66243ce93a93ee40b563fd9afaa4e503deaff3d5354ba64ed736b6729dcc2bb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_053.json": {
+      "bytes": 74996,
+      "sha256": "0801a97c5734ff7ac527dabd73d9decb752334f29b94089710488a579f75362b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/054.json": {
+      "bytes": 414684,
+      "sha256": "18bdd00183b2db408e3610bf60122478025d48d4adc5bf8964b0391f80091b6f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/054.json": {
+      "bytes": 416594,
+      "sha256": "52927bb623af5f0d5d49d59aca131374315fb34774b00a055a8ca99e029ad5de"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_054.json": {
+      "bytes": 122613,
+      "sha256": "29a7d64ebf2b94c05fe4a90f8b2d2e1d20b4b74977785db10d866a75f57b8fa6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/055.json": {
+      "bytes": 409383,
+      "sha256": "81aeef5fbcb3a00ff936c28cc9a06be0935cd228345edb20808f024c4a68e282"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/055.json": {
+      "bytes": 410646,
+      "sha256": "1bba302167b00d3ede4cf21792f3c0948c5e0399604b985b0f1c3b6a1d0e0a51"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_055.json": {
+      "bytes": 99388,
+      "sha256": "036b70fcf9e901917a2f8acf2709867246b6e1e75e2a056b69a46b4bfc83d441"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/056.json": {
+      "bytes": 411108,
+      "sha256": "ae768f08537a6edbd8cdac6e196b4e9077405d55dc7d128061f171cbde972fc1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/056.json": {
+      "bytes": 412091,
+      "sha256": "d43a55cafcc9c37e321e47add5418d0efa403361c84e0b44e37a1a09bf94998a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_056.json": {
+      "bytes": 94430,
+      "sha256": "cfc19a7cf731eff33b2c525928653f6b053a3c94a51069045885489aa2021558"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/057.json": {
+      "bytes": 403593,
+      "sha256": "fe0f0bfd7b2e3ec7aa8e7cb4fe9230638891d00c42d13d241d4038bcedaea268"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/057.json": {
+      "bytes": 404642,
+      "sha256": "0395eaceeb0bda1813ef20eb1f97cdd1101820edee61986859ae0bea1f1de944"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_057.json": {
+      "bytes": 67402,
+      "sha256": "7fa8554a2b14584c43f0e0293b06e23f298945c8e097cf91ab4cb0e93c260af7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/058.json": {
+      "bytes": 413034,
+      "sha256": "42ab148943007fc494a16493b28ec461b9b8e899149ff3d381169f2e1cae6547"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/058.json": {
+      "bytes": 414297,
+      "sha256": "2ecc5c33606c85f85c2a5589d37c78caf69e3ba95e5a95e4cae30746fb7fc1ed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_058.json": {
+      "bytes": 105881,
+      "sha256": "7180adcbd04a18703556c71883a64a3240abc58c419e0d34887f3244dcd0be30"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/059.json": {
+      "bytes": 404094,
+      "sha256": "c9aae03c5c45a2ddcee92f382e911124e92f096a498391e86b0f01830e18f553"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/059.json": {
+      "bytes": 404753,
+      "sha256": "75d9bae750d9e445e6e513171cf8410b0afbbbde16f6ac62295a6623f0714a61"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_059.json": {
+      "bytes": 106316,
+      "sha256": "66e049116f7abea831f1aa48f39583e08b889ccc6cc8c1a7bf04c18c5329e8a6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/060.json": {
+      "bytes": 408373,
+      "sha256": "1f2d0c8277f8889eacd73ea41b22b269a96e5d7cd590251b7b279bdab6456e43"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/060.json": {
+      "bytes": 409939,
+      "sha256": "0d9e8df5f331075b1185a39e231bbbb4ef2a8cc963e3ef5bbd04151e0f3e7da9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_060.json": {
+      "bytes": 98066,
+      "sha256": "6515a7ef6615b0637389bb53ea0e3534d77d9a0cf509dfa6b29cc2bbc4e40b62"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/061.json": {
+      "bytes": 412381,
+      "sha256": "20696cc7b379721d91f8ccb55840062da56e7810f9b9da1cf523b02cf0fc4233"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/061.json": {
+      "bytes": 413705,
+      "sha256": "c920405dbd697661934bb27cd4393198f690723407d6529dec41fc685daa0979"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_061.json": {
+      "bytes": 85174,
+      "sha256": "c454bae2438dabd04fae82987cba70d1102e6694b75648226453f341d03dea26"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/062.json": {
+      "bytes": 408534,
+      "sha256": "a859e782e37f015ff394da647b33f9aac772035655376c9653f7a968517f0b78"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/062.json": {
+      "bytes": 409981,
+      "sha256": "419c8fc73bd0c383b7c4f6a939b6bad13ea0ab2e0713ccb30783eba331b59c6a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_062.json": {
+      "bytes": 114514,
+      "sha256": "5d367a6c16388c1396df70ca2295f8470f2ddea59fa6af04f5b85261f7d3db6e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/063.json": {
+      "bytes": 405467,
+      "sha256": "61e1e90455549e498f29ff8da807c6322207cf3bb97a4040ff0e6d784d20154e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/after/063.json": {
+      "bytes": 408339,
+      "sha256": "a4b1b687e508e8c4d74ee9e21be16b0c1395674846387d600bf1b0edac5d0787"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/diagnostics/before/SCORING_063.json": {
+      "bytes": 112313,
+      "sha256": "aac4ab26b9e0c688d56a93b02d371f375d5a566bd2e976e37e1d0b2ae8237bc4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/report/PREFIX_OUTCOMES.csv": {
+      "bytes": 503,
+      "sha256": "f26fb7e84f158d8163386f1848342feb6e3de6c0c4656d7d4ccc13fb2e74d04e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/report/PREDICTIVE_METRICS.csv": {
+      "bytes": 5637,
+      "sha256": "dfca4d11ca2d6bd67a846617cc32b096bc3e817710036ee4a6c3b9e4377ff27e"
+    }
+  }
+}

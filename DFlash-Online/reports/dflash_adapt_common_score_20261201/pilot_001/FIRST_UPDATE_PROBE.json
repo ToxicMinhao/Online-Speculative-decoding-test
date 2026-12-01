@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "errors": [],
+  "cumulative_step": 513,
+  "extra_optimizer_steps": 0,
+  "parameter": "layers.0.self_attn.k_proj.weight",
+  "observation": "response_mean_pre_clip",
+  "candidate_path": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/trainer/FIRST_UPDATE_PROBE.pt",
+  "reference_path": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/trainer/FIRST_UPDATE_PROBE.pt",
+  "candidate_gradient_norm": 0.020932134240865707,
+  "candidate_changed_from_parent": 457159,
+  "limitation": "One prespecified matrix; unchanged entries do not establish whole-model equality",
+  "unavailable_reasons": [],
+  "input_and_anchor_match": true,
+  "rng_equal": true,
+  "parent_matrix_equal": true,
+  "gradient_norm": {
+    "CURRENT": 0.020851487293839455,
+    "COMMON_SCORE": 0.020932134240865707
+  },
+  "gradient_difference_norm": 0.0019933891016989946,
+  "gradient_relative_l2": 0.09559937253434861,
+  "gradient_max_absolute_difference": 9.5367431640625e-05,
+  "gradient_changed_elements": 4108798,
+  "bf16_endpoint_changed_elements": 62408,
+  "matrices_elements": 4194304
+}

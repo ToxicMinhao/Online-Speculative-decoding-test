@@ -1,0 +1,31 @@
+test_candidate_only_full_publication_and_external_reference (experiments.adapt_common_score_pilot.test_report.ReportTests.test_candidate_only_full_publication_and_external_reference) ... ERROR
+test_optional_probe_never_runs_replacement_baseline_steps (experiments.adapt_common_score_pilot.test_report.ReportTests.test_optional_probe_never_runs_replacement_baseline_steps) ... ok
+test_true_pooled_ratios_and_signed_role_movement (experiments.adapt_common_score_pilot.test_report.ReportTests.test_true_pooled_ratios_and_signed_role_movement) ... ok
+test_fresh_pair_arithmetic_and_point_decision (experiments.adapt_common_score_pilot.test_report.ServingTests.test_fresh_pair_arithmetic_and_point_decision) ... ok
+test_schedule_labels_balance_and_native_failure_evidence (experiments.adapt_common_score_pilot.test_report.ServingTests.test_schedule_labels_balance_and_native_failure_evidence) ... ok
+test_common_views_keep_pre_event_forecasts_and_rng (experiments.adapt_common_score_pilot.test_readout.ReadoutTests.test_common_views_keep_pre_event_forecasts_and_rng) ... ok
+test_empty_and_correct_only_responses (experiments.adapt_common_score_pilot.test_readout.ReadoutTests.test_empty_and_correct_only_responses) ... ok
+test_join_reuses_saved_forecasts_and_new_child_labels (experiments.adapt_common_score_pilot.test_readout.ReadoutTests.test_join_reuses_saved_forecasts_and_new_child_labels) ... ok
+test_zero_score_mixed_roles_cancel_native_bonus (experiments.adapt_common_score_pilot.test_readout.ReadoutTests.test_zero_score_mixed_roles_cancel_native_bonus) ... ok
+
+======================================================================
+ERROR: test_candidate_only_full_publication_and_external_reference (experiments.adapt_common_score_pilot.test_report.ReportTests.test_candidate_only_full_publication_and_external_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_20261201/implementation_checkout/DFlash-Online/experiments/adapt_common_score_pilot/test_report.py", line 166, in test_candidate_only_full_publication_and_external_reference
+    plan=fixture(root,old)
+         ^^^^^^^^^^^^^^^^^
+  File "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_20261201/implementation_checkout/DFlash-Online/experiments/adapt_common_score_pilot/test_report.py", line 97, in fixture
+    R.table(reference/'report/PER_REQUEST.csv',[dict(request_ordinal=i,CURRENT_verification_calls=0,JOINT_SOFT_verification_calls=0) for i in range(128)])
+  File "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_20261201/implementation_checkout/DFlash-Online/experiments/adapt_online_refresh_pilot/report.py", line 19, in table
+    with Path(path).open('w', newline='') as stream:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpgo548ns7/old/report/PER_REQUEST.csv'
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.500s
+
+FAILED (errors=1)
