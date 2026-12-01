@@ -1,0 +1,1299 @@
+{
+  "status": "complete",
+  "stages": [
+    {
+      "event": 5,
+      "predictor_version": "P5",
+      "prediction": {
+        "status": "complete",
+        "eligible_rows": 1116,
+        "eligible_responses": 63,
+        "eligible_blocks": 429,
+        "label_prevalence": 0.43730139555441894,
+        "unweighted_label_prevalence": 0.489247311827957,
+        "mean_probabilities": {
+          "P0": 0.43978185674642106,
+          "CUMULATIVE": 0.4403631506341547
+        },
+        "metrics": {
+          "P0": {
+            "log_loss": 0.5706991660709433,
+            "brier": 0.19459804603341543
+          },
+          "CUMULATIVE": {
+            "log_loss": 0.5699681107945441,
+            "brier": 0.19401340312125287
+          }
+        },
+        "CUMULATIVE_over_P0": {
+          "log_loss": {
+            "value": 0.0007310552763987555,
+            "ci95": [
+              -0.004164252995940383,
+              0.0062974990791375635
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "brier": {
+            "value": 0.0005846429121626021,
+            "ci95": [
+              -0.001586342656852796,
+              0.003125558504748475
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        },
+        "bootstrap": {
+          "seed": 20261130,
+          "generator": "PCG64",
+          "draws": 2000,
+          "unit": "whole eligible response",
+          "stratified_by_event": false,
+          "multiplicity": "precomputed response losses indexed with repeated draws",
+          "draw_sha256": "2eb1155d243db3887cff30c958c9cf24bd76814a5a73a7af1e33d36c6802c647",
+          "scope": "Recorded adaptive trajectory; not independent replications of adaptive training"
+        },
+        "weighting": "equal eligible response then equal block then equal follower; no equal-event weighting"
+      },
+      "mechanism": {
+        "status": "complete",
+        "selected_responses": 64,
+        "zero_anchor_responses": 0,
+        "totals": {
+          "anchors": 4096,
+          "score_l1": 0.2843816690146923,
+          "score_signed_sum": 0.2343449080362916,
+          "changed_scores": 388,
+          "native_high_mass": 676.4394863843918,
+          "coefficients_l1": 0.06619763374328613,
+          "coefficients_moved_mass": 0.033098816871643066,
+          "coefficients_changed": 976,
+          "effective_coefficients_l1": 0.00023977068485692143,
+          "effective_coefficients_moved_mass": 0.00011988534242846072,
+          "effective_coefficients_changed": 975,
+          "coefficient_moved_share": 4.8930935490709095e-05
+        },
+        "prefix_by_origin_role": {
+          "HIGH": {
+            "blocks": 993,
+            "lost_prefix_blocks": 38,
+            "Y_full": 4881,
+            "useful_repair": 827,
+            "lost_prefix": 116,
+            "beyond_K": 1706,
+            "crossed_next": 465
+          },
+          "LOW": {
+            "blocks": 1998,
+            "lost_prefix_blocks": 96,
+            "Y_full": 5238,
+            "useful_repair": 1465,
+            "lost_prefix": 298,
+            "beyond_K": 4071,
+            "crossed_next": 1013
+          },
+          "NO_ERROR": {
+            "blocks": 1105,
+            "lost_prefix_blocks": 53,
+            "Y_full": -220,
+            "useful_repair": 0,
+            "lost_prefix": 220,
+            "beyond_K": 0,
+            "crossed_next": 0
+          }
+        },
+        "scope": "Same-forward P0 versus deployed predictor on at most 64 diagnostic anchors per selected response; prefix outcomes are within CUMULATIVE trajectory, not causal repair effects"
+      },
+      "refresh": {
+        "completed_event": 5,
+        "for_event": 6,
+        "requested_version": "P6",
+        "previous_version": "P5",
+        "version": "P6",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5"
+        ],
+        "bucket_identity": "6abf8d20379e88652755e593614763f3bbe52e7f9bf75623b899994330145957",
+        "fit_wall_s": 0.017490308731794357,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 1779,
+            "responses": 255
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 41,
+          "training_prevalence": 0.4313956013813623,
+          "objective": 0.5673644937836707,
+          "gradient_max_abs": 1.3489781903395755e-07,
+          "wall_s": 0.017490308731794357
+        }
+      },
+      "costs": {
+        "before": {
+          "status": "completed",
+          "event": 5,
+          "phase": "before",
+          "predictor_version": "P5",
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.6895629875361919,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event005_before",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "0a11c7e12a57b0871beca198e5d19f732695e550a3878555ef12979da1649efc",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 22596030464,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 12.8817267306149,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        },
+        "after": {
+          "status": "completed",
+          "event": 5,
+          "phase": "after",
+          "predictor_version": null,
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.0,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event005_after",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "d88f5aa489693500c1ca1a5220d947279047e6680faeba587f1be6a89cfcad81",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 20675223040,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 10.503077361732721,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        }
+      },
+      "history_after": [
+        "D_init",
+        "D4",
+        "D5"
+      ]
+    },
+    {
+      "event": 6,
+      "predictor_version": "P6",
+      "prediction": {
+        "status": "complete",
+        "eligible_rows": 951,
+        "eligible_responses": 64,
+        "eligible_blocks": 407,
+        "label_prevalence": 0.46076090142496384,
+        "unweighted_label_prevalence": 0.5057833859095688,
+        "mean_probabilities": {
+          "P0": 0.41813766802331914,
+          "CUMULATIVE": 0.41944303272097383
+        },
+        "metrics": {
+          "P0": {
+            "log_loss": 0.5423363802901487,
+            "brier": 0.18479742996153362
+          },
+          "CUMULATIVE": {
+            "log_loss": 0.5372769419895489,
+            "brier": 0.18223599646469352
+          }
+        },
+        "CUMULATIVE_over_P0": {
+          "log_loss": {
+            "value": 0.005059438300599731,
+            "ci95": [
+              -0.0001528957463294702,
+              0.010793009850223745
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "brier": {
+            "value": 0.0025614334968400865,
+            "ci95": [
+              0.00027399922296435377,
+              0.00512879563369691
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        },
+        "bootstrap": {
+          "seed": 20261130,
+          "generator": "PCG64",
+          "draws": 2000,
+          "unit": "whole eligible response",
+          "stratified_by_event": false,
+          "multiplicity": "precomputed response losses indexed with repeated draws",
+          "draw_sha256": "d4807cc42a7f9cbf6f9dc5bbdda54bbaff50377eec4a4044c74999aace80667f",
+          "scope": "Recorded adaptive trajectory; not independent replications of adaptive training"
+        },
+        "weighting": "equal eligible response then equal block then equal follower; no equal-event weighting"
+      },
+      "mechanism": {
+        "status": "complete",
+        "selected_responses": 64,
+        "zero_anchor_responses": 0,
+        "totals": {
+          "anchors": 4096,
+          "score_l1": 0.22267585061490536,
+          "score_signed_sum": 0.17176732793450356,
+          "changed_scores": 370,
+          "native_high_mass": 690.9668078422546,
+          "coefficients_l1": 0.04911348223686218,
+          "coefficients_moved_mass": 0.02455674111843109,
+          "coefficients_changed": 999,
+          "effective_coefficients_l1": 0.0001707195769995451,
+          "effective_coefficients_moved_mass": 8.535978849977255e-05,
+          "effective_coefficients_changed": 999,
+          "coefficient_moved_share": 3.5539682716622344e-05
+        },
+        "prefix_by_origin_role": {
+          "HIGH": {
+            "blocks": 1003,
+            "lost_prefix_blocks": 37,
+            "Y_full": 4868,
+            "useful_repair": 850,
+            "lost_prefix": 88,
+            "beyond_K": 1529,
+            "crossed_next": 460
+          },
+          "LOW": {
+            "blocks": 2060,
+            "lost_prefix_blocks": 75,
+            "Y_full": 5266,
+            "useful_repair": 1499,
+            "lost_prefix": 206,
+            "beyond_K": 3973,
+            "crossed_next": 1029
+          },
+          "NO_ERROR": {
+            "blocks": 1033,
+            "lost_prefix_blocks": 32,
+            "Y_full": -199,
+            "useful_repair": 0,
+            "lost_prefix": 199,
+            "beyond_K": 0,
+            "crossed_next": 0
+          }
+        },
+        "scope": "Same-forward P0 versus deployed predictor on at most 64 diagnostic anchors per selected response; prefix outcomes are within CUMULATIVE trajectory, not causal repair effects"
+      },
+      "refresh": {
+        "completed_event": 6,
+        "for_event": 7,
+        "requested_version": "P7",
+        "previous_version": "P6",
+        "version": "P7",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "bucket_identity": "fb1340b693001f17005e06c1e0fefd86ab3dc3dd2ad05d5e12eb9f58edc059cd",
+        "fit_wall_s": 0.01918419450521469,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 2186,
+            "responses": 319
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 34,
+          "training_prevalence": 0.437287072236505,
+          "objective": 0.5594043342791426,
+          "gradient_max_abs": 5.6307518826850854e-08,
+          "wall_s": 0.01918419450521469
+        }
+      },
+      "costs": {
+        "before": {
+          "status": "completed",
+          "event": 6,
+          "phase": "before",
+          "predictor_version": "P6",
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.6975928358733654,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event006_before",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "d88f5aa489693500c1ca1a5220d947279047e6680faeba587f1be6a89cfcad81",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 20675223040,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 11.781790770590305,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        },
+        "after": {
+          "status": "completed",
+          "event": 6,
+          "phase": "after",
+          "predictor_version": null,
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.0,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event006_after",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "e5e0e6f611ac4cae2e9c8b72838ffc360a75dcfe785a133b8a7b647fcce45cf5",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 20569755648,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 10.554134845733643,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        }
+      },
+      "history_after": [
+        "D_init",
+        "D4",
+        "D5",
+        "D6"
+      ]
+    },
+    {
+      "event": 7,
+      "predictor_version": "P7",
+      "prediction": {
+        "status": "complete",
+        "eligible_rows": 949,
+        "eligible_responses": 62,
+        "eligible_blocks": 410,
+        "label_prevalence": 0.4404803064106059,
+        "unweighted_label_prevalence": 0.5310853530031612,
+        "mean_probabilities": {
+          "P0": 0.4306038964560927,
+          "CUMULATIVE": 0.4422418235080875
+        },
+        "metrics": {
+          "P0": {
+            "log_loss": 0.5351262351700089,
+            "brier": 0.1816839597444369
+          },
+          "CUMULATIVE": {
+            "log_loss": 0.5351000877705261,
+            "brier": 0.18174254350693658
+          }
+        },
+        "CUMULATIVE_over_P0": {
+          "log_loss": {
+            "value": 2.614739948289401e-05,
+            "ci95": [
+              -0.00970325684645614,
+              0.009910245816372253
+            ],
+            "status": "descriptive_unadjusted"
+          },
+          "brier": {
+            "value": -5.8583762499619046e-05,
+            "ci95": [
+              -0.004425676969870843,
+              0.004226511977262093
+            ],
+            "status": "descriptive_unadjusted"
+          }
+        },
+        "bootstrap": {
+          "seed": 20261130,
+          "generator": "PCG64",
+          "draws": 2000,
+          "unit": "whole eligible response",
+          "stratified_by_event": false,
+          "multiplicity": "precomputed response losses indexed with repeated draws",
+          "draw_sha256": "5c05f09338f577e8eef61194b641541fd8d39d2ff997b4ca5bc25391c5938830",
+          "scope": "Recorded adaptive trajectory; not independent replications of adaptive training"
+        },
+        "weighting": "equal eligible response then equal block then equal follower; no equal-event weighting"
+      },
+      "mechanism": {
+        "status": "complete",
+        "selected_responses": 64,
+        "zero_anchor_responses": 0,
+        "totals": {
+          "anchors": 4096,
+          "score_l1": 0.384381131734699,
+          "score_signed_sum": 0.32057777838781476,
+          "changed_scores": 381,
+          "native_high_mass": 705.0266755819321,
+          "coefficients_l1": 0.09236487746238708,
+          "coefficients_moved_mass": 0.04618243873119354,
+          "coefficients_changed": 1014,
+          "effective_coefficients_l1": 0.0003182328073307872,
+          "effective_coefficients_moved_mass": 0.0001591164036653936,
+          "effective_coefficients_changed": 1014,
+          "coefficient_moved_share": 6.550452675152235e-05
+        },
+        "prefix_by_origin_role": {
+          "HIGH": {
+            "blocks": 1020,
+            "lost_prefix_blocks": 36,
+            "Y_full": 4917,
+            "useful_repair": 840,
+            "lost_prefix": 108,
+            "beyond_K": 1561,
+            "crossed_next": 460
+          },
+          "LOW": {
+            "blocks": 2040,
+            "lost_prefix_blocks": 76,
+            "Y_full": 5046,
+            "useful_repair": 1465,
+            "lost_prefix": 181,
+            "beyond_K": 3762,
+            "crossed_next": 1022
+          },
+          "NO_ERROR": {
+            "blocks": 1036,
+            "lost_prefix_blocks": 35,
+            "Y_full": -225,
+            "useful_repair": 0,
+            "lost_prefix": 225,
+            "beyond_K": 0,
+            "crossed_next": 0
+          }
+        },
+        "scope": "Same-forward P0 versus deployed predictor on at most 64 diagnostic anchors per selected response; prefix outcomes are within CUMULATIVE trajectory, not causal repair effects"
+      },
+      "refresh": {
+        "completed_event": 7,
+        "for_event": 8,
+        "requested_version": "P8",
+        "previous_version": "P7",
+        "version": "P8",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "bucket_identity": "8ab7e494962f3dfc1c61bb9d5004175c5c5a998f1f35c6de02c16a75a048c24c",
+        "fit_wall_s": 0.020758815109729767,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 2596,
+            "responses": 381
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 30,
+          "training_prevalence": 0.43780670614410144,
+          "objective": 0.5550867544418596,
+          "gradient_max_abs": 4.294599734108739e-08,
+          "wall_s": 0.020758815109729767
+        }
+      },
+      "costs": {
+        "before": {
+          "status": "completed",
+          "event": 7,
+          "phase": "before",
+          "predictor_version": "P7",
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.6972067058086395,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event007_before",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "e5e0e6f611ac4cae2e9c8b72838ffc360a75dcfe785a133b8a7b647fcce45cf5",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 20569755648,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 11.838692266494036,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        },
+        "after": {
+          "status": "completed",
+          "event": 7,
+          "phase": "after",
+          "predictor_version": null,
+          "receipts": [
+            "000.json",
+            "001.json",
+            "002.json",
+            "003.json",
+            "004.json",
+            "005.json",
+            "006.json",
+            "007.json",
+            "008.json",
+            "009.json",
+            "010.json",
+            "011.json",
+            "012.json",
+            "013.json",
+            "014.json",
+            "015.json",
+            "016.json",
+            "017.json",
+            "018.json",
+            "019.json",
+            "020.json",
+            "021.json",
+            "022.json",
+            "023.json",
+            "024.json",
+            "025.json",
+            "026.json",
+            "027.json",
+            "028.json",
+            "029.json",
+            "030.json",
+            "031.json",
+            "032.json",
+            "033.json",
+            "034.json",
+            "035.json",
+            "036.json",
+            "037.json",
+            "038.json",
+            "039.json",
+            "040.json",
+            "041.json",
+            "042.json",
+            "043.json",
+            "044.json",
+            "045.json",
+            "046.json",
+            "047.json",
+            "048.json",
+            "049.json",
+            "050.json",
+            "051.json",
+            "052.json",
+            "053.json",
+            "054.json",
+            "055.json",
+            "056.json",
+            "057.json",
+            "058.json",
+            "059.json",
+            "060.json",
+            "061.json",
+            "062.json",
+            "063.json"
+          ],
+          "planned_response_reads": 64,
+          "planned_response_forwards": 64,
+          "parent_scoring_s": 0.0,
+          "model_constructions": 0,
+          "optimizer_constructions": 0,
+          "work": {
+            "response_reads_attempted": 64,
+            "response_reads_completed": 64,
+            "draft_forwards_attempted": 64,
+            "draft_forwards_completed": 64,
+            "head_calls_attempted": 512,
+            "head_calls_completed": 512,
+            "blocks_completed": 4096,
+            "backwards": 0,
+            "optimizer_steps": 0,
+            "teacher_forwards": 0,
+            "feedback_generations": 0,
+            "serving_generations": 0
+          },
+          "closure": {
+            "status": "passed",
+            "endpoint": "event007_after",
+            "parameters_unchanged": true,
+            "modes_unchanged": true,
+            "optimizer_created": false,
+            "state_evidence": "Exact export copies at load; parameter versions/flags and absence of gradients at close",
+            "parameter_structure_digest": "6e99c01a053165b2d483ec5da630e2a8569267d88b20471e5ff4424e0e33ab16",
+            "work": {
+              "response_reads_attempted": 64,
+              "response_reads_completed": 64,
+              "draft_forwards_attempted": 64,
+              "draft_forwards_completed": 64,
+              "head_calls_attempted": 512,
+              "head_calls_completed": 512,
+              "blocks_completed": 4096,
+              "backwards": 0,
+              "optimizer_steps": 0,
+              "teacher_forwards": 0,
+              "feedback_generations": 0,
+              "serving_generations": 0
+            },
+            "loading": null,
+            "process_peak_allocated_bytes": 20681376768,
+            "process_peak_reserved_bytes": 24322768896
+          },
+          "wall_s": 10.465436436235905,
+          "unattempted_response_reads": 0,
+          "unattempted_response_forwards": 0
+        }
+      },
+      "history_after": [
+        "D_init",
+        "D4",
+        "D5",
+        "D6",
+        "D7"
+      ]
+    }
+  ],
+  "pooled_prediction": {
+    "status": "complete",
+    "eligible_rows": 3016,
+    "eligible_responses": 189,
+    "eligible_blocks": 1246,
+    "label_prevalence": 0.44628817253218867,
+    "unweighted_label_prevalence": 0.5076259946949602,
+    "mean_probabilities": {
+      "P0": 0.42944184819468095,
+      "CUMULATIVE": 0.4338953737650555
+    },
+    "metrics": {
+      "P0": {
+        "log_loss": 0.5494254094263464,
+        "brier": 0.1870429519671874
+      },
+      "CUMULATIVE": {
+        "log_loss": 0.5474598979320637,
+        "brier": 0.1859999252265047
+      }
+    },
+    "CUMULATIVE_over_P0": {
+      "log_loss": {
+        "value": 0.001965511494282767,
+        "ci95": [
+          -0.002077294178063516,
+          0.0062287519439404
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "brier": {
+        "value": 0.0010430267406827173,
+        "ci95": [
+          -0.0007634010669589352,
+          0.0029250410119065133
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    },
+    "bootstrap": {
+      "seed": 20261130,
+      "generator": "PCG64",
+      "draws": 2000,
+      "unit": "whole eligible response",
+      "stratified_by_event": true,
+      "multiplicity": "precomputed response losses indexed with repeated draws",
+      "draw_sha256": "e58baf97f634acd30175e1d66d01b9b773ef48681648e205fbbd0592d295f06a",
+      "scope": "Recorded adaptive trajectory; not independent replications of adaptive training"
+    },
+    "weighting": "equal eligible response then equal block then equal follower; no equal-event weighting"
+  },
+  "refreshes": {
+    "inherited_predictor": "P5",
+    "inherited_fit_count": 1,
+    "new_attempts": 3,
+    "successful": 3,
+    "skipped": 0,
+    "newly_fitted_deployed": 2,
+    "saved_only_fitted": 1,
+    "records": [
+      {
+        "completed_event": 5,
+        "for_event": 6,
+        "requested_version": "P6",
+        "previous_version": "P5",
+        "version": "P6",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5"
+        ],
+        "bucket_identity": "6abf8d20379e88652755e593614763f3bbe52e7f9bf75623b899994330145957",
+        "fit_wall_s": 0.017490308731794357,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 1779,
+            "responses": 255
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 41,
+          "training_prevalence": 0.4313956013813623,
+          "objective": 0.5673644937836707,
+          "gradient_max_abs": 1.3489781903395755e-07,
+          "wall_s": 0.017490308731794357
+        }
+      },
+      {
+        "completed_event": 6,
+        "for_event": 7,
+        "requested_version": "P7",
+        "previous_version": "P6",
+        "version": "P7",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "bucket_identity": "fb1340b693001f17005e06c1e0fefd86ab3dc3dd2ad05d5e12eb9f58edc059cd",
+        "fit_wall_s": 0.01918419450521469,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 2186,
+            "responses": 319
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 34,
+          "training_prevalence": 0.437287072236505,
+          "objective": 0.5594043342791426,
+          "gradient_max_abs": 5.6307518826850854e-08,
+          "wall_s": 0.01918419450521469
+        }
+      },
+      {
+        "completed_event": 7,
+        "for_event": 8,
+        "requested_version": "P8",
+        "previous_version": "P7",
+        "version": "P8",
+        "status": "fitted",
+        "fit_history": [
+          "D_init",
+          "D4",
+          "D5",
+          "D6",
+          "D7"
+        ],
+        "bucket_identity": "8ab7e494962f3dfc1c61bb9d5004175c5c5a998f1f35c6de02c16a75a048c24c",
+        "fit_wall_s": 0.020758815109729767,
+        "fit": {
+          "status": "fitted",
+          "cohort": {
+            "blocks": 2596,
+            "responses": 381
+          },
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 30,
+          "training_prevalence": 0.43780670614410144,
+          "objective": 0.5550867544418596,
+          "gradient_max_abs": 4.294599734108739e-08,
+          "wall_s": 0.020758815109729767
+        }
+      }
+    ]
+  },
+  "allocation_l1": 0.2076759934425354,
+  "scope": "P0 and CUMULATIVE scored on identical new candidate rows/outcomes; no paired forecast claim across trajectories"
+}

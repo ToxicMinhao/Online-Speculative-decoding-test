@@ -1,0 +1,1270 @@
+{
+  "schema": "adapt_cumulative_independent_arithmetic_audit_v1",
+  "report_directory": "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_cumulative_20261130/final_received_001/report",
+  "status": "passed",
+  "implementation": "Standalone NumPy/stdlib arithmetic; no experiment-module imports",
+  "independence": "Shared-context audit by the report implementation agent; independent arithmetic, not independent native replication",
+  "tolerances": {
+    "atol": 1e-11,
+    "rtol": 1e-12
+  },
+  "limits": [
+    "No raw-token or model-state revalidation",
+    "No independent source-identity authentication beyond public table joins",
+    "No between-session timing-drift correction",
+    "No new comparison, refit or model work"
+  ],
+  "serving": {
+    "totals": {
+      "CUMULATIVE": {
+        "request_latency_s": 130.4868575545649,
+        "native_generate_s": 126.7566593873004,
+        "cache_maintenance_s": 0.05648448566595713,
+        "residual_s": 3.6737136815985045,
+        "output_tokens": 50226.0,
+        "verification_calls": 7344.0,
+        "accepted_draft_tokens": 42877.0,
+        "native_accepted_draft_tokens": 42754.0,
+        "committed_progress": 50098.0,
+        "native_accepted_per_call": 5.821623093681917,
+        "stop_clipped_accepted_per_call": 5.838371459694989,
+        "committed_per_call": 6.821623093681917
+      },
+      "ONLINE": {
+        "request_latency_s": 131.04470446457466,
+        "native_generate_s": 127.36676405742764,
+        "cache_maintenance_s": 0.057182300835847855,
+        "residual_s": 3.620758106311162,
+        "output_tokens": 50226.0,
+        "verification_calls": 7370.0,
+        "accepted_draft_tokens": 42852.0,
+        "native_accepted_draft_tokens": 42728.0,
+        "committed_progress": 50098.0,
+        "native_accepted_per_call": 5.797557666214383,
+        "stop_clipped_accepted_per_call": 5.81438263229308,
+        "committed_per_call": 6.797557666214383
+      },
+      "FROZEN": {
+        "request_latency_s": 130.78657667463023,
+        "native_generate_s": 126.97873703266183,
+        "cache_maintenance_s": 0.05728231370449066,
+        "residual_s": 3.7505573282639184,
+        "output_tokens": 50226.0,
+        "verification_calls": 7351.0,
+        "accepted_draft_tokens": 42870.0,
+        "native_accepted_draft_tokens": 42747.0,
+        "committed_progress": 50098.0,
+        "native_accepted_per_call": 5.815127193579105,
+        "stop_clipped_accepted_per_call": 5.831859610937287,
+        "committed_per_call": 6.815127193579105
+      }
+    },
+    "contrasts": {
+      "CUMULATIVE_vs_ONLINE": {
+        "request_latency_s_degradation_pct": {
+          "value": -0.42569206614569977,
+          "ci95": [
+            -0.7981603037502849,
+            -0.02881474686163825
+          ]
+        },
+        "native_generate_s_degradation_pct": {
+          "value": -0.47901403057720726,
+          "ci95": [
+            -0.8486356901545078,
+            -0.09858080722658742
+          ]
+        },
+        "cache_maintenance_s_degradation_pct": {
+          "value": -1.2203341937812695,
+          "ci95": [
+            -2.959296809934366,
+            0.5240111454975714
+          ]
+        },
+        "residual_s_degradation_pct": {
+          "value": 1.4625549051464848,
+          "ci95": [
+            -0.10735588493613613,
+            4.406076745430905
+          ]
+        },
+        "verification_call_reduction_pct": {
+          "value": 0.3527815468113982,
+          "ci95": [
+            -0.04102656476647481,
+            0.7363656824069075
+          ]
+        },
+        "wins": 47,
+        "regressions": 30,
+        "ties": 51,
+        "gross_calls_saved": 69,
+        "gross_calls_added": 43,
+        "net_calls_saved": 26,
+        "native_accepted_per_call_difference": {
+          "value": 0.024065427467534484,
+          "ci95": [
+            -0.0027933237585068492,
+            0.05035356775091485
+          ]
+        }
+      },
+      "CUMULATIVE_vs_FROZEN": {
+        "request_latency_s_degradation_pct": {
+          "value": -0.22916657633066384,
+          "ci95": [
+            -0.833183432604144,
+            0.39232791561111147
+          ]
+        },
+        "native_generate_s_degradation_pct": {
+          "value": -0.17489356923143795,
+          "ci95": [
+            -0.7830852002544638,
+            0.44390858539476535
+          ]
+        },
+        "cache_maintenance_s_degradation_pct": {
+          "value": -1.392799953314361,
+          "ci95": [
+            -2.7384855295221837,
+            -0.03223239157051006
+          ]
+        },
+        "residual_s_degradation_pct": {
+          "value": -2.0488594078092337,
+          "ci95": [
+            -5.438096573755827,
+            0.18437138080038099
+          ]
+        },
+        "verification_call_reduction_pct": {
+          "value": 0.09522513943681643,
+          "ci95": [
+            -0.5434962462510384,
+            0.7243503914812515
+          ]
+        },
+        "wins": 41,
+        "regressions": 46,
+        "ties": 41,
+        "gross_calls_saved": 94,
+        "gross_calls_added": 87,
+        "net_calls_saved": 7,
+        "native_accepted_per_call_difference": {
+          "value": 0.00649590010281198,
+          "ci95": [
+            -0.03742064644795979,
+            0.04916494936148222
+          ]
+        }
+      }
+    },
+    "draw_sha256": "d47b1f791cf0acea3c825e0d60c147627918950482c848b480ec5791f5e5ad2a",
+    "bootstrap_request_ordinals_in_file_order": [
+      20,
+      113,
+      120,
+      65,
+      29,
+      31,
+      19,
+      5,
+      85,
+      62,
+      24,
+      58,
+      102,
+      49,
+      3,
+      106,
+      124,
+      42,
+      75,
+      33,
+      7,
+      63,
+      71,
+      77,
+      30,
+      32,
+      22,
+      61,
+      118,
+      52,
+      119,
+      59,
+      83,
+      11,
+      23,
+      34,
+      87,
+      93,
+      81,
+      69,
+      96,
+      117,
+      103,
+      67,
+      12,
+      64,
+      86,
+      43,
+      1,
+      109,
+      116,
+      90,
+      101,
+      60,
+      122,
+      45,
+      10,
+      108,
+      18,
+      84,
+      110,
+      80,
+      70,
+      0,
+      55,
+      56,
+      74,
+      125,
+      57,
+      28,
+      89,
+      25,
+      97,
+      95,
+      13,
+      114,
+      4,
+      17,
+      78,
+      105,
+      98,
+      99,
+      50,
+      82,
+      9,
+      47,
+      115,
+      51,
+      94,
+      8,
+      40,
+      72,
+      76,
+      26,
+      92,
+      21,
+      112,
+      27,
+      79,
+      54,
+      100,
+      53,
+      44,
+      68,
+      2,
+      73,
+      38,
+      15,
+      91,
+      121,
+      46,
+      126,
+      66,
+      35,
+      14,
+      6,
+      37,
+      107,
+      48,
+      111,
+      41,
+      16,
+      88,
+      36,
+      127,
+      104,
+      39,
+      123
+    ]
+  },
+  "forecast": {
+    "5": {
+      "status": "complete",
+      "eligible_responses": 63,
+      "eligible_rows": 1116,
+      "eligible_blocks": 429,
+      "label_prevalence": 0.43730139555441894,
+      "mean_probabilities": {
+        "P0": 0.439781856746421,
+        "CUMULATIVE": 0.44036315063415465
+      },
+      "metrics": {
+        "P0": {
+          "log_loss": 0.5706991660709431,
+          "brier": 0.19459804603341554
+        },
+        "CUMULATIVE": {
+          "log_loss": 0.5699681107945441,
+          "brier": 0.19401340312125293
+        }
+      },
+      "CUMULATIVE_over_P0": {
+        "log_loss": {
+          "value": 0.0007310552763987429,
+          "ci95": [
+            -0.004164252995940418,
+            0.006297499079137556
+          ]
+        },
+        "brier": {
+          "value": 0.0005846429121626048,
+          "ci95": [
+            -0.0015863426568527934,
+            0.003125558504748479
+          ]
+        }
+      },
+      "draw_sha256": "2eb1155d243db3887cff30c958c9cf24bd76814a5a73a7af1e33d36c6802c647"
+    },
+    "6": {
+      "status": "complete",
+      "eligible_responses": 64,
+      "eligible_rows": 951,
+      "eligible_blocks": 407,
+      "label_prevalence": 0.4607609014249639,
+      "mean_probabilities": {
+        "P0": 0.4181376680233192,
+        "CUMULATIVE": 0.41944303272097383
+      },
+      "metrics": {
+        "P0": {
+          "log_loss": 0.5423363802901486,
+          "brier": 0.18479742996153356
+        },
+        "CUMULATIVE": {
+          "log_loss": 0.537276941989549,
+          "brier": 0.18223599646469346
+        }
+      },
+      "CUMULATIVE_over_P0": {
+        "log_loss": {
+          "value": 0.005059438300599746,
+          "ci95": [
+            -0.00015289574632946666,
+            0.010793009850223781
+          ]
+        },
+        "brier": {
+          "value": 0.0025614334968400913,
+          "ci95": [
+            0.0002739992229643642,
+            0.005128795633696917
+          ]
+        }
+      },
+      "draw_sha256": "d4807cc42a7f9cbf6f9dc5bbdda54bbaff50377eec4a4044c74999aace80667f"
+    },
+    "7": {
+      "status": "complete",
+      "eligible_responses": 62,
+      "eligible_rows": 949,
+      "eligible_blocks": 410,
+      "label_prevalence": 0.4404803064106059,
+      "mean_probabilities": {
+        "P0": 0.4306038964560927,
+        "CUMULATIVE": 0.4422418235080875
+      },
+      "metrics": {
+        "P0": {
+          "log_loss": 0.5351262351700088,
+          "brier": 0.18168395974443696
+        },
+        "CUMULATIVE": {
+          "log_loss": 0.535100087770526,
+          "brier": 0.18174254350693655
+        }
+      },
+      "CUMULATIVE_over_P0": {
+        "log_loss": {
+          "value": 2.6147399482917732e-05,
+          "ci95": [
+            -0.009703256846456112,
+            0.009910245816372287
+          ]
+        },
+        "brier": {
+          "value": -5.85837624996186e-05,
+          "ci95": [
+            -0.004425676969870848,
+            0.004226511977262093
+          ]
+        }
+      },
+      "draw_sha256": "5c05f09338f577e8eef61194b641541fd8d39d2ff997b4ca5bc25391c5938830"
+    },
+    "pooled": {
+      "status": "complete",
+      "eligible_responses": 189,
+      "eligible_rows": 3016,
+      "eligible_blocks": 1246,
+      "label_prevalence": 0.4462881725321887,
+      "mean_probabilities": {
+        "P0": 0.42944184819468106,
+        "CUMULATIVE": 0.43389537376505544
+      },
+      "metrics": {
+        "P0": {
+          "log_loss": 0.5494254094263464,
+          "brier": 0.1870429519671874
+        },
+        "CUMULATIVE": {
+          "log_loss": 0.5474598979320636,
+          "brier": 0.18599992522650463
+        }
+      },
+      "CUMULATIVE_over_P0": {
+        "log_loss": {
+          "value": 0.00196551149428278,
+          "ci95": [
+            -0.002077294178063499,
+            0.006228751943940414
+          ]
+        },
+        "brier": {
+          "value": 0.0010430267406827175,
+          "ci95": [
+            -0.0007634010669589356,
+            0.0029250410119065163
+          ]
+        }
+      },
+      "draw_sha256": "e58baf97f634acd30175e1d66d01b9b773ef48681648e205fbbd0592d295f06a"
+    }
+  },
+  "checks": [
+    {
+      "check": "paired.requests",
+      "passed": true
+    },
+    {
+      "check": "paired.unique_complete_ordinals",
+      "passed": true
+    },
+    {
+      "check": "paired.canonical_lengths_and_termination",
+      "passed": true
+    },
+    {
+      "check": "new.scored_count",
+      "passed": true
+    },
+    {
+      "check": "new.coverage",
+      "passed": true
+    },
+    {
+      "check": "new.three_repeats",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_mean.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_mean.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_mean.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_mean.residual_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_counts.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_counts.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_counts.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_counts.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_counts.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.repeat_termination",
+      "passed": true
+    },
+    {
+      "check": "historical.scored_count",
+      "passed": true
+    },
+    {
+      "check": "historical.coverage",
+      "passed": true
+    },
+    {
+      "check": "historical.three_repeats",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_mean.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_mean.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_mean.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_mean.residual_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_counts.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_counts.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_counts.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_counts.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_counts.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.repeat_termination",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_mean.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_mean.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_mean.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_mean.residual_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_counts.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_counts.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_counts.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_counts.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_counts.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.repeat_termination",
+      "passed": true
+    },
+    {
+      "check": "new.warmup_count",
+      "passed": true
+    },
+    {
+      "check": "new.warmup_schedule",
+      "passed": true
+    },
+    {
+      "check": "serving.draw_sha256",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.residual_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.total.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.native_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.stop_clipped_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.committed_per_call",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE.native_count_identity",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.residual_s",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.total.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.native_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.stop_clipped_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.committed_per_call",
+      "passed": true
+    },
+    {
+      "check": "ONLINE.native_count_identity",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.residual_s",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.output_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.verification_calls",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.native_accepted_draft_tokens",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.total.committed_progress",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.native_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.stop_clipped_accepted_per_call",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.committed_per_call",
+      "passed": true
+    },
+    {
+      "check": "FROZEN.native_count_identity",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.request_latency_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.request_latency_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.native_generate_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.native_generate_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.cache_maintenance_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.cache_maintenance_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.residual_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.residual_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.verification_call_reduction_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.verification_call_reduction_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.wins",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.regressions",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.ties",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.gross_calls_saved",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.gross_calls_added",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.net_calls_saved",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.outcomes.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.outcomes.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.outcomes.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.outcomes.residual_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.native_accepted_per_call_difference.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.native_accepted_per_call_difference.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.observed_tolerance",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_ONLINE.no_latency_bound_claim",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.request_latency_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.request_latency_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.native_generate_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.native_generate_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.cache_maintenance_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.cache_maintenance_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.residual_s_degradation_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.residual_s_degradation_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.verification_call_reduction_pct.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.verification_call_reduction_pct.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.wins",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.regressions",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.ties",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.gross_calls_saved",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.gross_calls_added",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.net_calls_saved",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.outcomes.request_latency_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.outcomes.native_generate_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.outcomes.cache_maintenance_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.outcomes.residual_s",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.native_accepted_per_call_difference.point",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.native_accepted_per_call_difference.ci95",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.observed_tolerance",
+      "passed": true
+    },
+    {
+      "check": "CUMULATIVE_vs_FROZEN.no_latency_bound_claim",
+      "passed": true
+    },
+    {
+      "check": "forecast.events_only_E5_E7",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_coverage",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.followers",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.blocks",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.prevalence",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.P0_log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.P0_brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.P0_mean_probability",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.CUMULATIVE_log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.CUMULATIVE_brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.response_reduction.CUMULATIVE_mean_probability",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.status",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.eligible_responses",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.eligible_rows",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.eligible_blocks",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.label_prevalence",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.draw_sha256",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.mean_probability.P0",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.P0.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.P0.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.mean_probability.CUMULATIVE",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.CUMULATIVE.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.CUMULATIVE.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.improvement.log_loss.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.improvement.log_loss.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.improvement.brier.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.5.improvement.brier.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.status",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.eligible_responses",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.eligible_rows",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.eligible_blocks",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.label_prevalence",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.draw_sha256",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.mean_probability.P0",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.P0.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.P0.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.mean_probability.CUMULATIVE",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.CUMULATIVE.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.CUMULATIVE.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.improvement.log_loss.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.improvement.log_loss.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.improvement.brier.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.6.improvement.brier.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.status",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.eligible_responses",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.eligible_rows",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.eligible_blocks",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.label_prevalence",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.draw_sha256",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.mean_probability.P0",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.P0.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.P0.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.mean_probability.CUMULATIVE",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.CUMULATIVE.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.CUMULATIVE.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.improvement.log_loss.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.improvement.log_loss.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.improvement.brier.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.7.improvement.brier.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.status",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.eligible_responses",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.eligible_rows",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.eligible_blocks",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.label_prevalence",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.draw_sha256",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.mean_probability.P0",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.P0.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.P0.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.mean_probability.CUMULATIVE",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.CUMULATIVE.log_loss",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.CUMULATIVE.brier",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.improvement.log_loss.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.improvement.log_loss.ci95",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.improvement.brier.point",
+      "passed": true
+    },
+    {
+      "check": "forecast.pooled.improvement.brier.ci95",
+      "passed": true
+    }
+  ],
+  "checks_passed": 204,
+  "checks_failed": 0
+}
