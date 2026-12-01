@@ -1,0 +1,68 @@
+{
+  "first_model_load_epoch": 1796118748.7096698,
+  "processes": [
+    {
+      "phase": "training_CURRENT",
+      "attempt": 0,
+      "pid": 3423630,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_low_continuation_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "CURRENT"
+      ],
+      "started_epoch": 1796118749.1299582,
+      "ended_epoch": 1796120889.664834,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "training_JOINT_SOFT",
+      "attempt": 0,
+      "pid": 3427188,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_low_continuation_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "JOINT_SOFT"
+      ],
+      "started_epoch": 1796120890.1405084,
+      "ended_epoch": 1796123080.7002335,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "evaluation",
+      "attempt": 0,
+      "pid": 3430565,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_low_continuation_pilot.serving",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/sealed/PLAN.json"
+      ],
+      "started_epoch": 1796123081.1513665,
+      "ended_epoch": 1796124001.220493,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e"
+      ]
+    }
+  ]
+}

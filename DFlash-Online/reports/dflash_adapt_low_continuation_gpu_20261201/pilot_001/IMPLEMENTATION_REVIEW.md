@@ -52,3 +52,7 @@ All41 new CPU checks passed in6.234s on Fenrir. The earlier discovery invocation
 without the package root failed to resolve one relative test import; the corrected
 `-t .` invocation passed. This was a test invocation issue, with zero model work.
 Additional inherited numerical fixtures passed; A800 checks precede launch.
+
+## Completed execution follow-up
+
+Execution `74cf551b1616176d0339dd0a223875fde9abf49b` completed both E5/E6 arms and all792 serving executions. Native restoration/startup/final-state/output checks passed. The two separate CPU evidence audits passed without altering results. The scientific outcome is keep CURRENT for this pilot; see REPORT.md and AUDIT.md. This follow-up supersedes the pre-execution status above without replacing its historical review.

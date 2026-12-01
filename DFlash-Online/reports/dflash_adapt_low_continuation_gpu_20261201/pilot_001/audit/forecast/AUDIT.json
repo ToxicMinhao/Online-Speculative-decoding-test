@@ -1,0 +1,2689 @@
+{
+  "status": "passed",
+  "checks": 269236,
+  "failures": [],
+  "events": [
+    {
+      "arm": "CURRENT",
+      "event": 5,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 0
+    },
+    {
+      "arm": "CURRENT",
+      "event": 6,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 0
+    },
+    {
+      "arm": "JOINT_SOFT",
+      "event": 5,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 3234
+    },
+    {
+      "arm": "JOINT_SOFT",
+      "event": 6,
+      "responses": 64,
+      "blocks": 4096,
+      "forecast_followers": 3240
+    }
+  ],
+  "elapsed_s": 4.563602093607187,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261201,
+    "unit": "whole response",
+    "pooled": "stratified by event",
+    "weighting": "equal eligible responses; equal blocks within response; equal followers within block"
+  },
+  "independence": "Separate arithmetic implementation; same author and shared context as production report. No independent model replication.",
+  "scope": "Raw matched-prefix outcomes and forecast joins/probabilities/losses/intervals only; serving and budgets audited separately.",
+  "numerical_comparisons": {
+    "cpu_report_arithmetic": {
+      "rtol": 5e-12,
+      "atol": 5e-12
+    },
+    "inherited_fp32_forecast": {
+      "rtol": 2e-06,
+      "atol": 2e-07
+    }
+  },
+  "files": {
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/BINDINGS.json": {
+      "bytes": 95695,
+      "sha256": "b6fa119a141b35f47d8e9b4932b47fb2dd2067bf0e7a06847f6b73773c9fd491"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/TRANSITION.json": {
+      "bytes": 7431686,
+      "sha256": "c1da768c0eef6ae6bb8036897e97aebff50cb45103239a184ec08c8a2b7615d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/PREDICTOR_PUBLICATION.json": {
+      "bytes": 20830893,
+      "sha256": "777e03dc062ef3cfe248a50ca84b68928e7e701dd748921ef5e5b36735e6e61c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/000.json": {
+      "bytes": 412031,
+      "sha256": "f8d7a928f97f20e306746db3398fd31ca75e5a9148d11bb090d8f021896ec656"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/000.json": {
+      "bytes": 411626,
+      "sha256": "5076a36dcc59847ad4be06002d914035d9417a90e7ed5752cdf41cee9d66b275"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/001.json": {
+      "bytes": 412222,
+      "sha256": "bac444f7c6d3d37ee09006c38b6a4697c1ae076881d5c2039ee9ac9c9470999f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/001.json": {
+      "bytes": 413172,
+      "sha256": "d98c88b9dff74b960b25f0ba92facd52682224b163f98d07869c8f2fb52c9eb1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/002.json": {
+      "bytes": 415615,
+      "sha256": "ffb4923208d149268166baa810d1cecc4ce468748d3cce849639972d69b54a22"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/002.json": {
+      "bytes": 416755,
+      "sha256": "25d51f64a9441c4957eb49058398560d5455720b00a1f77e75b74e19a8762436"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/003.json": {
+      "bytes": 410829,
+      "sha256": "e8420ed32f63e96a0be4fe09ddb3b2f7d158f4f7b0e2dd32e98d10099a1ac777"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/003.json": {
+      "bytes": 412298,
+      "sha256": "0f366d4b4cf19737a3daa38ef1bd83e2d731bfaa158ce66323378e0cef773474"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/004.json": {
+      "bytes": 410608,
+      "sha256": "41fa1826f01cd7da3812b09272ed2bd6a2813a34caf8c4d0ac1fba66bb2948d9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/004.json": {
+      "bytes": 412577,
+      "sha256": "7fd4eb01c5a7c3647d6c04ef69d2185221e85fcbe9e1b62627bfbdf07df367d0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/005.json": {
+      "bytes": 404577,
+      "sha256": "38bed18b5b6da7ac6e6fa015da38806a65d21c628f9706606b79b8511643a2c7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/005.json": {
+      "bytes": 406030,
+      "sha256": "8e8113675ac31be401c2767f5d685ac4c3813918ca628130c5ad330d84a2c53e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/006.json": {
+      "bytes": 411565,
+      "sha256": "f566e1ebb55b8938d818f200e818e6bf7b49eacc661f302b36b2b7620b8afda8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/006.json": {
+      "bytes": 412900,
+      "sha256": "21ce61e5b0b741336ceb79c9225230e937c281fd0f051550185e4f5c8c817dac"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/007.json": {
+      "bytes": 409833,
+      "sha256": "ced21d35809a60435143f793c705dc60ebbb15fe8da70a094b8f3404d5f1806c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/007.json": {
+      "bytes": 410661,
+      "sha256": "63ff7990a550fc58832fbdc6f44033b8ad9249a3a5ce6b05097ce8ac1816c8e7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/008.json": {
+      "bytes": 416510,
+      "sha256": "1cc05da00008529578d247d7544604427482b560aef1a946fb40f5c2d8b81b8e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/008.json": {
+      "bytes": 417527,
+      "sha256": "89b64babbc7010f8f455b11cc6762aaf48f7413c123bbdbbc3bc520de660ba7c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/009.json": {
+      "bytes": 413736,
+      "sha256": "dff53ef53eb83044b956badc92beac8112a587881538300b5e67ef7902a3ad1f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/009.json": {
+      "bytes": 414892,
+      "sha256": "b05bb874bdc9efa69bd053cbbc2ff3f4dea3455d7bab966b7ec80232d0d57cd1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/010.json": {
+      "bytes": 411568,
+      "sha256": "13094097e0838782485964fee24c32b1e7b39d8773492e91ed7d513ba53f0943"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/010.json": {
+      "bytes": 412953,
+      "sha256": "88275f939162f78c90ca7684b9f75f7e01bdac358f8ec44f16a81d1332487272"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/011.json": {
+      "bytes": 408125,
+      "sha256": "fe7f51fb65ea754c3211b9f72b589cf7cf00775c2868eb402e5659e2835f99b0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/011.json": {
+      "bytes": 409873,
+      "sha256": "c586f3459b750d39eee6475997d956a6c2ba263779292704c2eb2fec6cc6fdda"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/012.json": {
+      "bytes": 404897,
+      "sha256": "9573241f5ed9b002300322a9052610c56ed96116f62331a1d8a8607ead17d0b4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/012.json": {
+      "bytes": 407389,
+      "sha256": "2df5bd97fbb0175e666215c9d2906b9c485ebc4eba446d997a4b476e024fbb28"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/013.json": {
+      "bytes": 405336,
+      "sha256": "3cbcba3865678ca7df88c89cba14ecb97ffd7317fffdb4848c55df869e412fe8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/013.json": {
+      "bytes": 406554,
+      "sha256": "c6c9eea663f15d02ca29cb38115e49d23b9ca056dd832586c7cace17b825f510"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/014.json": {
+      "bytes": 412421,
+      "sha256": "838dd9962fdd33eb9dc1fc12081ca5645675508add6dfed05e4e7bc0520d25a4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/014.json": {
+      "bytes": 413845,
+      "sha256": "d04a7402d2bb4922f66f296f6c7bb2f5d3cca25a29bd98932d10558a9e80afb4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/015.json": {
+      "bytes": 414562,
+      "sha256": "b806dbf31fff1a96c8ec35e2d592f82a3dd30c450a11b46d58e3e34b1961364c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/015.json": {
+      "bytes": 416326,
+      "sha256": "abf1805b0f6d98368c1b471af82dcc12c8f5cfd73bf9552019b7cc59f4f109a4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/016.json": {
+      "bytes": 414166,
+      "sha256": "acdfbbcedf706cdefdf5bcfc739dcf988f54f0d47ec6c2949214ed7ca84af7ba"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/016.json": {
+      "bytes": 415698,
+      "sha256": "a5967163a6db31390c97f2f25bb5087ae985a9d0fe7f9bc7b41a8c7ac17d9d56"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/017.json": {
+      "bytes": 413465,
+      "sha256": "63b05b7d235ee29d2b75fce944096595ad63a241c693ca9de8d230cf7039fd60"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/017.json": {
+      "bytes": 414421,
+      "sha256": "4d6671e175a884986fce443b737e4dfed0ccf318611ce727ce87883179aba89b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/018.json": {
+      "bytes": 405064,
+      "sha256": "50a663a3d77b775b9ff0ea120726296441dc176f28a5e3a6321b30c60126516b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/018.json": {
+      "bytes": 408000,
+      "sha256": "8cb404dae9c7d2798b9a69f28b367db4a1bcfe21968a175a8537f6cac44d3db3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/019.json": {
+      "bytes": 406502,
+      "sha256": "819f07fb1ea941d5c3b16a51a2b19415880f8354e634b834d111eb5fe3307686"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/019.json": {
+      "bytes": 407817,
+      "sha256": "17d112a7d2e038f1ff267c5c50de9e5c96ac3c7781c8ae6a7f92d657052d35f1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/020.json": {
+      "bytes": 400599,
+      "sha256": "d438de5dbaca48e4fc0522a6763ae54082e88c1d32baebd19236b12dafc32522"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/020.json": {
+      "bytes": 402639,
+      "sha256": "4b8ca55c5bcd32df777163ed5cab9eb359df796211efb27a9addd1d8944adb46"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/021.json": {
+      "bytes": 410346,
+      "sha256": "67ac0ab7dfcca3adaabec9316e1ae46ed216f75ff9436928449e5cb07a4aff31"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/021.json": {
+      "bytes": 411971,
+      "sha256": "da6474a191d2987df9213f773113019adb710bcf694b7ed36c06d3c148259f5f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/022.json": {
+      "bytes": 405404,
+      "sha256": "2b39ab072185dcc22d2ac991be13fd6f6fa9c86dba93a5610d1c854a8f374594"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/022.json": {
+      "bytes": 406386,
+      "sha256": "9a3dde321283129b1b79629d4418705cf8df5648feb278595dbaa28368ecf177"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/023.json": {
+      "bytes": 400259,
+      "sha256": "7042d781457472ea39889041bc8591f5b9ba3474f381cffe6d5e6f48d4a19afd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/023.json": {
+      "bytes": 401258,
+      "sha256": "82d879e5ddcb2cf76b4732be977ecec74f1ef8a8113feb1a627580c2af05d5e9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/024.json": {
+      "bytes": 410225,
+      "sha256": "a2f78c5ac8eb7285a3a63660533a4cbd33d1671212c081f8904e326cc54c7c16"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/024.json": {
+      "bytes": 411296,
+      "sha256": "c1e0d99dbd4b822a11046c9bc127e6212e456e3f5029f95c1f7f37d7374b6541"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/025.json": {
+      "bytes": 411909,
+      "sha256": "1a95f151dc7150948b453be3a795f61ae2289b42d173ac6452d9dab69e89cc5c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/025.json": {
+      "bytes": 412348,
+      "sha256": "bf1a95e9ecba20ce5b69d4f5ec35de1c2ca152490bb31b0533fef03d1b3f1ba7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/026.json": {
+      "bytes": 414949,
+      "sha256": "133c8b46a74851747fd66a5f64f4899f4176d59084269367d03e9fe34b12f4ef"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/026.json": {
+      "bytes": 415502,
+      "sha256": "a97edf9f8026f59544810e29ebe57ad6bf7d0872d272e21bda02a02d616724ac"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/027.json": {
+      "bytes": 403242,
+      "sha256": "04e9b470f5246e1418927503b4e69ae4a604506411dce63b44f58bcac5198961"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/027.json": {
+      "bytes": 404784,
+      "sha256": "8aeb25b7d4611d13ceb66a45acb92ffc95a406d21c003d32e2d0c644e90c9b65"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/028.json": {
+      "bytes": 403649,
+      "sha256": "d71bb161db34001da575871a6ea5e40addda1600a2f47f36d8fec2e4092028bf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/028.json": {
+      "bytes": 404715,
+      "sha256": "b12d65793cccdaeb4ebbbde48940af71325df9aac73e45aeac37f76bad27f7b6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/029.json": {
+      "bytes": 409966,
+      "sha256": "57e410c4d66d90133342f46d945e054d401f46579cfddc026a00a37e7187d21d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/029.json": {
+      "bytes": 411013,
+      "sha256": "3e3edbf54da3d2bcbb4b6125552fc9367afdc924f7e92f6631061e670c88bb5c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/030.json": {
+      "bytes": 412953,
+      "sha256": "86b441d00eb85ab8520b4d928b41455a5a9a91b25b5c9dd20be8c194b1f9688c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/030.json": {
+      "bytes": 414074,
+      "sha256": "e68b16e95a847c2bbfa25897a582d5a89f2ba0aa51524a1cbb21b6edbadc86f9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/031.json": {
+      "bytes": 412828,
+      "sha256": "423f14917c9730c97dfa08960524a97b7206aca109459473891242b62c62d823"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/031.json": {
+      "bytes": 414208,
+      "sha256": "8f0208812855663e4cbec07eb6ffc1974914629806e7db5e0ac9ee924dfdfd0f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/032.json": {
+      "bytes": 407270,
+      "sha256": "2b5145abe5c1f7c6d08cd34d0bcc6438c3d80884b00948bcd25a3e96f34b2ce9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/032.json": {
+      "bytes": 408913,
+      "sha256": "74f833697b61d4d0ce4d1f5a8abd41c0eecd4a08d582011e1557b1282507b91e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/033.json": {
+      "bytes": 407721,
+      "sha256": "b5ba09a57bcae9524842c77ee0c1065bc37d24cd90e3f06494ddd2d2a1dea86a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/033.json": {
+      "bytes": 409744,
+      "sha256": "3816c38bed8ef265649b30cb3026c45b66f4b7589d6d8401821f2bae038481b2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/034.json": {
+      "bytes": 402174,
+      "sha256": "7788d7fcb2e12d631d34c14b317b8e2f1244f795da45d3addaa76f4c43f05c62"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/034.json": {
+      "bytes": 404282,
+      "sha256": "78e4bd03e6dac5f9fc63ea6cb02e749939fc3fad91bae46c6b4c11b34b98780e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/035.json": {
+      "bytes": 413694,
+      "sha256": "ced8ff0669507b376d9090dccd696ec6d0c572f7d8aed70c0d6e6e7613d6761d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/035.json": {
+      "bytes": 414049,
+      "sha256": "91e2baa0fa9a20d67119687fe1decb187b36ac98e4ba62ff5379b9c17196f6b9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/036.json": {
+      "bytes": 407197,
+      "sha256": "84c9ed960c662923501def51d9b144f88d1051418ba1b95ee76f1366ea116903"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/036.json": {
+      "bytes": 409054,
+      "sha256": "cd39470be8b6fe56a9430f11a16b0e07538bdf7f546975750e478012222a0478"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/037.json": {
+      "bytes": 414802,
+      "sha256": "2779d69bb374e449a28bcf489f0effdaefbd43362e75810ea68eb4b27c9ab53d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/037.json": {
+      "bytes": 415582,
+      "sha256": "b01447cb555309eca400cd4a5c9e7a41eea424cb061b2c5477fdf6efb194cf59"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/038.json": {
+      "bytes": 409868,
+      "sha256": "59af2b9c14deda20f1f60683993e2fd15cfa0fd426453610f2232264d0bf3da2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/038.json": {
+      "bytes": 411574,
+      "sha256": "bd256e2ed7ac3be73a7fb9513a4b514242f48699c3551e478263b6cc87608d26"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/039.json": {
+      "bytes": 406989,
+      "sha256": "1312958dcdbcf53d85c3e95ecb54bdbed4a57b8f22924593313416b80a6be7b6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/039.json": {
+      "bytes": 409317,
+      "sha256": "3985eed5f0d3bf2abac4a481749c9630fcfede593e2643be806fac13cfc40764"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/040.json": {
+      "bytes": 410689,
+      "sha256": "3e1721368f2ca21c7ded724ba9d0acaecf60c73fdd34c8c54e54ea96a2fe3579"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/040.json": {
+      "bytes": 410868,
+      "sha256": "7f5cf44e48850eed741192e6b54b840458bc73c7064b6c4ae41165448be694d5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/041.json": {
+      "bytes": 414291,
+      "sha256": "a39cf1e4d7fe21668446b9bb379869c1f2493a3f12944072f2e5317ef09668cf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/041.json": {
+      "bytes": 414420,
+      "sha256": "def1edafaac51afafa67fa368dd622053ac4c91e0e0883766c305810497cae80"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/042.json": {
+      "bytes": 406704,
+      "sha256": "7d8df320ef950927e16c3dc2e76e2405b9dcfde2a6a3b6de68f3306df3ccef16"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/042.json": {
+      "bytes": 408327,
+      "sha256": "75544d50b1c9f2a9f719348a9f2aa3a699314ecb12058932c2f6eb23bd35a779"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/043.json": {
+      "bytes": 408881,
+      "sha256": "84ea43ddf4d98c2688cf95a17b49dc49eb5d3c7ea07afba5a89eec0134527536"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/043.json": {
+      "bytes": 410019,
+      "sha256": "b5d51377e4b5f4caa6a5735b0ec1e36b0d746b5172c61b3db5f9f892c27915a4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/044.json": {
+      "bytes": 408472,
+      "sha256": "c9be118c65fce4403673bb6ff41eb4c808213e2642ce155e4ba82dd3c394b085"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/044.json": {
+      "bytes": 409568,
+      "sha256": "c7b94330f15fa8928b7dc1c6722dc6eb71cc023ef447ca7df5dc594ae36e7ee1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/045.json": {
+      "bytes": 411608,
+      "sha256": "03c1a29ef8eecd94b4ab4d13ea50ceb53b5e055886c310955ea48203d9fd4b47"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/045.json": {
+      "bytes": 413028,
+      "sha256": "5d81ef8bd98d2e649d567dc86931d317a836a4ecb814f8b7c1e2c00c10852fd7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/046.json": {
+      "bytes": 405925,
+      "sha256": "495f3c4a61eb5c59b49ee19faf2e5e63a9bb9f5c3614b54090425ae4e9522522"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/046.json": {
+      "bytes": 407241,
+      "sha256": "8ebb0491c664f1a82bb1eecf417911828ecd64eaab8dac2725ead4be17cb2ed9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/047.json": {
+      "bytes": 405889,
+      "sha256": "fba7b979a2a2590474e58dc73f9ffca62529a6d51743b3c507ec6ce6cfc234d2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/047.json": {
+      "bytes": 407037,
+      "sha256": "36a108186879240fb1c35b64d7d6e8409265599684352dd5efee0bc8ca41c8e3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/048.json": {
+      "bytes": 413218,
+      "sha256": "b007b3903049c70111efc3fb17235fe27dea6f8531483d936697ec0fb2e43945"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/048.json": {
+      "bytes": 414999,
+      "sha256": "360edbcf20546a26137af0eec544aeb9e34e7754cc4f7568d15b102428f7572a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/049.json": {
+      "bytes": 408718,
+      "sha256": "c0208c6a0c7c36f8cd2c8e903feb5d30ff58f13d2f91668e96c31e76ae1f1c03"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/049.json": {
+      "bytes": 410543,
+      "sha256": "7cbb01be188349b5216ffa639ce6951af0f42738e889a66bbfba86346239089e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/050.json": {
+      "bytes": 403951,
+      "sha256": "b3bc30de301bddc4ed85832b6799a964c1373e2183d90310366118c7d8eabebe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/050.json": {
+      "bytes": 406147,
+      "sha256": "d354445bf4cb156fed1125bdead66f4c3e2b27235058a90036a71aae1f22c495"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/051.json": {
+      "bytes": 402338,
+      "sha256": "61cb298563ee5873b9fd34b6c3da63d33e71390ba71ae342ff0898c0dada9c10"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/051.json": {
+      "bytes": 405478,
+      "sha256": "1e48e345ac161cac2f5620ab2f9c62b292f731d3eb80f81dfa3d38e675fcdf74"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/052.json": {
+      "bytes": 413047,
+      "sha256": "0eb12a1bbb8d2538eafcaad898e97be307577ccb8f5a7bb255bcb52e3f20ed02"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/052.json": {
+      "bytes": 414264,
+      "sha256": "df1ecdea74c36c2b9009bdeb0444fe2169a1e34ed97d1618d3e6db9e860c47d0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/053.json": {
+      "bytes": 414519,
+      "sha256": "ce74d2f03e0a91ef46e699763b1cfbe24003f929525817a777f44ece670d3573"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/053.json": {
+      "bytes": 415008,
+      "sha256": "c0694e72f50a0ac7f8e4800f153d610bb599aa7b22956cc2e5a0168d5bc70224"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/054.json": {
+      "bytes": 405315,
+      "sha256": "df3d601c2a7c88b1070dc20348930f85f5c87d20d0240b4391ae9d8792c7a350"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/054.json": {
+      "bytes": 406231,
+      "sha256": "3d48b781ae51246b12db397daae48c1230758f0d22787a2a54d26e81c0340d26"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/055.json": {
+      "bytes": 407641,
+      "sha256": "600be78e6fe3ff69a7314fa9e5da0550cfd9159dcd96fd6d574ca61c5bbf5e25"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/055.json": {
+      "bytes": 409161,
+      "sha256": "8fb81a0ee2a3b2eb884b11025ee7d4902a478084a8f3e4b79c2ba5aa5e688f9f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/056.json": {
+      "bytes": 403443,
+      "sha256": "d59b9e6a82a4535140193ca76ab36b2f7625e2fdf65b8acf319925e0c37007b2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/056.json": {
+      "bytes": 405541,
+      "sha256": "68a07a8fbd23b8d0fdcd06d1e061b244b70d667b172b4edd7e0a1143a5f97314"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/057.json": {
+      "bytes": 413178,
+      "sha256": "4b50317cd5e6e7b1ed6fefc4d5d33729f77d734896f2895c7d2e7cea51849e1b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/057.json": {
+      "bytes": 414239,
+      "sha256": "2b54f55f665586a8ca1dbaee5892278b6ac616ea1064ac4f7903ee7108c3fa45"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/058.json": {
+      "bytes": 408475,
+      "sha256": "82f6ecdc3d838f29fcaf4def3b8686aa8eb427bab6328b6139896c083d994964"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/058.json": {
+      "bytes": 410702,
+      "sha256": "4bbc2d5261b5f27b13c54c3e3e28c8b8afc13681bc50bdf5bcae077fd652667f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/059.json": {
+      "bytes": 409673,
+      "sha256": "8ad64643bc316fde7d8c32ace88665eca6867e1fcad91921c476c6cf0e4145e1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/059.json": {
+      "bytes": 411794,
+      "sha256": "93c814faa2401319b195a0f9e4775b0a9d0a1b6322a84817e44df0166e18e846"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/060.json": {
+      "bytes": 415492,
+      "sha256": "07ee3650453e93e8a29cc627c86265ed3da231a722b288ea958fd345b6cdfd1b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/060.json": {
+      "bytes": 417105,
+      "sha256": "8a775b02120af25fe804739d08c3ad1d04b8ac9c80bbd40acb9a636bfcdc9b19"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/061.json": {
+      "bytes": 401248,
+      "sha256": "e10bbf7c825a49e42002681b24dc0ddbbd6a18e090c11b3aebe7e110ad0d073c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/061.json": {
+      "bytes": 403146,
+      "sha256": "7f16f4e7d636b2d28cb9445a671cf2db9fc035f6a2c7c8e49e30d5d1dc0b235b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/062.json": {
+      "bytes": 414742,
+      "sha256": "1ab73562ec8446cc77b9f6336f84d0e97cfe78059c138de99d96064786a3f2e0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/062.json": {
+      "bytes": 415000,
+      "sha256": "8ebd0fb21271f406ab0ecbb0165b423eccecc1f9ef6fe923d0d5bd110af2433a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/before/063.json": {
+      "bytes": 415309,
+      "sha256": "823704fdd76774db1c43191d2bbef69001179a34469769a0f804c0d9eb3a4f4f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/diagnostics/after/063.json": {
+      "bytes": 416470,
+      "sha256": "8df8324afacf2fe66378e3aefb3560b2c5c3100c4e82aa9a398ae1ed76c4074b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/BINDINGS.json": {
+      "bytes": 95708,
+      "sha256": "9be9dc1e7a15a4c05c5127f0018786cf345e19ab0686ec873b1e9eb6f0ce1f7b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/TRANSITION.json": {
+      "bytes": 7246816,
+      "sha256": "8a0fb98d5004502569d27b52b5a26d06e050f506c845fa5ef302e9c9995e8070"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/PREDICTOR_PUBLICATION.json": {
+      "bytes": 29784669,
+      "sha256": "a6f2769737d25f9a8bf1e5408108e40fdc0da458ec97a527b0369d8c4e069e28"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/000.json": {
+      "bytes": 407866,
+      "sha256": "c91ff8e88383be78e709ceedefb630a02c32e80123911d13c45b2ac66ddfe84b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/000.json": {
+      "bytes": 409889,
+      "sha256": "a7535dad937559fc6b2bb07ee6e41f75b0456221eda31753e76430933b0f6874"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/001.json": {
+      "bytes": 408429,
+      "sha256": "f2266a0188438cf46dbc308c38107727f2a456665631aaaab819da7c129ef1a4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/001.json": {
+      "bytes": 409201,
+      "sha256": "b9d8f915ddb571471bf871dfc94f34530bff0ccf8f2d9407ba39320025676f45"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/002.json": {
+      "bytes": 412175,
+      "sha256": "2f754b52e04b9d57a985387d2d00e79dd38d595acc469062e8caa9f932fbaab9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/002.json": {
+      "bytes": 414041,
+      "sha256": "92745bc4d7c06c413accf73d707b5d90dde93e6a59b1186da15225e752a0fc70"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/003.json": {
+      "bytes": 409067,
+      "sha256": "37abd7758a874531a2c202030dfe0e817e4816544ef4332742b433faeb610b58"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/003.json": {
+      "bytes": 410690,
+      "sha256": "0f04688bac2f1223abec35ecb998fed6c2683799379b10cfa5435ace7088a473"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/004.json": {
+      "bytes": 411774,
+      "sha256": "4e6d274cda12165684ca5f7cd0b231acd174b45a5d51961f8f843da65344f8a3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/004.json": {
+      "bytes": 412762,
+      "sha256": "02f9495d7adb6f95a0517d19ebafb32e7fc986d97551a22ef1a38a93a3ad844b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/005.json": {
+      "bytes": 408650,
+      "sha256": "7d822fcd99e5e20358bfa2ebd9118d49fd99593e65709a7a30ae7dc1158bfb49"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/005.json": {
+      "bytes": 410210,
+      "sha256": "94bd8444934f29588c2aee341d67136c4d2353089a942d9f116f921ab285ea27"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/006.json": {
+      "bytes": 407864,
+      "sha256": "c37a6bf4fc5ad3be3c0cf736dc2b15556ff5c4c070b330366d44b3a62cdf2f57"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/006.json": {
+      "bytes": 410777,
+      "sha256": "ac79ba4137b534e68a38a6b4df83ca7d7cdf9b278f515dc8135b645fdd5fb845"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/007.json": {
+      "bytes": 414812,
+      "sha256": "f3fcabf1b452c921d5c3a009b352a45ea9e7194add8ac58f07d36f44eb9fbdd0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/007.json": {
+      "bytes": 415690,
+      "sha256": "b10abb5fc90d5e275a8cdcef51ff235d8b8859558e320ef57531177002dfac6e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/008.json": {
+      "bytes": 416123,
+      "sha256": "bd7ca77d388b570ac8b4a1fea76f3d74fbb5d84fda62501e100b87f16c5f0167"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/008.json": {
+      "bytes": 416946,
+      "sha256": "432a3c22bf49f1f2f6f6c5628d227a8f7e74984176a269cd2a8d4ccc25f7f2a2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/009.json": {
+      "bytes": 398306,
+      "sha256": "2d95345ebe62e5ba541088ffa0daa2445272c699c4f7b31ca4d2b9c1800af07d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/009.json": {
+      "bytes": 400001,
+      "sha256": "343600eb5fdaf00fc3185e08e55a22ea2bddc67cc59307f768d678bb91ad70cb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/010.json": {
+      "bytes": 413847,
+      "sha256": "fb2849f733689724c208aaac2bf0a82a3b4b5cb9dd3719a140213f2b8dd20223"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/010.json": {
+      "bytes": 415037,
+      "sha256": "03c8d5dad450871e9d732c5f935f74c95441efb7dd823580bc29499b7c6497ed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/011.json": {
+      "bytes": 412205,
+      "sha256": "4f548bc83d090912edc25059005bb2e1829abeabc689a3b3df87167ae0af7318"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/011.json": {
+      "bytes": 412870,
+      "sha256": "041a0214832e5fee1d75e32af59a616e1d59d4720721cf5edf3a0153e199c9db"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/012.json": {
+      "bytes": 408825,
+      "sha256": "147f68702f5812cd84c8dff00ebee1623dedd482b3fb75fb12b8bc61ed20fa74"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/012.json": {
+      "bytes": 410005,
+      "sha256": "285bcbe77ee14ee39b44507ad30ccb0e1e1bce7a452ad52281f9f66289c49b09"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/013.json": {
+      "bytes": 410767,
+      "sha256": "86d11afadfbe0ea97c46e022e221a47fad77a120c0ad98d7ab22fe2908ed91c6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/013.json": {
+      "bytes": 411604,
+      "sha256": "938036ac20b83c0d4ac368a8e6fe1374784d0df477a8252a9b9768b748b6e8ca"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/014.json": {
+      "bytes": 404143,
+      "sha256": "c4fc9ed7bd5f7ea4ab7cd3650bdaecaa5e969efab2c156e8b14604dd8196a658"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/014.json": {
+      "bytes": 405422,
+      "sha256": "bad9f8848e5630f717eeb3e975486030a3050cb27bb2b28d9acae16c78946d0a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/015.json": {
+      "bytes": 403704,
+      "sha256": "8fe967591295e99f95b6aa9bfc0301bd3728c3663bf7ca2cd5419713f91375d2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/015.json": {
+      "bytes": 404109,
+      "sha256": "8c14d07b7615b3513119d6ff0208c9f0efc5a4771ed6ada5df200ed43c51437d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/016.json": {
+      "bytes": 412234,
+      "sha256": "48f66129cae125786c4a0665a892d3fabbd2b0e535ac0b0fdfba500ccd3cf3a9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/016.json": {
+      "bytes": 412965,
+      "sha256": "4d6e4b3031968f2a2af944134dbb83a9ce4b10fcfccc528497d93e0988507a32"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/017.json": {
+      "bytes": 404929,
+      "sha256": "ee184354aa006cd53955aa30694319068b8e3c05c86969597e5566d5f885d20f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/017.json": {
+      "bytes": 405740,
+      "sha256": "59836f970f9bc70ade989d6085a4c9a637ef45cb56f9be28e5a96f9dacced7b1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/018.json": {
+      "bytes": 411412,
+      "sha256": "eef0579a980425b92cb765aaca7a882b1314ae09b231f1a4f3212b8913eac069"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/018.json": {
+      "bytes": 412527,
+      "sha256": "5c9cf619e8035b42cd4835d707a7ff7d4c5455fb7c34134c204a4a1a0c3d2815"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/019.json": {
+      "bytes": 413622,
+      "sha256": "6be5af5b58ca6ffbcba6ca32d92d8342d1efa39e8f4691e4c0b3303295c6aacc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/019.json": {
+      "bytes": 414820,
+      "sha256": "5332b7c74722881d52104405aa8fe207d755cb8c993cae33fd5ea1819db5c602"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/020.json": {
+      "bytes": 405073,
+      "sha256": "b5f864d0eb63bc0a62789be6792776ceb21f2bd204ed5bb8d447c2acbc2e2a31"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/020.json": {
+      "bytes": 406614,
+      "sha256": "daebb9a63b7701e3338f16b0ec62780c61a717b0bb1110a8a3ab7fec621424df"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/021.json": {
+      "bytes": 410402,
+      "sha256": "ce6a395dd45046064f0ae048b08dbab04d12aa6e646d02bfd29b36b22952f734"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/021.json": {
+      "bytes": 412359,
+      "sha256": "4baa4bfe9b0845d5769c02cf93e88a738b7f21c98ef4e2aeb724e6b817e46b9a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/022.json": {
+      "bytes": 411887,
+      "sha256": "0219c87438ddaa4b7fb2d9d7987b840e47a33c6606a68ac62cbbf1f9c42d8ab3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/022.json": {
+      "bytes": 413467,
+      "sha256": "5a1fa6bd30861e81ade60ba9fdb3658ab4ad081a5876a8047be31327f57c494f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/023.json": {
+      "bytes": 401628,
+      "sha256": "db11b26a4a6116c67a2d0bba2897bfe9691d878744e5d143dc42f63a56ebbde4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/023.json": {
+      "bytes": 403296,
+      "sha256": "75d68904865c980dd538510ce6f8d7746afa43ed8dcd63e5f7d9aad72a9cfe7f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/024.json": {
+      "bytes": 412881,
+      "sha256": "3d088f8e37976bb50c4160da31d363a66528dd760155915c67cbfd5648521ee2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/024.json": {
+      "bytes": 414049,
+      "sha256": "f42f7c550b4101938d5e850ea612e12bdf9321d067cb80e0aced20833b40801a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/025.json": {
+      "bytes": 415498,
+      "sha256": "edabfcdc690616ccbe7979a508b31fca7906ec7653e4a01fd357ca4fd44a43fc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/025.json": {
+      "bytes": 417090,
+      "sha256": "daf1ddc75d47f567cf1e46f4df6f6591950637d358eed62a7b66d30940126af9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/026.json": {
+      "bytes": 409346,
+      "sha256": "5591d64374e7c54729c376604009726a422edb02559e6865b903263b93501369"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/026.json": {
+      "bytes": 409926,
+      "sha256": "1630dcbc2b8e14efb31bacda675988b257a16241206fb3794c87162541897f11"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/027.json": {
+      "bytes": 403326,
+      "sha256": "6adba7474d42f072bc120a4f4aec83ba3cad6761d059a307041e24e82b25044b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/027.json": {
+      "bytes": 405450,
+      "sha256": "38934b8dcb0ac8eefb83e2086aab7c0e6cccd10c19805b74b4b5acba80addfc2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/028.json": {
+      "bytes": 406056,
+      "sha256": "10ac2b8dea09777c3288b1b6d2f359d94b884f38b3325f240cdd2eea04ef8354"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/028.json": {
+      "bytes": 407758,
+      "sha256": "f74baeeb0a26054f54f78e799d9d3ec019085c812d264837ba06b6d414175fb4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/029.json": {
+      "bytes": 403623,
+      "sha256": "868d30726cb4ae0fa91feeed7dfcc4a550497a5396ecbac5b9497aeb8bf85263"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/029.json": {
+      "bytes": 405053,
+      "sha256": "93a06b9f7151a6c2b85688e42309fe062ca63663f37a2d6382692ba36f5c5a2a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/030.json": {
+      "bytes": 405632,
+      "sha256": "1243046ab3fde0e26c9e1f3f8ae73427c11d27331458af0e694bcb6f0bd6b176"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/030.json": {
+      "bytes": 406697,
+      "sha256": "fd1574668c83fc33b0fce1633ad06f8667e79c5bc67cd98fb9e28830feb5d87b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/031.json": {
+      "bytes": 416595,
+      "sha256": "07b06da97048e799bc42be3a402fa340d318520cfb1893369b32f038809befc0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/031.json": {
+      "bytes": 417678,
+      "sha256": "0c56b9d06d1c00f404806f72b624efb8aaf6f9853ffd08654d172abad843add0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/032.json": {
+      "bytes": 405060,
+      "sha256": "6a1a65a4e3ae9a4262baada72789632c40ea8e755d93b37953096a0f64163c5d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/032.json": {
+      "bytes": 406417,
+      "sha256": "8d965dad8235d389ba1fa0475bfc256540e3e896b6b80ccc0be7c1ff23fd62c9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/033.json": {
+      "bytes": 412016,
+      "sha256": "40cfc648444e6bbd717aaf8e2062e783d75901ef41a3bd31ffb14e7a89826232"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/033.json": {
+      "bytes": 413200,
+      "sha256": "91e28b76b902a10ef22696f154d6a9a07165121ec86e1b6859e513e922114ac7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/034.json": {
+      "bytes": 410093,
+      "sha256": "c46deb0d42ba84547305b59bb2122f1594770e8fe331915a2b8dfa3006959e6a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/034.json": {
+      "bytes": 411694,
+      "sha256": "c37e279260d3705b48f6fff4ddf0a18ac0a3436a2772239c2ccfc2b58a3d8a9c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/035.json": {
+      "bytes": 414976,
+      "sha256": "d5b62554bf2d30e381d3f13d589f9e654c6142b419421e5e00954d1af7765a00"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/035.json": {
+      "bytes": 416420,
+      "sha256": "f1f0ea3a1159cac4daa8dddf24d7023dd8b713c3fe8543410f9c81509dd673d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/036.json": {
+      "bytes": 409891,
+      "sha256": "e368f4e23c1f73c7117d5e30fbf21da8847acd9ac60dd5a93414602fe4f530c3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/036.json": {
+      "bytes": 411892,
+      "sha256": "d8ae469482a90aac29cc9db961e6675f1bd611d2335fa9fa285751d8ba91b017"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/037.json": {
+      "bytes": 413037,
+      "sha256": "20bfca229960bb9cf4b6d03fc2dbc60d6305c591ec6b076be6f72ef1bd628069"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/037.json": {
+      "bytes": 414979,
+      "sha256": "da5738b5890341db219ced87c7d01bd7a1828c5b0ba4de8c61468aed6ce34d65"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/038.json": {
+      "bytes": 414287,
+      "sha256": "d5d14842298bb787b5be80423f0bc25eabb259b7eef106412273dbc9169347ab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/038.json": {
+      "bytes": 415550,
+      "sha256": "58cae617486009cc9fddb0b8dd8017ce092a6a66452f30fa074d7f2adf5dfe68"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/039.json": {
+      "bytes": 404459,
+      "sha256": "a1f1e648d90f38ce0bb1d5989fcaeec4564e6cbd3a0d7aab309dd1a2c77ad8ff"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/039.json": {
+      "bytes": 406200,
+      "sha256": "5e7c7c45af76bc4f4d87891411aaa6f94afdfca8a6afe59b6980f9b20a1c4861"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/040.json": {
+      "bytes": 412089,
+      "sha256": "7d6ff61626bdc14a513d42bda57290e8f7d01533b453ee53b210c8c17fde0767"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/040.json": {
+      "bytes": 413612,
+      "sha256": "5f5a65703fc96ae6c1590f7aa28e7f34db80913ec40a34add9ed83b71df58c44"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/041.json": {
+      "bytes": 405017,
+      "sha256": "42e7e2c3a7836ed94464899dc50dba47bda5b55803850e55e36706eba6e4ddc7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/041.json": {
+      "bytes": 408254,
+      "sha256": "02afd4269b5172f1d3400f8ecd6ae6e57f88a4a789c5da2c5abc64a2e46ff78d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/042.json": {
+      "bytes": 406735,
+      "sha256": "a4ab204aaeec5f5c5490b6656afc4c869911705c869511f5043afb46406f5943"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/042.json": {
+      "bytes": 408156,
+      "sha256": "42d3ccc91c1ee220824eac152e17dc27c8d589fa8770585752fc79589d489784"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/043.json": {
+      "bytes": 413607,
+      "sha256": "13a206f9e5d66fb978364e048dc96bfe3258d67ca245cceb3139124879d4a857"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/043.json": {
+      "bytes": 414378,
+      "sha256": "96971c21a56fcb6284885593f2fa13c2c0ad987b881c07d7ea5f8db8f625cee3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/044.json": {
+      "bytes": 412695,
+      "sha256": "1e2ace38a3a4017ef7b399207d1d98e2e914f6b4f1a35ff57bc6c7efa09058ab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/044.json": {
+      "bytes": 414076,
+      "sha256": "a2e997823f28687dca55ba4711a4044b82f40a1819984708475ba11610a01fc3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/045.json": {
+      "bytes": 406552,
+      "sha256": "0e9a83a5392d4c0970ce5e5309ec872c0c166c1ae38d54f2d791b6eed608634c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/045.json": {
+      "bytes": 407579,
+      "sha256": "c7ce9ed7abaf54f3161fbc7e200c280ebe0f68c45c6557c2c501ba533f18fb2e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/046.json": {
+      "bytes": 410259,
+      "sha256": "4b7157cbcac65dc6efd00375ebe32cc9040bc59c795a9415b61f506068b924f6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/046.json": {
+      "bytes": 412145,
+      "sha256": "268c42af8ebc75282631a42e76d289cb497c788e02e9396316c271628378e530"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/047.json": {
+      "bytes": 414025,
+      "sha256": "814736b0e5f19c4e354ab029f9831d3dd6b6a2bbe474c64e32708f1b563773c3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/047.json": {
+      "bytes": 415606,
+      "sha256": "10859ee558bb12518c905c3ed1d41e9f13770652573af37c711511d7c3f90e69"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/048.json": {
+      "bytes": 416758,
+      "sha256": "fadf43c20a16cf7d7b16e6ec4b8cb3d8a4dd79a1eab273cb8605fd97cc702e50"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/048.json": {
+      "bytes": 418258,
+      "sha256": "9053cccdf3f11056961e207b60885749f5465099713998f4674889fcef8d9018"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/049.json": {
+      "bytes": 404562,
+      "sha256": "3c6fa879bf5628989c0dccbe7e9ade84108d9c95c5050e088b75de8f05ff45e9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/049.json": {
+      "bytes": 405616,
+      "sha256": "55040a5435deba7ae510109efb6118d7803def9150c0c94ea52e332c6c6aec28"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/050.json": {
+      "bytes": 410455,
+      "sha256": "c1430d33c4ca25d1cade3cd3d619856d92d92424e696f436d56b50811ce77085"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/050.json": {
+      "bytes": 411719,
+      "sha256": "eb43e2621a2fa87443f0b85217e9f2d72cc81460ad3868846c70786ce6acdeed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/051.json": {
+      "bytes": 414289,
+      "sha256": "617f4849aea7b85e5e0fa15c2d9abb0912034965d55e71f2020f961dc022d659"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/051.json": {
+      "bytes": 415158,
+      "sha256": "b6962b172a54d80e382e501b7f9ce8dfbedb5464a9d7dd879d599046b202ee8b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/052.json": {
+      "bytes": 408789,
+      "sha256": "39ddd1825469735c91c74d0721586d1bbddf7fc796ce7d61ce8054cfbc029240"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/052.json": {
+      "bytes": 410669,
+      "sha256": "fdeeead60c20da5362e56757c99097e5325746c8cd0b4ab10b4e45c1d4753e58"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/053.json": {
+      "bytes": 408212,
+      "sha256": "cef7d77ce97a48c342a8eb757ea060b37b16481c7bbbfb04d393c68e30d0c537"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/053.json": {
+      "bytes": 408893,
+      "sha256": "82bf78c5cac0e36ecac534c380019125607deadea5d1aa0908289ae99a28b31d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/054.json": {
+      "bytes": 414596,
+      "sha256": "f81779ba69331cf7338681eeaabe36917d6622e1f9de32b7dbf6cf343879c078"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/054.json": {
+      "bytes": 416419,
+      "sha256": "83af7c2b356f3c4e8c998e8c609e4a0ee5bd223b9f0d80211632b0795f96097c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/055.json": {
+      "bytes": 409386,
+      "sha256": "c9593b0d32fdffa1637ecafa513bb659fccd18ce84b5c051c615c61815fb93bb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/055.json": {
+      "bytes": 410649,
+      "sha256": "2d2911d98ab894b5a881650b802493621607311a8446f2c214f65fc9e15a304d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/056.json": {
+      "bytes": 411174,
+      "sha256": "6885129422f10e852ca86fe1d19db1976fcb7bd6ab709a9feffa65f3b1ae1100"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/056.json": {
+      "bytes": 411916,
+      "sha256": "f94108cfe8989b8480f62703380d8be0a71557fc26c8b1818f6cbcd389303c8f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/057.json": {
+      "bytes": 403491,
+      "sha256": "630ae6dcd20d2380be77cabb30f3d936334840afac685baf3ede121eb25e8198"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/057.json": {
+      "bytes": 404578,
+      "sha256": "36997034d02e65b9ece0f7fef2ee1871862563e85ac50df09c50a4ab7abcc242"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/058.json": {
+      "bytes": 413166,
+      "sha256": "f23e67a671f452308d35c2dc07a374789b7b66e8e093c7206770b585a5ad2ad5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/058.json": {
+      "bytes": 414228,
+      "sha256": "13f16a8eb4216bc500b5d8c9c50c26812a363294cfca4b381231c9bf95740a39"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/059.json": {
+      "bytes": 404058,
+      "sha256": "0c1761f9abd15b92ca1416d96d14a3232ac61248832815d3d51a2aaa7d70bfbb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/059.json": {
+      "bytes": 404772,
+      "sha256": "535223efeeac9eaa4861839fa2148f183f6a56b0e062739e5152dbff9154187c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/060.json": {
+      "bytes": 408297,
+      "sha256": "842df7502cdcaf00239de237891f09d5bd9d7d8f3283fcdf0200c397e92049bb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/060.json": {
+      "bytes": 409984,
+      "sha256": "13cc5b1b7524a58085af67c438e77f3d1d35e563093f1a08afddfa9ecbef5127"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/061.json": {
+      "bytes": 412463,
+      "sha256": "ad868d709cae2d81d05e5f18d71b6e810481544af7471d82c3ece7afc465ace2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/061.json": {
+      "bytes": 413650,
+      "sha256": "11482d6fa6c0bfbf8fa2a22752086d0108b1ddd845f34ef5a36c6e154a7b5b28"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/062.json": {
+      "bytes": 408411,
+      "sha256": "4df1bbaf2aa9901c30cb92d7a267702a27caf0af50622e93947fb419cc888c9f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/062.json": {
+      "bytes": 410170,
+      "sha256": "dd7f59da3cb07e1b8de5aa9142bf4ee6d19f83e3f7441bbac2781ab330aa3246"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/before/063.json": {
+      "bytes": 405506,
+      "sha256": "2d7585e9ca38ccd7d2ffdce6929bd75d17511243d85ee7c502173ccfbd4de955"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/diagnostics/after/063.json": {
+      "bytes": 407835,
+      "sha256": "ac17a8279dbe67317282a169589e9eb5d5a86bac144b3bd81a11ec332293de2a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/BINDINGS.json": {
+      "bytes": 95887,
+      "sha256": "bb3ffeec1ffa1d62ab6a3f3c19a1061b3bd1ff8798f912e6197829a7af022574"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/TRANSITION.json": {
+      "bytes": 14674613,
+      "sha256": "f264282ff76b3bc963edde5bd2bd9d691b40fdfd77a08a1b0c73cfe6b71933ab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/PREDICTOR_PUBLICATION.json": {
+      "bytes": 29881184,
+      "sha256": "fcd356fe2319ce921f9285db866c593a98913663bc36145b74885852916779fa"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/STATE.json": {
+      "bytes": 24729864,
+      "sha256": "2810b8433c860cdae5e06e9195f47a0b537f04c4a76da9fba25c6ca4a43af531"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_005/STATE.json": {
+      "bytes": 24202989,
+      "sha256": "0a7c38e003712ef4df4f27465962d0f11990cf2f96b49234ef51ff3636df56d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/000.json": {
+      "bytes": 412066,
+      "sha256": "93f2ea230f56d50e36c5fa2710ca0c51e465aa43797a129207e5a05886ffaea3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/000.json": {
+      "bytes": 411761,
+      "sha256": "fbc95437d2954dc189680b5b9e0cf6e106527563c53c75c02b6613add1170c11"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_000.json": {
+      "bytes": 89485,
+      "sha256": "a3c847599d7f3aa6e1842a4c8df4fd15c2854be48cfbfdf16b1fd5b2a75a26dd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/001.json": {
+      "bytes": 412222,
+      "sha256": "d9d37e24fb61097abe1c36da70828a379cf275441b5f87e95b4c38b2406852c9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/001.json": {
+      "bytes": 413233,
+      "sha256": "82bdf590816a105d58966ea3c59f226056f4e57a25cf79b9162748f8f1c34c7c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_001.json": {
+      "bytes": 82963,
+      "sha256": "eb53500e3990060cf39e0099a81d6c067c9859bebefab140fb05fde6d907d359"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/002.json": {
+      "bytes": 415614,
+      "sha256": "4463d9561cafc7d67a1d34bacaee22cf3c04b5c45049db4f9178ba581db76ecd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/002.json": {
+      "bytes": 416668,
+      "sha256": "798f5f5bb90129495b1fc76bfa9f67c26bb53beec6b183bb472462905ddb4e5f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_002.json": {
+      "bytes": 126811,
+      "sha256": "89bf7deb3c90fabdb833b5424de8d620d5c2d8f012b836a7ade24fee0192a713"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/003.json": {
+      "bytes": 410829,
+      "sha256": "90c6e4dbfef963b6c517d6053f6e9119491f8f83506d2cb79c3dd296daa7b238"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/003.json": {
+      "bytes": 412229,
+      "sha256": "f773968ed6133d70c4fc0a08d4cbd0bee53cc1ba6e76b3c0d8f249f8dfccdb3b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_003.json": {
+      "bytes": 105656,
+      "sha256": "46f4f93fce3da847b6ad31ab6e52577d735fe6b4caded085302e896152ffd9f1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/004.json": {
+      "bytes": 410608,
+      "sha256": "c3162eb5c7779204664b799ecb714f7a1f842217d899f92340031eb709e291be"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/004.json": {
+      "bytes": 412687,
+      "sha256": "e9d9f70678507251ec3ad33d093dd3375f77b8f1b36c85a978e6b2a21b943f63"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_004.json": {
+      "bytes": 117459,
+      "sha256": "67df640d6b62dc23678e72efff80067cb705aa94269894428a7866e0fdd17b51"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/005.json": {
+      "bytes": 404577,
+      "sha256": "8b28edf5df9f011bd2038a462b19a614e61e548fee0dbcf40631cd941e76598c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/005.json": {
+      "bytes": 405991,
+      "sha256": "4ae4dd397e1436d39ef33f7876d307972dfd711d3ab5ecf795230a34638594a5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_005.json": {
+      "bytes": 65139,
+      "sha256": "25aa793ecc3613b3ac9d7651ddefa3964104430b07c38e2650b75aa7566e139e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/006.json": {
+      "bytes": 411565,
+      "sha256": "4e91ef664df4eaef1dece541540af07268bdcbfc36aa83eb07e724990b1e1838"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/006.json": {
+      "bytes": 412944,
+      "sha256": "3802bc380a5ff5482cf0b06d6a0ccda4ceba6b135caa6f2ac394767cfd9fe8c5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_006.json": {
+      "bytes": 85253,
+      "sha256": "0faa3f37600464327c7e5a5832d87ce8fc9bab8e8d334468e31b3757dcbcf8b3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/007.json": {
+      "bytes": 409833,
+      "sha256": "5803b0236d4800fee28ab1ac3d8398cdcde317ebdc5b402928ccf44494b6b54f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/007.json": {
+      "bytes": 410595,
+      "sha256": "c5c9c58c770279901583d07f6b7d2835601aad867ad47e623a669673eafb2209"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_007.json": {
+      "bytes": 56530,
+      "sha256": "5b8b8e39e29ec564a0d9c21b60e0e62e2ef9e2687350eb614773932fbff985f8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/008.json": {
+      "bytes": 416511,
+      "sha256": "5c002787c5b4d8d42b78671a21cd540ae8fda58440cd47d32154a2b195940c5b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/008.json": {
+      "bytes": 417542,
+      "sha256": "c42a42e05b4b3dd18a264d154b59e83c918eeae04c18f55d97015253aed18a6e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_008.json": {
+      "bytes": 70082,
+      "sha256": "86da33fcb848bfc24d947a66cb2bf6da4bd9faf5a90e7d30b2dbaffd12e6084e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/009.json": {
+      "bytes": 413737,
+      "sha256": "5e665e13e45519cbdcfdfd62d967e62da0ff9a918a40c63d5dcb9a46de5d2b0c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/009.json": {
+      "bytes": 414901,
+      "sha256": "5a7236fb21c92d54ce8cf7cee21cef76a4ec1ad5d5eaaaa103f90e4ee73a17cf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_009.json": {
+      "bytes": 99460,
+      "sha256": "7730225031ac22d3590ff45b7acb931b3132dc3daf8ed5ce6b33df4d07e8b315"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/010.json": {
+      "bytes": 411569,
+      "sha256": "6971f50f25a7f141a77a48b11fbb6436e539fd2584d5314bbd2f5fe1a6e64efc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/010.json": {
+      "bytes": 412884,
+      "sha256": "f75391e89809756c8ad47f91b168dc8d908c6c2c81d398aa4fffa4a7a4465ea6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_010.json": {
+      "bytes": 85607,
+      "sha256": "602e308bd35f804f121f643bd405a35cfe2ef4895f4c71b857145f00c27e8050"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/011.json": {
+      "bytes": 408126,
+      "sha256": "c0bac08b4636f2366494ce39ec322547a068e7f83b345aa28a3bddeb6232b9d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/011.json": {
+      "bytes": 409883,
+      "sha256": "0921358d7a4fe442a15a3a5030f5b8cab51281e0ca33f34e1f8c74b23bb62dbf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_011.json": {
+      "bytes": 66112,
+      "sha256": "5a02073907f5f41a2f5eee157765cb5e49af6715200caee66707207a958511d2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/012.json": {
+      "bytes": 404897,
+      "sha256": "40aec89d28f58abb14b8712472347d43116b321a935abbe1a2d83e9298fe3775"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/012.json": {
+      "bytes": 407176,
+      "sha256": "99a72fb9f1bc9aee3a1d02df8e383bb566d0750079881b4b9c42c29fa9cb8d85"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_012.json": {
+      "bytes": 80977,
+      "sha256": "21116949ad4724489ba7d91c431a94e05baddff65d2e382a9e2e07744f1787c6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/013.json": {
+      "bytes": 405337,
+      "sha256": "2c67413200d2d7158e3b59a9665b848c4a3df637922159f272599bd328647a59"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/013.json": {
+      "bytes": 406585,
+      "sha256": "57e182b0edaed9f5a64ac0adb2a6af0514be01266cdb017bb8a045f66f375354"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_013.json": {
+      "bytes": 139507,
+      "sha256": "af217fbc5a4021db33f019bca40a0f099de4c13d546053eefb24e92ff2f4036b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/014.json": {
+      "bytes": 412421,
+      "sha256": "94a9e5f91e5f2e8348c996db78f63ae0d3f2aef148b9aa026ec2d8bfd10c38ea"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/014.json": {
+      "bytes": 413920,
+      "sha256": "62270b3488af12616f88c1cbecea9183e2f73fdc2ba93c2ffc1a74e823543c64"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_014.json": {
+      "bytes": 107106,
+      "sha256": "1c97a737f8fa361cfc3c53a0b7ddcc79a7ae3669b817b2aec9e0654faa935ba5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/015.json": {
+      "bytes": 414562,
+      "sha256": "9b18a9b37cec4143974f1d6b52ecbd1e7eaa28ed8213ba78fe02cb7fe7c37de6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/015.json": {
+      "bytes": 416200,
+      "sha256": "e19c15ed53c6ebb6e5e1b540ed23c8cd4ba21860c85b29bfd2d277bd421d14ed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_015.json": {
+      "bytes": 66600,
+      "sha256": "989a8ddf6175f65bc8215b91d1bca7c5e01a358e1a41b1d94aa091581b6fa242"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/016.json": {
+      "bytes": 414167,
+      "sha256": "54123216a305466187ec6503059b15870c706a3568b8b82c50222d9043a24afb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/016.json": {
+      "bytes": 415614,
+      "sha256": "d7ee91e87b0b97053918d24c94a1cf1d83e2c4159b3d5690474fee9f99d9b94c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_016.json": {
+      "bytes": 67955,
+      "sha256": "2213dda519ed16df3ff8a9e46352cecb3de87fea70aea24650288e756494241e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/017.json": {
+      "bytes": 413465,
+      "sha256": "be6cc0e5fc503c8b034dead7f253fd408f70532153bee2829ca9d6d1c9f185ca"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/017.json": {
+      "bytes": 414422,
+      "sha256": "d5d37baa5b72f187f0690375a5d77c102fdefd1ab510a93bff8580d8ae99af09"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_017.json": {
+      "bytes": 70868,
+      "sha256": "cb1267c4bb144a8890c11158db8a0f9010dff6893e8c3381d5517d93c8448a4f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/018.json": {
+      "bytes": 405064,
+      "sha256": "423406d7505efd6e947217140c57d2c10b6a4dabe4be36ca8c9b0e9d5c022868"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/018.json": {
+      "bytes": 407977,
+      "sha256": "7901658cb2f8324551b0392e6160aa2752863f12a7399c6389f5b6df16cd5be2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_018.json": {
+      "bytes": 45416,
+      "sha256": "26470593a66c43bf59403acea010b51817f335b3b4216c141df6a6a7b64b5d3e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/019.json": {
+      "bytes": 406501,
+      "sha256": "781a6d25a5b71ffa0ab4d53667cf9a1d041911a6fa899d4ba7474725d2cb011b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/019.json": {
+      "bytes": 407864,
+      "sha256": "e6c16b974350922b5f278c17cd5d5bb74d2349d6b71af2d0443862f1d90f8a65"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_019.json": {
+      "bytes": 72485,
+      "sha256": "c8570fdfeba22acead11489c1879c4c5dcde4cd00d252173252bd965580afb06"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/020.json": {
+      "bytes": 400600,
+      "sha256": "ad3c92d57882b314f91bfea3f9f0d5fa911104300c11b70bc630e2592adc1e1a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/020.json": {
+      "bytes": 402590,
+      "sha256": "0af3be8bf74d88c59857e54402d300126301c303fb9fb026847d064a56a85197"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_020.json": {
+      "bytes": 91817,
+      "sha256": "b67c6c68cf8db8680d806983fb8052cfaa05e38fd103fabc8604632034a85a81"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/021.json": {
+      "bytes": 410345,
+      "sha256": "2ad2235c62b49bb4bba63969324dbe05a74b486b744a023178a04216d8dc14dc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/021.json": {
+      "bytes": 411899,
+      "sha256": "b363aec4a46536079fd0154ee963c9d044cdadc0f15f007bf41acd427beaafc2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_021.json": {
+      "bytes": 85665,
+      "sha256": "c1b470b8af17d19389221a84b57eca7481a520eb9d2a5bb70df66f1a40e5d07b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/022.json": {
+      "bytes": 405405,
+      "sha256": "5de5d44374fe5fd395bfbfd5e35a09c4182b2d7aca4ebdeff94c3b46b92e2db9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/022.json": {
+      "bytes": 406449,
+      "sha256": "1c5caf869d019ba0a947f0050112ca3b1cc8a26ce7b46d58924f5faf5398306b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_022.json": {
+      "bytes": 91361,
+      "sha256": "8fb4035124fd6ef668b953452cc812d3ea2a45c039c7c51bca5515bf0c32302d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/023.json": {
+      "bytes": 400259,
+      "sha256": "7353281fc684a894144fcf5c3eda1f0c61c4536805d7b553a9fbdcaeece3bd19"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/023.json": {
+      "bytes": 401169,
+      "sha256": "e9c6187864dd0c2b745b9cc44970615d5f57b398a96f7c86abc7b237f2dc5744"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_023.json": {
+      "bytes": 84662,
+      "sha256": "ac1347971c6a5228e50daffe5db84421c2c8572004845e1289f1566e7833e439"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/024.json": {
+      "bytes": 410225,
+      "sha256": "9026cba38f87a1e02a0f83e51923b117ab7bff52e38446f102450a9776bf17e5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/024.json": {
+      "bytes": 411230,
+      "sha256": "cda520c4e561377543ccbef4df5c3e6fc211afd9d32a887f0925c40b9f438b5f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_024.json": {
+      "bytes": 32859,
+      "sha256": "fb77419a10e4c0a8f99855b8bd203edca5ed72231367ede0e39ddd99ade5d123"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/025.json": {
+      "bytes": 411909,
+      "sha256": "738364d9849bb51ca4dafdd282faaa7a2e41ecb4519aa77bd3fdca8d0db76a3e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/025.json": {
+      "bytes": 412301,
+      "sha256": "a0204fe951e295c19ed4ce939b8cc342e0b2e1533daccd14df2505f67a4b921a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_025.json": {
+      "bytes": 52950,
+      "sha256": "fb885eb0e2282ee8637bb33a1fc64ca8681c002d75a9a299e63a9857d239ad72"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/026.json": {
+      "bytes": 414950,
+      "sha256": "14d4197017ea487c52f615aa574d4f81997c4e5310b863e8caf38763d6db0b6a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/026.json": {
+      "bytes": 415582,
+      "sha256": "dd2fa0cfa2c91ffd3f0000ba0faf4112d1c05d7ca92f460c0d4503c6b13503cc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_026.json": {
+      "bytes": 60622,
+      "sha256": "6f0da862694b46dbec6406b4a945d0197700533def2672634b061ca79e828854"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/027.json": {
+      "bytes": 403243,
+      "sha256": "c6d459170df51a127f21b7de39bc248134fb6894540a8148308bf55b5a0dcde0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/027.json": {
+      "bytes": 404830,
+      "sha256": "bb4ce91572f7141454bf9c61bc21e06f87457165e85907fdd52fcbc2eb73bdce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_027.json": {
+      "bytes": 92395,
+      "sha256": "064951e2ea36fa7d1e9df65003018c09277307a9e6e8d99002c7973fb34ab74b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/028.json": {
+      "bytes": 403647,
+      "sha256": "1f1eaf68264da48cf970575b3f7cfec1145575b861b8ba0f6868f7829e731f48"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/028.json": {
+      "bytes": 404878,
+      "sha256": "f014e604f57f316099ad19ae9b30ead2426387184dd3c8680633a5db0b9c7d4b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_028.json": {
+      "bytes": 60109,
+      "sha256": "1a03aacc8ec2fff539d487845f74f4ad15619270386cd1908a82e5dcd8092579"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/029.json": {
+      "bytes": 409966,
+      "sha256": "20810d379e44491bfac442dc7e32913ff730e54907505b03ff9236966c4c7df8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/029.json": {
+      "bytes": 410951,
+      "sha256": "b6ebc7f308a8ec6b9e29b9ccd985e2a4424cde0ed103a587083267da1218add6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_029.json": {
+      "bytes": 59399,
+      "sha256": "29984e223fbedfa9ee2e4672676672a67b6d22b8559708305495309c40e38a6a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/030.json": {
+      "bytes": 412952,
+      "sha256": "02023a8bf4bda8b429090c267e6fdbf3be954fc83b84a2a4092a40f65ef1b8ba"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/030.json": {
+      "bytes": 414054,
+      "sha256": "36ae5b786c5340146958147f5541c92bcc7967c667fcf0b1ae622539d5775ac0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_030.json": {
+      "bytes": 98736,
+      "sha256": "e1c5292c99ed9089629e21e051e3c7d58ac1c31c1ddc3945638d631a1bf3c32e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/031.json": {
+      "bytes": 412828,
+      "sha256": "b2e1c6d3b1957259af02b76003c304197d5571259d2367792ab699de49f8a4e9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/031.json": {
+      "bytes": 414144,
+      "sha256": "864ec737d60fb9d07a11eb9057e9358f58d0ed35b41e5027943696af45f053ec"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_031.json": {
+      "bytes": 92160,
+      "sha256": "29dde3304d475b78d796614c22d487ad9cdb0f5d4692d98803cc0d80240114bd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/032.json": {
+      "bytes": 407269,
+      "sha256": "d88f07463699c439c1512b4e7e881197922531e20698f892a3eb2dc1449bf795"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/032.json": {
+      "bytes": 408967,
+      "sha256": "ca57ad1c7af8fb2d173e4c2d37f96a419decc31d5a9ad8d75eaf5aa93cf58067"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_032.json": {
+      "bytes": 62502,
+      "sha256": "0245662015a17c03cf9ee78699cf2d8f66e8fbc7c11547190d8ed8eb623b7c74"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/033.json": {
+      "bytes": 407721,
+      "sha256": "3b3822e76800ba84f22c3750457bdcb605563f85c16ba8504a276b41acacc5d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/033.json": {
+      "bytes": 409640,
+      "sha256": "036a90d5a2a24730173d70c7eef7abf44323c812fce8132caf1ff1207e49295e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_033.json": {
+      "bytes": 81219,
+      "sha256": "02412537c25cbc0c377e63fff2814ad2e6bb257295c880f81052830c13a0d11c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/034.json": {
+      "bytes": 402174,
+      "sha256": "763bd82b35c521fbc7318d0b96db7a19839cc3d46e46c982abe659e1b2816c2b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/034.json": {
+      "bytes": 404237,
+      "sha256": "25f49a4858c7336136a17ea6a7dd1ee73b028386a15fbf6a8ba4336c14df4606"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_034.json": {
+      "bytes": 71539,
+      "sha256": "c22a611b608b8cbd57afdf6674df54593ccc3a4997990e714af431c8418a0647"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/035.json": {
+      "bytes": 413694,
+      "sha256": "b2325e97e4f06d119c6c20c5b5d27d802e0d1d8076b5b195d077f17c305a1d75"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/035.json": {
+      "bytes": 414038,
+      "sha256": "f68535f576ef825ef337445836f01e1e7f26945ddfad0d6c9a566f636d9b0918"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_035.json": {
+      "bytes": 24569,
+      "sha256": "5eea355d4dade0bf7fb4152d80450ec3ade40544afcb02971b69f34fa3202a56"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/036.json": {
+      "bytes": 407197,
+      "sha256": "4c5d3d0684360a59f2951ed55589bc9ae45e2438fb40c449d2e7bed897ea7a0d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/036.json": {
+      "bytes": 408978,
+      "sha256": "0df89d91089e6d98888c48c88fa9f2668f2ac1f5b5582e6ecdb7ea88a7e9a041"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_036.json": {
+      "bytes": 116892,
+      "sha256": "f1ddc3b5204c082297f6b7a08fd65a261be03512135471112c7e88982019b88e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/037.json": {
+      "bytes": 414801,
+      "sha256": "e5c67e2b2114e4e73b18f4908db9d66fcd9bbb452b01d36280394f4c0f444e57"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/037.json": {
+      "bytes": 415574,
+      "sha256": "06d5ffea75a4023fabe2972ee59ba0dbe795a09cb7e3699298526cdd6fe09da6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_037.json": {
+      "bytes": 45707,
+      "sha256": "cc6575720f23fc1a7df42a8bbc898b76e36f3c078be95e36dc4116e58b8aed1a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/038.json": {
+      "bytes": 409868,
+      "sha256": "5d0b564cbf8049919fdbf1f91e1f901037cc358579a8ce74fed3b3a703c098eb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/038.json": {
+      "bytes": 411604,
+      "sha256": "e9c4a33b8eb4be64ae660710dc73976e85f6052fe61193bf3b072d5853206392"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_038.json": {
+      "bytes": 71161,
+      "sha256": "b4429aefae02191e6df9ecfb28fb6d3aef5d529eda07b3de3919c394f90ae882"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/039.json": {
+      "bytes": 406989,
+      "sha256": "c3610227485d30bed93374c1438aa1fd0ae54c6174b1eb20217d259c31c611a5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/039.json": {
+      "bytes": 409402,
+      "sha256": "7d66a646a9be9aa7010bfc4d065e19a30b3c3e49a21a6f6004303825ac23c89b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_039.json": {
+      "bytes": 114511,
+      "sha256": "57778feb002264c46af5b1006aac99ba756c7512ee9ec6c37925c24fb00dfb4a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/040.json": {
+      "bytes": 410689,
+      "sha256": "93d058a2bec9f06f82d93dc112fb2ca804afa1430e153c8316b24d7723b23ece"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/040.json": {
+      "bytes": 410877,
+      "sha256": "d088ed8d82e34a3fc6a4baf6c52ea9ce68c8c29c4776e508f897e8acf7133b30"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_040.json": {
+      "bytes": 40810,
+      "sha256": "226f46c036e28cf878768cb067ca307615fbaaad14498deb73aec1b0a1259f05"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/041.json": {
+      "bytes": 414291,
+      "sha256": "4bdbdcf89f3e675ce3fdac85dde5a965709468ec8d5dca6f145cde4c061e6dce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/041.json": {
+      "bytes": 414461,
+      "sha256": "da87e1733b7370d4e4531b2660a104ac68451ec93fbd2d4e6d4d129547f2b302"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_041.json": {
+      "bytes": 48693,
+      "sha256": "96fb70bd5b9a09b0d393e7c3f548a3f5ad68d97acb740dfc7d3cf1587b9ca34b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/042.json": {
+      "bytes": 406704,
+      "sha256": "62e08f5eec2bab9da503fa3adc638f246c249392a0f50a15c184e37d57aeb895"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/042.json": {
+      "bytes": 408357,
+      "sha256": "f7b0fe9471b985a59856e7d97bb5f9d2ba32ca4da35a9004b27cc06703e4d0ab"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_042.json": {
+      "bytes": 103573,
+      "sha256": "9abeb76a79a6cab66f2ffd955d05b9e73de9fcf6caa509a3c85832a2911d83c0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/043.json": {
+      "bytes": 408881,
+      "sha256": "981befabdf87e766717cc26226ea0caf41ef548ed8192bbc3543df8e03ad62cd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/043.json": {
+      "bytes": 410175,
+      "sha256": "1617ad06c9339213cf854711805f78311545a4d6e71d3c18df7a8ee3db956b02"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_043.json": {
+      "bytes": 89544,
+      "sha256": "800323494be27791cec108374a608b36fa05968d5a721f9d50977635e4781719"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/044.json": {
+      "bytes": 408472,
+      "sha256": "3ecaf2abc08133ef4ec5db1c681eca50af1151d878211940606c0c6233086e30"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/044.json": {
+      "bytes": 409675,
+      "sha256": "a43f050d225aeebc726666e426018dff1ccac1642b75afaa071c221707108e41"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_044.json": {
+      "bytes": 65056,
+      "sha256": "0840d72270ff1ed2601ff5413764bcc0d23678feac8e367067315f465936fa22"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/045.json": {
+      "bytes": 411608,
+      "sha256": "8abd284674493e16486a9e9d04a2ca6e2560ae5c573133052fd77681367bd6eb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/045.json": {
+      "bytes": 413136,
+      "sha256": "cacd5a1a00ed5749d52cd6ea1b99ac787cc74d644e9f2170175e9a73240605ed"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_045.json": {
+      "bytes": 85867,
+      "sha256": "6111b690ebc2aaa98a0a986e66099954d2f353358d6f62171a5e3de34641e56c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/046.json": {
+      "bytes": 405925,
+      "sha256": "edd8d628e78b9720281a72565bdcc8991942c97a6b47db84400472b25ce0aeec"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/046.json": {
+      "bytes": 407239,
+      "sha256": "cdd4697b40f966313735b7f9ed42f2532fd416561201186aa4ab540577558fae"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_046.json": {
+      "bytes": 64136,
+      "sha256": "e80461d25b579e834aa3f03db118a0330ee0b51617f0d65f8720de60196a4859"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/047.json": {
+      "bytes": 405888,
+      "sha256": "3e0afebf8d8af6de6d7db84dca31621e3a0b11767522e775adcdcd26e643bc5f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/047.json": {
+      "bytes": 407029,
+      "sha256": "b65a41f92d25e94ab6a491b4191acf45eb5877f35ff24e68e5593a4b8ac62a52"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_047.json": {
+      "bytes": 106454,
+      "sha256": "1c17bbab3f6aedafd1325ae9399b50d189baea458791ac14667d0c80b031aefa"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/048.json": {
+      "bytes": 413218,
+      "sha256": "9b9d247a000992aa7ac7657198cb840666add960e618af0a5fc2d5cc7932b823"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/048.json": {
+      "bytes": 415026,
+      "sha256": "abe429c0140f8fbc11d612cc712481df9e02368fe646dff23f4c0443d2bcee97"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_048.json": {
+      "bytes": 73660,
+      "sha256": "31d12de2d8a1eac143efdf3e4c19b1ce8fa3742fc74f0ac32d092fa6c33b49d6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/049.json": {
+      "bytes": 408718,
+      "sha256": "d82bc454463238cbd5485a02d5ba6f55601e62971d88d1528322b7ec88216169"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/049.json": {
+      "bytes": 410525,
+      "sha256": "4c006d187a62f2111f0ffd8d8b0ec30d3fec3100a12e6a6a05e63994a75f0b7d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_049.json": {
+      "bytes": 106572,
+      "sha256": "e4d7aedd9f785da95531cfb854f63ff8d74906a85a9b0363e794c7d0638c9312"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/050.json": {
+      "bytes": 403951,
+      "sha256": "ff95cb42d2f16328ae8464cb02cf7d54024a11042e0f8179f960c7371df4d71d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/050.json": {
+      "bytes": 406027,
+      "sha256": "3f5985337cf878b843e8f9eaf6ec3ca4b643e57948e63c8bae22cad9e78413d6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_050.json": {
+      "bytes": 75015,
+      "sha256": "2f50b90b88d76354079683e5ec6d460e462cda970b1e2f6eceee504decc9d288"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/051.json": {
+      "bytes": 402337,
+      "sha256": "f3b5f372d056e07d47292093ddba2cf734cf3467d9ffd34eec2ffd4d24d16cb2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/051.json": {
+      "bytes": 405536,
+      "sha256": "1bb71f955f4dbdbf9fa756a78886ad444ceb3197953cbe647efa8a4361ce2939"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_051.json": {
+      "bytes": 71925,
+      "sha256": "dbd1a8214825d609f17fdc769acf117263f987fb3829f5b2c81bd5b14d24dcfe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/052.json": {
+      "bytes": 413046,
+      "sha256": "cccffc74f285d257b2d2f9df001a2f1e0a372875579d30590b5adc08417d09cb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/052.json": {
+      "bytes": 414276,
+      "sha256": "17deda23eb482f8887842eeadb74364bce682021b4efc21628c1bea67537c9ef"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_052.json": {
+      "bytes": 102829,
+      "sha256": "8c0fb0230198411c065bf59a4e2c0caeb2d6bcafa2afd5e1a295a50d7cdf4cb4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/053.json": {
+      "bytes": 414518,
+      "sha256": "d5c172bf3dfdf767d61d79097db451f641c017dbe9c40c46d18a9af04d48d95d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/053.json": {
+      "bytes": 414958,
+      "sha256": "369de66519639b0894966ddffe678ea6bbe026bff3bd989d6a121c8572fba235"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_053.json": {
+      "bytes": 85494,
+      "sha256": "258d7678933dfa542ffe9740032efab565994b556b40ede8d12af782e151e9bf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/054.json": {
+      "bytes": 405316,
+      "sha256": "9634be856cc7b05918ca4f3e08cd8a4a94084b30b45f16ece97733afbeb11f6f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/054.json": {
+      "bytes": 406286,
+      "sha256": "4497813cbe14addbb0f0f8dbea8a0cc002b6ad8e17a2ad64e977cc03d6528f5c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_054.json": {
+      "bytes": 59385,
+      "sha256": "b018e58a2943f61330f4ea8399c41464cf551fc5538339420cbb7c20772b2ce7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/055.json": {
+      "bytes": 407641,
+      "sha256": "97e1aa45e44d5a4b7b4b95f5975674fe169950efd28cf17bc4111550378c1f9e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/055.json": {
+      "bytes": 408902,
+      "sha256": "534cf7ff516d61dcbeb4d34df276a93d1b89ec30dfa942b60211f18271c78e6c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_055.json": {
+      "bytes": 83200,
+      "sha256": "5217bb61c1cbb7c2bb0dcc65a72287d1265f5f7ec9786edb3893ade528e4e0dd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/056.json": {
+      "bytes": 403443,
+      "sha256": "85563cb36a21641a2c66aa6f0c425bdbc17987a34a9d36429c57d90a149d0228"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/056.json": {
+      "bytes": 405541,
+      "sha256": "95bd696eb83fa1aa5b92e8ad14ae0e796b0efa01d38e55b7007f55addaf1a727"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_056.json": {
+      "bytes": 86592,
+      "sha256": "3acdd477ce63eb3f9c8bf827181dc06b854fe2da2339b61c6a5f8dc7c128b9a5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/057.json": {
+      "bytes": 413178,
+      "sha256": "2e18431172ae008af0e35eff678755f9f60ac0242b22cd040e1091bdb97200ac"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/057.json": {
+      "bytes": 414271,
+      "sha256": "e92ea4378ecc56e85bdba50eb44bf2a63b7f290beac484f9876adddb682a2249"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_057.json": {
+      "bytes": 45040,
+      "sha256": "76dbd1ff1b9a8fd7d0e95cc693fe0828d52b52d700b12f32a191d9b7d32a0020"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/058.json": {
+      "bytes": 408476,
+      "sha256": "da9390dce9a87f3f53984b1e896dbec0fb4078fc44e2447b3689821ceb906193"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/058.json": {
+      "bytes": 410643,
+      "sha256": "84976358ebcaa7864f276a897acae499d32daa9986f264cdfd58c0af30d53af3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_058.json": {
+      "bytes": 81487,
+      "sha256": "eac142f535e9b576bf0f7f64d52892eb38054c31db90b1ba13e69c212fc3b97b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/059.json": {
+      "bytes": 409674,
+      "sha256": "f061ef4b987478e8542cefdb2d0471705d881674d21745dcf3df5308c1e4d4e5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/059.json": {
+      "bytes": 411732,
+      "sha256": "1fb34da08d0034af1b5e1c741be37595e22df5bb8ea7434a50e3e9f4f48fc331"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_059.json": {
+      "bytes": 99677,
+      "sha256": "ec02bb87ceeae2a0c174cedf44431ce6ac4352c1fed845a5085edb17ae0e4274"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/060.json": {
+      "bytes": 415491,
+      "sha256": "1d30b07709cb1066dd8822943cfc83c684c68f8303a1da5ff5dea08e2d23b8d4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/060.json": {
+      "bytes": 417053,
+      "sha256": "5d6a07ad8b258589d6aef8bc7596435d27590befc51bc44e8734b20f2540779c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_060.json": {
+      "bytes": 83925,
+      "sha256": "005bee75dcd176702aa7fac7f7312be37679c47d3b2f7ce60b82a42ee97acc2e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/061.json": {
+      "bytes": 401249,
+      "sha256": "a295919be469825ebea751c5cc2b945cc996af8cd8f8c9f145e8f09c5265bf62"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/061.json": {
+      "bytes": 403115,
+      "sha256": "04dce0c8270f3e37dec5c4593a2885abe93435b0425354f6f9504f6a2e8f40cf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_061.json": {
+      "bytes": 89175,
+      "sha256": "eee8b03a8149568900b515ddff6db750dde2fee2c2663b7c59bb4898530f051b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/062.json": {
+      "bytes": 414742,
+      "sha256": "de31747dbc0904ee99924d64e0d7ed6b385acbf7379464a485f718a8ddfd3b3f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/062.json": {
+      "bytes": 414996,
+      "sha256": "cc4dcd9dea9cebbaf1a7832a042cb2904d236fb7a096b589a3c22d5d53bb79ad"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_062.json": {
+      "bytes": 68320,
+      "sha256": "5ba9a461d998ee38b9af89f045f9be2b7b959284ffc1e6a8cc700f7e8485b0f1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/063.json": {
+      "bytes": 415310,
+      "sha256": "f34851af6cee33c572d07eb6ce1ade9a1712e95276206e3ac0f13e56a54613f0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/after/063.json": {
+      "bytes": 416413,
+      "sha256": "1372a54d6cc6d708842183d071cdecf0fc5d225a65df7126d651962f2177edef"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_005/diagnostics/before/SCORING_063.json": {
+      "bytes": 47177,
+      "sha256": "08ab72314bd91116ec25a8869d75a8a6b733a4bc151e7c35e795aa76d1d79b3c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/BINDINGS.json": {
+      "bytes": 95901,
+      "sha256": "9d688c49e9790b569b49fb4d8652c40fa44166f8dfc1cc279676d6d794b13902"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/TRANSITION.json": {
+      "bytes": 14706383,
+      "sha256": "6eb872ad970673ef6b79284e24fa903a327da9d0d928b948b824ee1d7bf8690b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/PREDICTOR_PUBLICATION.json": {
+      "bytes": 47726318,
+      "sha256": "eeb597bb18eda5e8bb16d14c4c39a0e4ad192c4851c7b2ecd5dab95679bf0cb9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/STATE.json": {
+      "bytes": 24761062,
+      "sha256": "8f28022e4870796ff0ee1bd0e9faa50ea5a92ef6622519362a1aeaa050c8e3dc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/STATE.json": {
+      "bytes": 24233084,
+      "sha256": "9efd4086bf82dddcf6050d65fa2bd5a241d066edb6f99fb9c9336d8f95194924"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/000.json": {
+      "bytes": 407908,
+      "sha256": "6cdb6786cd456c530a1bdb7f703560b707a20aa99d7deff8c70664eaad3bddd7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/000.json": {
+      "bytes": 409756,
+      "sha256": "3f430ba5c9f398a3d74b3b6f80a027ecb2c4104b2bb72616e11d54ca31f138b0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_000.json": {
+      "bytes": 72222,
+      "sha256": "5387425eac77849c8060b413fe480871811ff188456b9644a5f3b2e6ccbd4d73"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/001.json": {
+      "bytes": 408440,
+      "sha256": "cbd315b4eb058b22f2b6717967d9cf17fe1b4f0b51bbf7e0635eb486be28da27"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/001.json": {
+      "bytes": 409062,
+      "sha256": "96bab17bd79e8c60a3c07b545543705fb39c5673718fbc1067180643d8133520"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_001.json": {
+      "bytes": 101134,
+      "sha256": "86a1b065a71d5be4cd27050700e99b0efcdd1ccd43d1e3ef1bab0fd2dd34d0bc"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/002.json": {
+      "bytes": 412203,
+      "sha256": "8e19b3abf3afd5960f3f3761da9e2b0332666f1d683fbb852fb61d0aa572c140"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/002.json": {
+      "bytes": 413898,
+      "sha256": "6ec9e107458a027e26d0b7f9eb941e8702a8badf4a497ac9b13ac858bb616022"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_002.json": {
+      "bytes": 87856,
+      "sha256": "50c61a0aae5ab2c8a89543eed5c85320cdb62e6a5d77e00dd2dbf0b60adc09fd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/003.json": {
+      "bytes": 409075,
+      "sha256": "530e3d0383899209aceb97b5459aa8c25768c1755be969b04d0d33432e12c9c3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/003.json": {
+      "bytes": 410674,
+      "sha256": "83ca966651ac092398554e9ce55a3300a517264c490b8d1eb3732175a08e4b79"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_003.json": {
+      "bytes": 113001,
+      "sha256": "4cea47f2f0e7607dfb519432a2cfe2c37290c571b95c296f7365bbfd27e656d8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/004.json": {
+      "bytes": 411762,
+      "sha256": "583e9f533ff539d5e1d724021df896b7a12289bb05bd2f5cb33ba6a0a74d931c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/004.json": {
+      "bytes": 412765,
+      "sha256": "56b14991717f82e97e354dfbee0e40c0c5df5c8a7d06d75bc6a1ff2904ed1bae"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_004.json": {
+      "bytes": 61166,
+      "sha256": "33d45578de6a3cdbf507cf7a82ac2d9e4d371443fd781000a04a8803000559af"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/005.json": {
+      "bytes": 408729,
+      "sha256": "14be298193c3bf8ebf7848fb2ecd844e155a077dfc44f22b366d47cff42ef3d1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/005.json": {
+      "bytes": 410365,
+      "sha256": "1f3dbbd00de811b9733dd46a114ef4347a88262b69c8d992e2c031bbcfba69e5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_005.json": {
+      "bytes": 72725,
+      "sha256": "5d56090ab17530aea8aea43a13638ce93703fe5ccaa898ccb9c677968990e7d6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/006.json": {
+      "bytes": 407911,
+      "sha256": "491126b586e4962f21bfcb86fdfc5548d62dd0b06b7223c1b8fad017dd0cf42a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/006.json": {
+      "bytes": 410527,
+      "sha256": "ef6b83b4744d607962fc5a1d067d5f641ad87e11da23843b75d84105b4215554"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_006.json": {
+      "bytes": 80601,
+      "sha256": "3047fee98fa7c644965c723a12a59c7ff122b06fde8e1a939ee95e8731392f9d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/007.json": {
+      "bytes": 414899,
+      "sha256": "4656d62b0250d1a18220940a4f6b1bd0ec194d2e23077c02413af00dcf7b5090"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/007.json": {
+      "bytes": 415727,
+      "sha256": "b1dc25980cbe145f208a7955c91edd143f2e8a618096db168382fe7ae26ff191"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_007.json": {
+      "bytes": 68290,
+      "sha256": "2275762c0615f6ff53401c5472963b1aaee42ef76d4d0502827d7f5be5a38949"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/008.json": {
+      "bytes": 416054,
+      "sha256": "4e422dfa3a989a8827bc009285c8ae8adc3d52ca5929482ffb66d206b71de714"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/008.json": {
+      "bytes": 417003,
+      "sha256": "9016c3c651eff3fc0a1102368d7592c3e19c330d1ea353699e6eb45f426d8c36"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_008.json": {
+      "bytes": 56045,
+      "sha256": "aed9238d89dd7ba7122039d93f8e1ae36903ba6d7a07295678fd014edce005c1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/009.json": {
+      "bytes": 398346,
+      "sha256": "83beedec5592ab585335bcf67b240414127fbc20756349b6a745cfc056266ad7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/009.json": {
+      "bytes": 399925,
+      "sha256": "eebbc0454880088266d66d93aabbd976be5a24d5821a32126f76baac64a31cb6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_009.json": {
+      "bytes": 50550,
+      "sha256": "7b5ddbf28cc4a48e9d56f0bf8cad65d548279965d09b8460b21f1ae982a5feb7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/010.json": {
+      "bytes": 413821,
+      "sha256": "ac9a2afd79e5035698389e0a051510c11180ec2c110ee26daa7209a269e46a05"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/010.json": {
+      "bytes": 415080,
+      "sha256": "0e7e760a3cb7c96efaa47f1c28914a97d9a50c65287d510c207cfd0ad8272c59"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_010.json": {
+      "bytes": 50145,
+      "sha256": "7ef73002e6f2a27c30442d25d58f8858b949b83395f73d7addc25e4cd40cbb78"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/011.json": {
+      "bytes": 412244,
+      "sha256": "9445c67a9e1eff4c0c829dfd460fbca9f007e6188c2314a98171b37815a4dfbd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/011.json": {
+      "bytes": 412958,
+      "sha256": "559cf09f7fdd9f8ac0c5169c9dee17056d9dcb095f0e5511a49fca7a32b94901"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_011.json": {
+      "bytes": 47084,
+      "sha256": "0372d75c00177b5f2c949602c521d4bb7005237e85b3a3e89a3af2036e72cb28"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/012.json": {
+      "bytes": 408840,
+      "sha256": "91df54f117553f91380d9b4dfb90b6ee405edc2ae2615ad21d573a91c96e790f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/012.json": {
+      "bytes": 409845,
+      "sha256": "0950fd1865d06586d11f84e6c17e594c7b094585a3403a717d23eff768474083"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_012.json": {
+      "bytes": 65430,
+      "sha256": "0a23881901f5c4462fb2459afebd585c9f9a1b07b7be24571122a7a9daf13845"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/013.json": {
+      "bytes": 410831,
+      "sha256": "b7dfb15ac99f3cc8188205166e141cc871cd4acf6d79194943b1a26d547651ce"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/013.json": {
+      "bytes": 411606,
+      "sha256": "083b5bfbf386175c961faa08233ce4d510f9716702fe945c15a4134f84a95698"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_013.json": {
+      "bytes": 55524,
+      "sha256": "de988bafa71d02800fad3f5450d98eafef7b954ace6c2c43523e33161cced9b2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/014.json": {
+      "bytes": 404224,
+      "sha256": "248f4573309e3c0c31a653e78ef99dbd3558671dc8acc93f74f55f807c998703"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/014.json": {
+      "bytes": 405591,
+      "sha256": "cb69b744737f39bbd8d2c0d1a6feaeb68f81ab5839aaca0e7891f026f994526d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_014.json": {
+      "bytes": 94884,
+      "sha256": "93c36eff57b5af262aff6904c59b9a1f7ef7b192986892049205cd9fe2dc16a2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/015.json": {
+      "bytes": 403558,
+      "sha256": "830de27d734b2857ec9e87fea55af8f576a5059bb9a5119b1b3b1a1f374796ee"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/015.json": {
+      "bytes": 403979,
+      "sha256": "5c025c2cf413b4262417c3c243c084d84a7ae61525094c879eebe8a25f69078c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_015.json": {
+      "bytes": 77686,
+      "sha256": "4c68cc02aca1258af48d81a610ffcd63bc4e364a1069ff177374ed07d197a97e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/016.json": {
+      "bytes": 412168,
+      "sha256": "1f72d00778314c8a305b889a747687ffd90b863fec1e938cc72d284186657c3f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/016.json": {
+      "bytes": 412856,
+      "sha256": "c39b8752802bde12bd489afa9d2379d1fbed873e74c3f58dff3f51e294b838e0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_016.json": {
+      "bytes": 78554,
+      "sha256": "f9f3d6bc3a771f5a02931f1f0e455b4345f09973901b1590e683d172d956e623"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/017.json": {
+      "bytes": 404986,
+      "sha256": "4803e759021743f07207fc3653ca0b2a7aa10643204e7dfeb6aafde259b8ad84"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/017.json": {
+      "bytes": 405649,
+      "sha256": "4da37ea313f7a263c905b3098ecd00568d438ffe43139af5764a4ed17d8dbf0d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_017.json": {
+      "bytes": 69996,
+      "sha256": "083f6fce1ae523816601ea909f50fc0f5b802d1cfdc3844f0f42f9e8ddbfebf4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/018.json": {
+      "bytes": 411451,
+      "sha256": "cd552e35415ee98c51a875923cf69288a979c221e53c83aa02c9aa90983dfe3c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/018.json": {
+      "bytes": 412188,
+      "sha256": "bf5a447865be8e029d32e3be51ee603b81e9cfd469e2e070a8c5264ed9c6e632"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_018.json": {
+      "bytes": 83552,
+      "sha256": "e10e191a378da71dfca5dfb6d136280b0b8c5b7b535ac3cc028b4984578de7a1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/019.json": {
+      "bytes": 413708,
+      "sha256": "d4f81981a5c21408ccde512a1865ddc11155e2909f624b29783cd8d54399df90"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/019.json": {
+      "bytes": 415009,
+      "sha256": "09aefb56bdb8cde8b498a467a0659be8f87a488ba25ccdee7c42b1a9a614c0e3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_019.json": {
+      "bytes": 78630,
+      "sha256": "805686f7a75830814f38cae3fa3c2505e8ff8cd4f7ca1ab1bcb747bdbe5d51eb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/020.json": {
+      "bytes": 405036,
+      "sha256": "c4cbb91d560b46583baacc7ee75e9cf3774ea1cc4558d2ce24ec70e92682dc12"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/020.json": {
+      "bytes": 406708,
+      "sha256": "b3c2695c29341c19bf73ebf98914b049829961ad712b10d127c3d6e6539a9e74"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_020.json": {
+      "bytes": 64880,
+      "sha256": "d0eeda9987c938b36227137fd45ece1cdb2e6cfb974cef72fcc03f8f6f0c2f4d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/021.json": {
+      "bytes": 410423,
+      "sha256": "71b0720545320710e0ef9b291224d684c2ef9b942af153909ec40d41af4dfe4c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/021.json": {
+      "bytes": 412410,
+      "sha256": "d3f043979b8a11bb8616dad162cf391c3e7a166b595dfba0235b1302432e5f6f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_021.json": {
+      "bytes": 91934,
+      "sha256": "b1d3a4e0bae84d7965eeac97df3cd97ec30b99b07f2f1850054f64abf603aab7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/022.json": {
+      "bytes": 411758,
+      "sha256": "7df85ef125b31b52a5fe6ce6d92516a6fd6dbb3fcc3e9ea4a0a01288f8124931"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/022.json": {
+      "bytes": 413522,
+      "sha256": "f23244770f37b0a01a1b677db1f97afbcc295991d6cb5fba6b9ef146d8935740"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_022.json": {
+      "bytes": 65685,
+      "sha256": "dd3fb1ea20cf4b8d0cf3d8d1e1fd73324ac418a8bc7ecd44cb7910cbc3a938bd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/023.json": {
+      "bytes": 401628,
+      "sha256": "edc5cc65452d06585847cc1a04fba233db3030643edac7c2cff5b93fe687d269"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/023.json": {
+      "bytes": 403561,
+      "sha256": "25e62edf7e78a597c4e63efb3e84a6ca8979e2fe3e85df72b210aeb1c9f09f2f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_023.json": {
+      "bytes": 61605,
+      "sha256": "746366395f555d6e13b8b1efae74ddc46f2c717f1e280d5527016428c65cff2c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/024.json": {
+      "bytes": 413063,
+      "sha256": "01910384c7716ed053fbdcb0ac2ea8ac4918b28d0473a22461ec6a59a7bd1ed1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/024.json": {
+      "bytes": 414019,
+      "sha256": "d096d9209ef2ba0b2d4d01c708280f63a0ae8b43a177fdee9399daac9140ba55"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_024.json": {
+      "bytes": 143873,
+      "sha256": "af8a63142b8eccadda12d5d88167c38474fa03be6797783b4c8ca0e2a057a9ee"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/025.json": {
+      "bytes": 415619,
+      "sha256": "52a3b2072b4d4245afda0a20c21c7d1cf5fd9578a029220228d446f57d01a4e9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/025.json": {
+      "bytes": 417010,
+      "sha256": "3d71d0740c3615aade63dfcedc950238d04c2c214974be02f0a56846509d7cfd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_025.json": {
+      "bytes": 68197,
+      "sha256": "0274cea0720be720c13082e44b4c538a9e81952582d3fb87b6200417363b905c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/026.json": {
+      "bytes": 409325,
+      "sha256": "4fb8ae1d5f8a21bfd0766ed184e3d27f4b19eb6716d0b73092a099d2bf1ee1c3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/026.json": {
+      "bytes": 410052,
+      "sha256": "ad55c7d3097b7bf0fbef7eb2753de6e1d9f234563f8ea0c858933096d9e9e65c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_026.json": {
+      "bytes": 70235,
+      "sha256": "babc484a2914c75708e8fb59ad84e1aa100cfedac2aed15bd2ab6a2fddb130e2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/027.json": {
+      "bytes": 403505,
+      "sha256": "e06ea99513bd7aa9d5baf798752b3e1af5fab8c9cb92bc82465ea7041bc869a2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/027.json": {
+      "bytes": 405319,
+      "sha256": "b2534b74ad72596577da0aecbe58b9854eb7a98c11da184b3a271e125efb4c5e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_027.json": {
+      "bytes": 80627,
+      "sha256": "bd5505d8c876c0fa9b11ed06a595898371774d9d0f4c34e1653d2f69caa764a9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/028.json": {
+      "bytes": 405966,
+      "sha256": "2ba7d279e03781b2568cc9849b1942c88751787c65728a6b9ad7c04400e3c6e4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/028.json": {
+      "bytes": 407766,
+      "sha256": "5fdffcb818d177df6ea6ed46d1454d934b83961e18e9316ad144f89b47fa1bc7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_028.json": {
+      "bytes": 91496,
+      "sha256": "9eee3f097909ff5b24c8d82ace8b271270aa2efa7b86aa0f7f566794449fb7df"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/029.json": {
+      "bytes": 403623,
+      "sha256": "4c28727c0e87d4914e0a165c0e8938ee1bfb9fe67cc5430ef9b3a70b5dc272c1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/029.json": {
+      "bytes": 405043,
+      "sha256": "6154286ff10cb702ea0e66a153022a9393ff8f415f7115ea437059f25976d3b3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_029.json": {
+      "bytes": 57764,
+      "sha256": "a69bf850e08160a9fe91de8ec0f662987081370082fbb3a1473e3be2217e305d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/030.json": {
+      "bytes": 405706,
+      "sha256": "67b2f7cc493f7ac586afd1b31c206fb8c4f7ac7ce7bd2ac2ec4bd7cf80a07b3b"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/030.json": {
+      "bytes": 406773,
+      "sha256": "7da12abb4e95ebbe0246d49c4d9e2b39b1de217ddd7ed5f320ebc7b9d603e06a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_030.json": {
+      "bytes": 87576,
+      "sha256": "df00aea4886adb81f963a8855aff876f7732aeea52a0a493269e4076293cf93e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/031.json": {
+      "bytes": 416626,
+      "sha256": "03f606e61e7a0d151cfcac0bcb849fe07cfb70fb06e7f0c385e2ab4885c6996c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/031.json": {
+      "bytes": 417662,
+      "sha256": "314f6249d38bbea700fc0cdd5b2cf58c63032d24d31820d14f3be2619d4ccd5a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_031.json": {
+      "bytes": 82427,
+      "sha256": "e968fbf113834d157f083b44664c73791df07d729726b2e2d9cae6654993a055"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/032.json": {
+      "bytes": 405070,
+      "sha256": "feb69affc49f292fa7f9aa81bf8587e3130e5cf1b36b5109d57ab1e42b9b168c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/032.json": {
+      "bytes": 406218,
+      "sha256": "637f50f85c84615e76a72b83d91750c70b60d97a1fbcabdd965d1a193049e688"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_032.json": {
+      "bytes": 78085,
+      "sha256": "afbc14ed01cc6674c0bcc815822d456453e738a3b38de4d69d1e9e8f0c906909"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/033.json": {
+      "bytes": 411991,
+      "sha256": "0b26e656b1cb2b51112c2a10aac8ad8abcdb6e15b10d4c2138b552619847f746"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/033.json": {
+      "bytes": 413234,
+      "sha256": "f990edf61c8bfff8acec00549100f563886cc51186fff29356c6554e3f2da9a8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_033.json": {
+      "bytes": 76474,
+      "sha256": "d05080ae819e07ab623d74e812831af4e8cd7f1ea9a884b5056942f6663531d2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/034.json": {
+      "bytes": 410156,
+      "sha256": "13697b79b6e70c86ce6f148597096637c53e1e8d6b0062d672e98b7c36bb821f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/034.json": {
+      "bytes": 411779,
+      "sha256": "8c4b4a2d8d3e2c3142d869f9ebdda8a14d2aef7b429e6ae07863197bb35c1cc6"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_034.json": {
+      "bytes": 73247,
+      "sha256": "b0b63acd490da542b52956873075d3f83935636e0e515f782508364eb62426d2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/035.json": {
+      "bytes": 414996,
+      "sha256": "af09d64be82dd4321d75cc8a1c161c1cdef2d8ef7184b8a3ae7a69f359785268"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/035.json": {
+      "bytes": 416398,
+      "sha256": "fe37b898b81c32c1a6715285b7c894ad93e81b71a9b94332de2ca573d97de2e8"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_035.json": {
+      "bytes": 83368,
+      "sha256": "2df4f31c746c7423714b6ddbadbf291fea3ca4d706a50f25a6b5fb5520fee850"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/036.json": {
+      "bytes": 409896,
+      "sha256": "b32fc3a8e245fb45616c68396d572ee7a56dfed67c65a99306fccbc7f3e31f5a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/036.json": {
+      "bytes": 411965,
+      "sha256": "7607b2f740d0c3ddaa2e079482ed4f3705acf04b155d5742389821ada831a125"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_036.json": {
+      "bytes": 85342,
+      "sha256": "d70a5b9cb0c046a5f4c223a7a491c0414bf24abd82ae7942ec7a1556fe3a92eb"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/037.json": {
+      "bytes": 412961,
+      "sha256": "85cf618f41d569c161ca3100a93263f6574ccf26d84f6a3380776f95542514b0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/037.json": {
+      "bytes": 415079,
+      "sha256": "48200e49fc9a11c608297669301191c60a3b50ad85b3e4d5479d9d7353880876"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_037.json": {
+      "bytes": 98157,
+      "sha256": "659d339c128668b6bd70dd7aad00ac58069eb23801d289e1cbe0a02f5667348e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/038.json": {
+      "bytes": 414499,
+      "sha256": "59f2d7d680298ca4b528f1bf7309496a01c0487201e10fc21164577c1a793877"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/038.json": {
+      "bytes": 415510,
+      "sha256": "1703e43a211d24115d9455ab2a99fc3f6c18bb2c9efb945e4e3fe7ca423068da"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_038.json": {
+      "bytes": 82382,
+      "sha256": "6bfa7bb91e7e2e97bb0712c3de185cab5ac51b69fb705780a68c12d222e2d221"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/039.json": {
+      "bytes": 404699,
+      "sha256": "e3499e3141f23695cd385b5a0b9b769529d91aaeb2a454253b50dd2270adcb22"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/039.json": {
+      "bytes": 406233,
+      "sha256": "4d4d0547936e31e0401407a2f90f5df7383d39d594b1bde3824269d6744a10c1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_039.json": {
+      "bytes": 90844,
+      "sha256": "e04b22f1ebb724195f158545b4f14646dfb5706c8d14801b852be5c049a770fe"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/040.json": {
+      "bytes": 412024,
+      "sha256": "ed112344ce1b655192cdc9888d4644931542a59511e9640d9d989beb5814fdef"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/040.json": {
+      "bytes": 413769,
+      "sha256": "f6589e1c125329ad8a7fe837a8dba5a2157f17c02681655c27b26cc525cb4b7f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_040.json": {
+      "bytes": 80414,
+      "sha256": "e69cc21b8ecf369449afca606ce3bcfd63876215417ad76ca676db18447f424d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/041.json": {
+      "bytes": 405037,
+      "sha256": "2ae0b569a65970775efe85b92496cf684796a42b11c70acba17285a34bb6ebf0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/041.json": {
+      "bytes": 408147,
+      "sha256": "1155ed8a359c4f325e473beebca520455d0570625b98f5b2ec2086b0506647e2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_041.json": {
+      "bytes": 81759,
+      "sha256": "998125e2ad3c1ea413ca8764d787978dccfcf263b2ae7d84591e14c9ef75e358"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/042.json": {
+      "bytes": 406728,
+      "sha256": "f16f033d7c6847dbfa8a5b2cdf6360673ba4348b1b09c37a9ab111dd6b7d46ff"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/042.json": {
+      "bytes": 408240,
+      "sha256": "26c9f2b06ee22a8090308ad6b63211957d71fdc08613cce57d002f77ed936745"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_042.json": {
+      "bytes": 94072,
+      "sha256": "1bc77eea8e6f63191feaaed64c3222b5e5a9c1951060bc32250188a02e52bf6d"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/043.json": {
+      "bytes": 413647,
+      "sha256": "d0daf82359cb61e193fdb4707be2f950ddb7dddd0c7f3a772ac74265b99d9f12"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/043.json": {
+      "bytes": 414490,
+      "sha256": "b21042b808c438a3689b1dd9374222e58cb549c7984b1396c6c8aaa95c5a8601"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_043.json": {
+      "bytes": 52281,
+      "sha256": "c419be8c81f8e1b597049939e02729a70cf011a7b552ca9a69e30943f9e3b1b4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/044.json": {
+      "bytes": 412743,
+      "sha256": "902ead10bc80e5d57f8fd12d0e15d0a7c76b5539af424dd9579f33a9e94388df"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/044.json": {
+      "bytes": 414280,
+      "sha256": "94f152871961c7d7c7027636f82f5257186374cc98c54037c05c4f68bcbda4a9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_044.json": {
+      "bytes": 79455,
+      "sha256": "9920513b5265d25bfabb1dd9097d7f6b6e9c1c20c7095de9a9a6abc3656502b7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/045.json": {
+      "bytes": 406510,
+      "sha256": "3097bf6c1021948301de4627c32089a04a109603a9dcb4304dc12da1f702f6ee"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/045.json": {
+      "bytes": 407472,
+      "sha256": "6fee88477e3a434416cec89cdc01f8388a98ad877c4847d66c7779ca009cf2ef"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_045.json": {
+      "bytes": 95745,
+      "sha256": "c35d9c8a077742e7da3505a0b726f052317d103e43b565b17e31d6a58404f35e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/046.json": {
+      "bytes": 410250,
+      "sha256": "c1b3983cf7895a528c0a708e667787c0097e65b5fa2d0c609d2b4dafa148c23c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/046.json": {
+      "bytes": 412120,
+      "sha256": "cf575c0a4b7317a6cd0e0bfd1a5d280eea8792cb1cbaf3bfac388d795357f380"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_046.json": {
+      "bytes": 85243,
+      "sha256": "1df549fb81062c5c35969d022fc6662dd16f7c7d546e08321982dac4543adfc2"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/047.json": {
+      "bytes": 414095,
+      "sha256": "1dc011714b46f268a0e4ebcee03767d6c2448f4b7076e960060c25474c57c2e5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/047.json": {
+      "bytes": 415581,
+      "sha256": "a5f757bc93328a18f333ca51cf2990b17ed3713369cd35c7c44d2ec2947aa863"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_047.json": {
+      "bytes": 96148,
+      "sha256": "1ff133863bbb096546ed1bef832319fdd022ef6844daff2122a49f0d9921a675"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/048.json": {
+      "bytes": 416718,
+      "sha256": "cd1705beb18283210d50eb68f08bab9b3ad8cbdcc53bc536ad40b816f2d2cbb0"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/048.json": {
+      "bytes": 418224,
+      "sha256": "44d0ae330c0e5b77e1948c811198d52842c6544453639d64e15f875276678447"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_048.json": {
+      "bytes": 98012,
+      "sha256": "813e0fc0dda98a7d7b18a39214899e8943944a6980b3a8ba3dac4949e03ce023"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/049.json": {
+      "bytes": 404521,
+      "sha256": "1029eddc27bee5cfa695661d758b36713bcd4fe0faec388eec7a6efc578c05b1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/049.json": {
+      "bytes": 405652,
+      "sha256": "e6f0093c315ceb3b94f30bf09ddd597e5d71fda4bb1086f4548e4af8b9f91208"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_049.json": {
+      "bytes": 90309,
+      "sha256": "6f840a5a235ebdcede510ddc2871e92ebef3c53ceebefde88f2b8f88abf880e1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/050.json": {
+      "bytes": 410238,
+      "sha256": "5cdf519f5b529f229339f115fe9efdf4bffd93a51f4feedd9fc164a4b2212433"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/050.json": {
+      "bytes": 411746,
+      "sha256": "6323b358c94ff6fd3acc0414d9032a1861b31f7d7532f338ac09253f72f4b84f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_050.json": {
+      "bytes": 72632,
+      "sha256": "0e79c77c5d65fe772e13868b4594613e92bb712422c761f2cb4172dedb4c3105"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/051.json": {
+      "bytes": 414228,
+      "sha256": "4e1b2a8afb5ee8d129fed992785a3de4a6de482b437017ffac4a55588d480987"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/051.json": {
+      "bytes": 415142,
+      "sha256": "a86170ad653d3c93a39580dfd6cca8f7c218643c003b8fde9699e07104ac775c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_051.json": {
+      "bytes": 70094,
+      "sha256": "c1e59be71f749783cbfb27baa5a24885a09ed5d32ad314db451acbdb42f43208"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/052.json": {
+      "bytes": 408808,
+      "sha256": "525983808f86db606c6f4884fbc426d963ca52675af1cb6752abb1dc1a30e6c1"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/052.json": {
+      "bytes": 410428,
+      "sha256": "add4eb4a36507cb61658c168e2304da9e3b40e8c71656e0f4cea2841634e92cd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_052.json": {
+      "bytes": 82675,
+      "sha256": "859a36f3c0b0265c3e6e051414fcb6a694d19d9752bad65de0972fd104d35783"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/053.json": {
+      "bytes": 408352,
+      "sha256": "dabcb1b5a5d4e13a264f36990539dbe2240650a0f70adf5ecdc0bfc6b853596e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/053.json": {
+      "bytes": 409017,
+      "sha256": "1fb1309d49a0d3f2979da42cd960a9e8d3555d4e520d4feaa4e0b043d1cd8d6e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_053.json": {
+      "bytes": 64656,
+      "sha256": "468fcfbc181a72c4656782df51bf88889725d9cc0f497e4b68dcb1f216f5f66a"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/054.json": {
+      "bytes": 414573,
+      "sha256": "25a1c8710dc7207d6e8d0ca7b69eb2b529423ce126c6319267a828d61f6ca200"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/054.json": {
+      "bytes": 416495,
+      "sha256": "1a9229d4671cd2bb7791def1a9dddb3fec114cceda30942d0057585ede4f2210"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_054.json": {
+      "bytes": 106840,
+      "sha256": "e5cd4af7c796fbabb3b59c3907cb310ddfef8c9cd4a1cc8a59be9a5ce7361cbd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/055.json": {
+      "bytes": 409323,
+      "sha256": "fa3eed7a4c0c33d3e71b88a2b83ba3abf2eec45d9dc5494384eb1c3ac4d4fe81"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/055.json": {
+      "bytes": 410624,
+      "sha256": "f2cd7103a8e157cbc072aabaec6140a7ac5e42af1981a9b4fa220fc32decbf47"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_055.json": {
+      "bytes": 86436,
+      "sha256": "0dbfce05271daa7c69998d2ad9a183a7cf377463b5e38a2a7b744ce4499276c4"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/056.json": {
+      "bytes": 411153,
+      "sha256": "048fd70b474f8a615146ab95c024ff8861c435bc2aa4a7d292b3e9c2771e8531"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/056.json": {
+      "bytes": 411939,
+      "sha256": "92aeec6d8477f01d58d87312f1479931f92fda12a8423b2cc24af9d5788d8741"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_056.json": {
+      "bytes": 82723,
+      "sha256": "cc28e2acd908561ae76503de98f4ab0dad89bce0827b2088a8f430df2496027e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/057.json": {
+      "bytes": 403544,
+      "sha256": "2b1230e217eedf2eee66d852810c9e8a80d95ff6f48d12bf74a792c6f3276e99"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/057.json": {
+      "bytes": 404750,
+      "sha256": "688ca0f4ac77898b8e1c9c959587b9732127ab9ab4c8446a6f07e81b597ef8df"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_057.json": {
+      "bytes": 47223,
+      "sha256": "22eba63887d4847c0306c700755ab3039105232b1f96f8c1d3f1d07cefd614b3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/058.json": {
+      "bytes": 413053,
+      "sha256": "0b8b29d443b1c379e44cb497bb309b7303c1033697815a2a9d62def6e687eea7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/058.json": {
+      "bytes": 414402,
+      "sha256": "55e02010cca8177c9aa175ab9a80ac5528b4aae87cc169f464661de1615d3be9"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_058.json": {
+      "bytes": 81939,
+      "sha256": "21a777fa1e82b6353139617c5f7da7f1317b97f2c26331ea07dd113566e8df68"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/059.json": {
+      "bytes": 404050,
+      "sha256": "435326ca23efae89d55b96f7df1e657d37eae0c16c42a04ffbea5c8acbc2da39"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/059.json": {
+      "bytes": 404690,
+      "sha256": "073ebd8eb091eb2b21342fa129b4027f2502f772be8c7910c3bfe5f5c3e9f976"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_059.json": {
+      "bytes": 92120,
+      "sha256": "b44f3e9d1f16d5ae190cfaee6dc7a2330983a391ca42429d2c951f1a2ddd7bc5"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/060.json": {
+      "bytes": 408295,
+      "sha256": "3501e71a09c90cd5d889ffe815563085af1da38a7c248694b7c9e257227e28ba"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/060.json": {
+      "bytes": 410017,
+      "sha256": "d0adc92a586f59c66da843c1f88c80e71d23b9c9542a7a1788afaca5f62092d7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_060.json": {
+      "bytes": 72751,
+      "sha256": "bd040718aaa28d749f8a3480475ad5cdbd08d57a1f91db83177d3a12c02b3aaf"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/061.json": {
+      "bytes": 412423,
+      "sha256": "950d73603ab5fc13522a3a7c85860f01ae1f174cc08b8a4df086b86a3d0b9db3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/061.json": {
+      "bytes": 413668,
+      "sha256": "a474b5bb59e4d52205f0a7d31ab0e8586abc19c1f749f9a3b20f4e88bb8766e3"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_061.json": {
+      "bytes": 65860,
+      "sha256": "fddccdbf51825ee3af3cc84f1587cd285bfa6386f0e14345629fcecac6e5e91f"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/062.json": {
+      "bytes": 408555,
+      "sha256": "ef1187a5321a7d67bdc1ea93bedba6aa380973986404383a3e364d088f70756e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/062.json": {
+      "bytes": 410005,
+      "sha256": "74fc21d7ec0569885e4e33a6681248bde1345e0ada6249017eee3560ef31023e"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_062.json": {
+      "bytes": 94832,
+      "sha256": "db16d45599c91b1c295f588fe1c941419b15ea77fdb1fe54c986e151c822eb2c"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/063.json": {
+      "bytes": 405636,
+      "sha256": "438cf8e9435d23a4c980b946ec3ea684e4d7d4c8142fb0ef56f2b27f39739bcd"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/after/063.json": {
+      "bytes": 407877,
+      "sha256": "3e8bea4436151adff06ccb044c360f2d3f2177146d80d76dbaa5ac706713fc43"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/JOINT_SOFT/events/event_006/diagnostics/before/SCORING_063.json": {
+      "bytes": 98215,
+      "sha256": "469ae72a1b8c5597daa31296c3b11cab93a6ac4d9b584480af1c2ada132f5ed7"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/report/PREFIX_OUTCOMES.csv": {
+      "bytes": 2012,
+      "sha256": "013432e74aabc32e7a5296a80e3875f764b5ea510cd67023c5bc32488210ac29"
+    },
+    "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/report/PREDICTIVE_METRICS.csv": {
+      "bytes": 5632,
+      "sha256": "7770d42ab696a31ed9523e30c75385c2c55d212742829a24463e9a2c4cf66df9"
+    }
+  }
+}
