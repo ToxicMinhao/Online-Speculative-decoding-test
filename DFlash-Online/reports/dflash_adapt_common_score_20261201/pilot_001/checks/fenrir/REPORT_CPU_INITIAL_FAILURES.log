@@ -1,0 +1,20 @@
+Initial local report test run (5 tests; 0.040 s): two fixture errors and one failure.
+Native GPU experiment work: 0. No scientific settings changed.
+
+ERROR: test_candidate_only_full_publication_and_external_reference
+ERROR: test_schedule_labels_balance_and_native_failure_evidence
+Both reached experiments/repair_conditional_kl_pilot/evaluation.py line 142:
+    errors = publication_errors(activation['publication'], checkpoint)
+Then experiments/osd_components/protocol.py line 26:
+    status = receipt['native_status']
+KeyError: 'native_status'
+Cause: the new CPU mock supplied an incomplete publication receipt rather than the inherited test adapter's empty receipt. Fixed the fixture adapter and added overhead fields only to its saved activation receipts after execution; production publication validation unchanged.
+
+FAIL: test_optional_probe_never_runs_replacement_baseline_steps
+At test_report.py line 156:
+    self.assertEqual(R.read(root/'FIRST_UPDATE_PROBE.json')['status'],'failed')
+AssertionError: 'unavailable' != 'failed'
+Cause: the deliberately nonfinite test gradient generated a NaN norm in failed-probe JSON. JSON serialization refused it before saving the new failed status, leaving the earlier unavailable receipt. The report now explicitly records a nonfinite norm as its string representation before raising. Native arithmetic and qualification tolerances unchanged.
+
+The complete first-run traceback is retained in this agent's tool transcript. This file records the observed error text and causes, not a regenerated test output.
+The second local run's complete output is retained in REPORT_CPU_SECOND_ATTEMPT.log. Its sole failure was the fixture's missing historical report directory; adding the directory changes no production behavior.

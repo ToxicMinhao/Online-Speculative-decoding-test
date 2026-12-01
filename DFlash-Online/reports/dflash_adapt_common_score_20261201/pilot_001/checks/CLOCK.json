@@ -1,0 +1,46 @@
+{
+  "first_model_load_epoch": 1796158030.9624562,
+  "processes": [
+    {
+      "phase": "training_COMMON_SCORE",
+      "attempt": 0,
+      "pid": 3469078,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_common_score_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "COMMON_SCORE"
+      ],
+      "started_epoch": 1796158031.4332392,
+      "ended_epoch": 1796160244.4439645,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "evaluation",
+      "attempt": 0,
+      "pid": 3472543,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_common_score_pilot.serving",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/sealed/PLAN.json"
+      ],
+      "started_epoch": 1796160244.886549,
+      "ended_epoch": 1796161164.9590914,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e"
+      ]
+    }
+  ]
+}
