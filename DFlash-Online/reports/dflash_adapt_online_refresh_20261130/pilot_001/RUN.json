@@ -1,0 +1,126 @@
+{
+  "execution_commit": "20e0e2451242451f667d819ad47d0a52163476a8",
+  "scientific_reference": "45ea401b7ebe65c0e80b0de1634be4cdb280ba5b",
+  "root": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+  "status": "completed",
+  "parent": {
+    "ADAPT": {
+      "recovery": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/ADAPT/trainer/training_state.pt",
+      "export": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/ADAPT/trainer/events/event_003/export",
+      "recovery_bytes": 6306401307,
+      "weight_bytes": 2097259104
+    }
+  },
+  "endpoints": {
+    "BOOTSTRAP": {
+      "event": 4,
+      "checkpoint": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/BOOTSTRAP/trainer/events/event_004/export",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/BOOTSTRAP/trainer/events/event_004/training_state.pt",
+      "global_step": 512,
+      "presentations": 1024,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "BOOTSTRAP",
+        "completed_event": 4,
+        "global_step": 512,
+        "presentations": 1024,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      }
+    },
+    "FROZEN": {
+      "event": 7,
+      "checkpoint": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/FROZEN/trainer/events/event_007/export",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/FROZEN/trainer/events/event_007/training_state.pt",
+      "global_step": 896,
+      "presentations": 1792,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "FROZEN",
+        "completed_event": 7,
+        "global_step": 896,
+        "presentations": 1792,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      }
+    },
+    "ONLINE": {
+      "event": 7,
+      "checkpoint": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/ONLINE/trainer/events/event_007/export",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/ONLINE/trainer/events/event_007/training_state.pt",
+      "global_step": 896,
+      "presentations": 1792,
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "ONLINE",
+        "completed_event": 7,
+        "global_step": 896,
+        "presentations": 1792,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      }
+    }
+  },
+  "commands": {
+    "COMMANDS.json": {
+      "prepare": {
+        "command": [
+          "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+          "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online/experiments/adapt_online_refresh_pilot/prepare.py",
+          "--root",
+          "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+          "--parent-plan",
+          "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/PLAN.json",
+          "--source-manifest",
+          "/data/sources/minhao/adapt_online_refresh_source_20261130_001/SOURCE.json",
+          "--commit",
+          "20e0e2451242451f667d819ad47d0a52163476a8"
+        ],
+        "cwd": "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online",
+        "status": "completed"
+      },
+      "launches": [
+        {
+          "command": [
+            "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+            "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online/experiments/adapt_online_refresh_pilot/launch.py",
+            "--plan",
+            "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json"
+          ],
+          "cwd": "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online",
+          "resume": false
+        }
+      ],
+      "report": {
+        "call": "experiments.adapt_online_refresh_pilot.report.write_report(plan)",
+        "invoked_by": "launch",
+        "epoch": 1796094644.4838212
+      }
+    }
+  },
+  "serving_configuration": {
+    "precision": "bfloat16",
+    "attention": "fa3",
+    "greedy": true,
+    "draft_layers": 5,
+    "block_size": 16,
+    "max_new_tokens": 2048,
+    "context_limit": 4096,
+    "physical_context_length": 4112,
+    "concurrency": 1,
+    "feedback_capture": false,
+    "cuda_graphs": true
+  },
+  "configs": {
+    "ADAPT": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/ADAPT.yaml"
+  },
+  "panel": "Reused PR68/PR65 128-request OpenCode development panel and two warmups",
+  "predictor_snapshots": "P0/P5/P6/P7/P8 when successfully fitted; P8 is saved only",
+  "original_training_horizon": 7424
+}
