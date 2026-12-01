@@ -6,7 +6,7 @@ Mode: experiment-agent run/validate. Status: ANALYZED. Execution `a3b6e3d771c50c
 
 **CUMULATIVE was numerically best, but this pilot does not establish an improvement over the frozen predictor.** Keep cumulative retention as a candidate refresh option for review, but do not replace the established frozen P0 predictor on this pilot alone. CUMULATIVE saved 26 calls versus W3 and seven versus P0; both call-reduction intervals include zero, and pooled forecast improvement is unresolved. This is a favorable point estimate, not demonstrated superiority. No adoption, port, tuning or additional run is authorized by this recommendation.
 
-Only CUMULATIVE was newly trained and measured. FROZEN/P0 and ONLINE/W3 are historical PR70 references; “FROZEN” means a fixed predictor, not an untrained drafter. All three endpoints have completed event 7.
+Only CUMULATIVE was newly trained and measured. FROZEN/P0 and ONLINE/W3 are historical PR70 references; “FROZEN” means a fixed predictor, not an untrained drafter. All three endpoints have completed event 7. This is the same retained 128-request OpenCode development panel. Serving kept BF16/FA3, greedy block-16 decoding, 2,048 tokens or EOS, logical/physical context 4,096/4,112, concurrency one, capture disabled, CUDA graphs and the qualified cache policy.
 
 | Endpoint | Evidence | Verification calls | Native accepted tokens/call | Request time (s) | Native generation (s) | Cache (s) | Other (s) |
 |---|---|---:|---:|---:|---:|---:|---:|
