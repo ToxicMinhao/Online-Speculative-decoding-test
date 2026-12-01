@@ -1,0 +1,128 @@
+{
+  "status": "completed",
+  "reason": "Completed PR69 obsolete E57 rollback states; final E58 recovery/export and all compact evidence retained. New cumulative pilot depends on PR70 shared E4, not these E57 states.",
+  "entries": [
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_057/training_state.pt",
+      "bytes": 6571345919,
+      "allocated_bytes": 6571347968,
+      "inode": 189815748
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_057/training_state.pt",
+      "bytes": 6594247191,
+      "allocated_bytes": 6594248704,
+      "inode": 574546524
+    }
+  ],
+  "protected": [
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_058/training_state.pt",
+      "identity": [
+        189817978,
+        6576257791,
+        1795988040298757385
+      ]
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_058/export/model.safetensors",
+      "identity": [
+        3223520202,
+        2097259104,
+        1795988073346287925
+      ]
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/training_state.pt",
+      "identity": [
+        189817978,
+        6576257791,
+        1795988040298757385
+      ]
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_058/training_state.pt",
+      "identity": [
+        574545144,
+        6599575447,
+        1796042065299183808
+      ]
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_058/export/model.safetensors",
+      "identity": [
+        1120335739,
+        2097259104,
+        1796042098950730648
+      ]
+    },
+    {
+      "path": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/training_state.pt",
+      "identity": [
+        574545144,
+        6599575447,
+        1796042065299183808
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "arm": "TAIL",
+      "final_state_check": {
+        "status": "passed",
+        "method": "TAIL",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      },
+      "retained_event57_receipt": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/TAIL/trainer/events/event_057/RESULT.json",
+      "retained_records": 256
+    },
+    {
+      "arm": "ADAPT",
+      "final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "completed_event": 58,
+        "global_step": 7424,
+        "presentations": 14848,
+        "inherited_events": 3,
+        "new_events": 55,
+        "parent_history_unchanged": true,
+        "export_exact": true,
+        "live": {
+          "status": "passed",
+          "exact_resume": true,
+          "mismatches": [],
+          "global_step": 7424,
+          "presentations": 14848,
+          "no_rng_reset": true,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0
+        }
+      },
+      "retained_event57_receipt": "/data/sources/minhao/runs/dflash_tail_adapt_confirmation_20261128/confirm_001/arms/ADAPT/trainer/events/event_057/RESULT.json",
+      "retained_records": 256
+    }
+  ],
+  "free_before_bytes": 427954434048,
+  "visibility": "No GPU processes and no matching descriptors in visible container /proc; host-external processes not enumerated.",
+  "lost_capability": "Direct optimizer/RNG resume from PR69 TAIL57/ADAPT57. Deleted states are not archived.",
+  "free_after_bytes": 441120002048,
+  "retired_allocated_bytes": 13165596672,
+  "protected_unchanged": true
+}

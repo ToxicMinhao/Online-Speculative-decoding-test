@@ -232,9 +232,15 @@ class WarmRefreshTrainer(WarmContinuationTrainer):
         install_predictor(self.bundle.model, model)
         self.predictor_model, self.predictor_version = deepcopy(model), version
 
+    def event_numbers(self):
+        return arm_events(self.experiment_arm)
+
+    def _validate_boundary_metadata(self, state, completed_event):
+        return validate_boundary_metadata(state, self, completed_event)
+
     def _prepare_event(self, event_id, feature_paths, passes):
         number = len(self.events) + 1
-        if (number not in arm_events(self.experiment_arm) or event_id != f'event_{number:03d}'
+        if (number not in self.event_numbers() or event_id != f'event_{number:03d}'
                 or passes != 2 or len(feature_paths) != 128
                 or (self.global_step, self.presentations) != ((number-1)*128, (number-1)*256)):
             raise ValueError('Require the next authorized 128-response/two-pass event')
@@ -255,7 +261,7 @@ class WarmRefreshTrainer(WarmContinuationTrainer):
         state = SpecForgeEventTrainer._checkpoint_state(self, event)
         state.update(experiment_arm=self.experiment_arm, predictor_version=self.predictor_version,
             predictor_model=deepcopy(self.predictor_model))
-        validate_boundary_metadata(state, self, len(self.events) + 1)
+        self._validate_boundary_metadata(state, len(self.events) + 1)
         return state
 
     def train_event(self, event_id, feature_paths, passes=2):
@@ -267,7 +273,7 @@ class WarmRefreshTrainer(WarmContinuationTrainer):
     def verify_boundary(self, export_path=None):
         with preserve_rng():
             state = torch.load(self.latest, map_location='cpu', weights_only=False, mmap=True)
-            result = validate_boundary_metadata(state, self, len(self.events))
+            result = self._validate_boundary_metadata(state, len(self.events))
             validate_finite_state(state, self)
             mismatch = native.differences(scientific_state(native.live_state(self)), scientific_state(state))
             if mismatch:

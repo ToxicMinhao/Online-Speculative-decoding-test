@@ -70,15 +70,16 @@ def completed_readout(path, function, *args, **kwargs):
     return function(*args, **kwargs)
 
 
-def publish_history(event, record, history, bucket, path):
+def publish_history(event, record, history, bucket, path, *, history_type=None):
     """One atomic receipt binds the next model and post-insertion rolling buffer."""
     from .predictor import PredictorHistory
+    history_type = history_type or PredictorHistory
     path = Path(path)
     if path.exists():
         published = read(path)
         if published['event'] != event or published['deployed_version'] != record['predictor_version']:
             raise ValueError('Predictor publication belongs to another completed event')
-        restored = PredictorHistory.from_dict(published['history'])
+        restored = history_type.from_dict(published['history'])
         # complete_event is idempotent for the identical bucket and rejects a
         # conflicting duplicate; it does not refit an already inserted event.
         restored.complete_event(event, bucket)
@@ -224,18 +225,27 @@ def run_arm(plan, arm, *, resume=False):
         return _run_arm(plan, arm, resume=resume)
 
 
-def _run_arm(plan, arm, *, resume=False):
+def _run_arm(plan, arm, *, resume=False, continuation=None):
     from .readout import seal_bindings, read_boundary, complete_transition
     from .runtime import boundary
 
-    events = arm_events(arm)
+    # Optional continuation keeps the qualified loop, receipt phases and
+    # cleanup unchanged while explicitly supplying a different warm origin.
+    events = continuation.events if continuation is not None else arm_events(arm)
+    initial_boundary = continuation.initial_boundary if continuation is not None else _initial_boundary
+    load_history = continuation.load_history if continuation is not None else _load_history
+    trainer_type = continuation.trainer if continuation is not None else WarmRefreshTrainer
+    history_type = continuation.history_type if continuation is not None else None
+    refresh_predictor = continuation.refresh if continuation is not None else arm == 'ONLINE'
+    if continuation is not None:
+        boundary = continuation.boundary
     root, base = Path(plan['root']), Path(plan['root'])/'arms'/arm
     base.mkdir(parents=True, exist_ok=resume)
     previous = read(base/'STATUS.json') if resume and (base/'STATUS.json').exists() else {}
     if previous.get('status') == 'completed':
         return previous
-    origin = _initial_boundary(plan, arm)
-    history = _load_history(plan, arm, previous)
+    origin = initial_boundary(plan, arm)
+    history = load_history(plan, arm, previous)
     p0 = read(plan['discount_model'])
     completed = previous.get('events_completed', origin['event'])
     current_export = previous.get('checkpoint', origin['export'])
@@ -262,7 +272,7 @@ def _run_arm(plan, arm, *, resume=False):
             previous.update(events_completed=completed, checkpoint=current_export,
                 recovery=recovery, global_step=completed*128, presentations=completed*256,
                 history_publication=pending.get('history_publication', previous.get('history_publication')))
-            history = _load_history(plan, arm, previous)
+            history = load_history(plan, arm, previous)
             pending = None
     loaded_event = pending['event'] if pending and phase_at_least(pending, 'trained') else completed
     model = p0 if arm in ('BOOTSTRAP', 'FROZEN') else history.model
@@ -290,7 +300,7 @@ def _run_arm(plan, arm, *, resume=False):
         backend = create_backend(plan, base/'native'/f'load_{attempt:03d}')
         progress['backend_loading_s'] = previous.get('backend_loading_s', 0.) + backend.loading_s
         loading = time.perf_counter()
-        trainer = WarmRefreshTrainer(plan, arm, base/'trainer', resume_state=recovery,
+        trainer = trainer_type(plan, arm, base/'trainer', resume_state=recovery,
             completed_event=loaded_event, predictor_model=model, predictor_version=version, adam_ledger=ledger)
         progress['trainer_loading_s'] = previous.get('trainer_loading_s', 0.) + time.perf_counter()-loading
         progress['activation'] = check_publication(backend, current_export, base/f'ACTIVATION_LOAD_{attempt:03d}.json')
@@ -391,7 +401,7 @@ def _run_arm(plan, arm, *, resume=False):
             publication_path = event_root/'PREDICTOR_PUBLICATION.json'
             if arm != 'FROZEN':
                 history, publication = publish_history(event, record, history,
-                    read(event_root/'TRANSITION.json'), publication_path)
+                    read(event_root/'TRANSITION.json'), publication_path, history_type=history_type)
                 write_json(event_root/f'PREDICTOR_AFTER_{event:03d}.json', history.model)
                 record['history_publication'] = str(publication_path)
             if not phase_at_least(record, 'predictor_published'):
@@ -412,7 +422,7 @@ def _run_arm(plan, arm, *, resume=False):
             _retire_features(plan, event_root, record)
             _retire_predecessor(plan, base, record)
             current_export, recovery = record['boundary']['export'], record['boundary']['state']
-            if arm == 'ONLINE':
+            if refresh_predictor:
                 trainer.replace_predictor(history.model, history.version)
             completed = event
             event_cost = event_costs(event_root, record)
