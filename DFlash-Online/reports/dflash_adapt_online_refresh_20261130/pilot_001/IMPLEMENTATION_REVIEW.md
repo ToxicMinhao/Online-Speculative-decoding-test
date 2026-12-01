@@ -41,3 +41,7 @@ Resource forecast: about 3 hours raw, 4.5 hours planning allowance; the precise
 remaining estimate will follow actual progress. Peak storage includes recovery
 and export overlap plus one feedback-feature window, with the 400 GB reserve.
 Graduate, OnlineSpec, prior experiment artifacts and settings remain unchanged.
+
+## Final execution addendum
+
+The pre-execution pending statements above are historical. The unchanged source `20e0e2451242451f667d819ad47d0a52163476a8` completed the full fixed pilot with exit0. Both final event-7 states and all 792 serving executions passed the required checks. See [final report](REPORT.md), [native receipt review](NATIVE_RECEIPT_REVIEW.json), and [final arithmetic audit](FINAL_AUDIT.md). The fixed pilot rule retains original-P0 frozen ADAPT; no larger run or Graduate integration followed.

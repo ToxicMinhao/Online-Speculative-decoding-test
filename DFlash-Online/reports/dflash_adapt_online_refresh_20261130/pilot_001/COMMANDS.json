@@ -1,0 +1,37 @@
+{
+  "COMMANDS.json": {
+    "prepare": {
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online/experiments/adapt_online_refresh_pilot/prepare.py",
+        "--root",
+        "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+        "--parent-plan",
+        "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/sealed/PLAN.json",
+        "--source-manifest",
+        "/data/sources/minhao/adapt_online_refresh_source_20261130_001/SOURCE.json",
+        "--commit",
+        "20e0e2451242451f667d819ad47d0a52163476a8"
+      ],
+      "cwd": "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online",
+      "status": "completed"
+    },
+    "launches": [
+      {
+        "command": [
+          "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+          "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online/experiments/adapt_online_refresh_pilot/launch.py",
+          "--plan",
+          "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json"
+        ],
+        "cwd": "/data/sources/minhao/adapt_online_refresh_source_20261130_001/DFlash-Online",
+        "resume": false
+      }
+    ],
+    "report": {
+      "call": "experiments.adapt_online_refresh_pilot.report.write_report(plan)",
+      "invoked_by": "launch",
+      "epoch": 1796094644.4838212
+    }
+  }
+}

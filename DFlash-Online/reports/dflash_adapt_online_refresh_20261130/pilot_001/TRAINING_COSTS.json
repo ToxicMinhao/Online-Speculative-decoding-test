@@ -1,0 +1,463 @@
+{
+  "BOOTSTRAP": {
+    "worker_wall_s": 1150.3766334541142,
+    "backend_loading_s": 19.75715558975935,
+    "trainer_loading_s": 46.07369817793369,
+    "events": [
+      {
+        "event": 4,
+        "predictor_version": "P0",
+        "training": {
+          "training_s": 670.6740460507572,
+          "checkpoint_save_s": 18.758050050586462,
+          "export_s": 15.571400441229343,
+          "event_wall_s_before_commit": 714.8279750905931
+        },
+        "collection_s": 222.0776398330927,
+        "teacher_preparation_s": 8.923905957490206,
+        "feature_persistence_s": 10.912184298038483,
+        "readout_before": 12.925114683806896,
+        "readout_after": 10.487519279122353,
+        "refresh": {
+          "completed_event": 4,
+          "for_event": 5,
+          "requested_version": "P5",
+          "previous_version": "P0",
+          "version": "P5",
+          "status": "fitted",
+          "fit_history": [
+            "D0",
+            "D4"
+          ],
+          "bucket_identity": "de982cfbad6dfb19d2d94716711becc15d757b5ed08f5760179ec2822e4ec937",
+          "fit_wall_s": 0.013329766690731049,
+          "fit": {
+            "status": "fitted",
+            "cohort": {
+              "rows": 3200,
+              "blocks": 1350,
+              "responses": 192
+            },
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 35,
+            "training_prevalence": 0.429457762668328,
+            "objective": 0.5668037642149457,
+            "gradient_max_abs": 1.1510665896960134e-07,
+            "wall_s": 0.013329766690731049
+          }
+        }
+      }
+    ],
+    "final_state_check": {
+      "status": "passed",
+      "method": "ADAPT",
+      "experiment_arm": "BOOTSTRAP",
+      "completed_event": 4,
+      "global_step": 512,
+      "presentations": 1024,
+      "parent_history_unchanged": true,
+      "export_exact": true,
+      "live_scientific_state_exact": true
+    },
+    "startup": {
+      "status": "completed",
+      "optimizer_steps": 0,
+      "physical_work": {
+        "counts": {
+          "draft_forwards": 2,
+          "layer_forwards": 10,
+          "objective_chunks": 208,
+          "vocabulary_head_calls": 416,
+          "response_forwards": 2,
+          "backwards_attempted": 2,
+          "backwards_completed": 2
+        },
+        "response_observations": 2,
+        "optimizer_window_observations": 0
+      },
+      "wall_s": 42.35327962040901,
+      "work": {
+        "attempts": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "completed": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "unknown": {
+          "response_forwards": 0,
+          "response_backwards": 0,
+          "optimizer_steps": 0
+        }
+      }
+    },
+    "physical_work": {
+      "attempted": {
+        "production.feedback_generation": 128,
+        "production.teacher_preparation": 128,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.diagnostic_response_forward": 128,
+        "production.response_forward": 256,
+        "production.response_backward": 256,
+        "production.presentation": 256,
+        "production.adam": 128
+      },
+      "completed": {
+        "production.feedback_generation": 128,
+        "production.teacher_preparation": 128,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.diagnostic_response_forward": 128,
+        "production.response_forward": 256,
+        "production.response_backward": 256,
+        "production.presentation": 256,
+        "production.adam": 128
+      },
+      "failures": [],
+      "separately_observed_work": [],
+      "reconciled_failures": [],
+      "unresolved": []
+    }
+  },
+  "FROZEN": {
+    "worker_wall_s": 3028.639734815806,
+    "backend_loading_s": 19.50666866451502,
+    "trainer_loading_s": 54.19870162755251,
+    "events": [
+      {
+        "event": 5,
+        "predictor_version": "P0",
+        "training": {
+          "training_s": 660.7679459899664,
+          "checkpoint_save_s": 18.382399152964354,
+          "export_s": 14.656327661126852,
+          "event_wall_s_before_commit": 703.3622918613255
+        },
+        "collection_s": 215.13537583872676,
+        "teacher_preparation_s": 8.999259237200022,
+        "feature_persistence_s": 10.624209247529507
+      },
+      {
+        "event": 6,
+        "predictor_version": "P0",
+        "training": {
+          "training_s": 666.3310740590096,
+          "checkpoint_save_s": 18.85020199790597,
+          "export_s": 14.766009408980608,
+          "event_wall_s_before_commit": 709.7530475482345
+        },
+        "collection_s": 221.05922961607575,
+        "teacher_preparation_s": 8.776738502085209,
+        "feature_persistence_s": 10.571370415389538
+      },
+      {
+        "event": 7,
+        "predictor_version": "P0",
+        "training": {
+          "training_s": 642.1690064705908,
+          "checkpoint_save_s": 19.14172513410449,
+          "export_s": 13.370654109865427,
+          "event_wall_s_before_commit": 683.814360935241
+        },
+        "collection_s": 209.62468682602048,
+        "teacher_preparation_s": 8.475213009864092,
+        "feature_persistence_s": 10.257776580750942
+      }
+    ],
+    "final_state_check": {
+      "status": "passed",
+      "method": "ADAPT",
+      "experiment_arm": "FROZEN",
+      "completed_event": 7,
+      "global_step": 896,
+      "presentations": 1792,
+      "parent_history_unchanged": true,
+      "export_exact": true,
+      "live_scientific_state_exact": true
+    },
+    "startup": {
+      "status": "completed",
+      "optimizer_steps": 0,
+      "physical_work": {
+        "counts": {
+          "draft_forwards": 2,
+          "layer_forwards": 10,
+          "objective_chunks": 192,
+          "vocabulary_head_calls": 384,
+          "response_forwards": 2,
+          "backwards_attempted": 2,
+          "backwards_completed": 2
+        },
+        "response_observations": 2,
+        "optimizer_window_observations": 0
+      },
+      "wall_s": 49.443275175988674,
+      "work": {
+        "attempts": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "completed": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "unknown": {
+          "response_forwards": 0,
+          "response_backwards": 0,
+          "optimizer_steps": 0
+        }
+      }
+    },
+    "physical_work": {
+      "attempted": {
+        "production.feedback_generation": 384,
+        "production.teacher_preparation": 384,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.response_forward": 768,
+        "production.response_backward": 768,
+        "production.presentation": 768,
+        "production.adam": 384
+      },
+      "completed": {
+        "production.feedback_generation": 384,
+        "production.teacher_preparation": 384,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.response_forward": 768,
+        "production.response_backward": 768,
+        "production.presentation": 768,
+        "production.adam": 384
+      },
+      "failures": [],
+      "separately_observed_work": [],
+      "reconciled_failures": [],
+      "unresolved": []
+    }
+  },
+  "ONLINE": {
+    "worker_wall_s": 3116.555793773383,
+    "backend_loading_s": 19.5068723782897,
+    "trainer_loading_s": 52.86303061619401,
+    "events": [
+      {
+        "event": 5,
+        "predictor_version": "P5",
+        "training": {
+          "training_s": 670.426001816988,
+          "checkpoint_save_s": 18.63983555138111,
+          "export_s": 12.777794618159533,
+          "event_wall_s_before_commit": 711.4110401161015
+        },
+        "collection_s": 215.37956889346242,
+        "teacher_preparation_s": 9.034298229962587,
+        "feature_persistence_s": 10.76291712000966,
+        "readout_before": 13.006487730890512,
+        "readout_after": 10.491004072129726,
+        "refresh": {
+          "completed_event": 5,
+          "for_event": 6,
+          "requested_version": "P6",
+          "previous_version": "P5",
+          "version": "P6",
+          "status": "fitted",
+          "fit_history": [
+            "D0",
+            "D4",
+            "D5"
+          ],
+          "bucket_identity": "34da6ccd8e0668bddf0473d725eaa47d6af39bed9da5d11fca26e427dcb4b1d4",
+          "fit_wall_s": 0.01815183460712433,
+          "fit": {
+            "status": "fitted",
+            "cohort": {
+              "rows": 4316,
+              "blocks": 1779,
+              "responses": 255
+            },
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 41,
+            "training_prevalence": 0.4313956013813623,
+            "objective": 0.5673644937836707,
+            "gradient_max_abs": 1.3489781903395755e-07,
+            "wall_s": 0.01815183460712433
+          }
+        }
+      },
+      {
+        "event": 6,
+        "predictor_version": "P6",
+        "training": {
+          "training_s": 672.0641885139048,
+          "checkpoint_save_s": 18.885945431888103,
+          "export_s": 14.914115570485592,
+          "event_wall_s_before_commit": 715.3873707056046
+        },
+        "collection_s": 221.2611174620688,
+        "teacher_preparation_s": 8.742984622716904,
+        "feature_persistence_s": 10.686676669865847,
+        "readout_before": 11.757384862750769,
+        "readout_after": 10.569028541445732,
+        "refresh": {
+          "completed_event": 6,
+          "for_event": 7,
+          "requested_version": "P7",
+          "previous_version": "P6",
+          "version": "P7",
+          "status": "fitted",
+          "fit_history": [
+            "D4",
+            "D5",
+            "D6"
+          ],
+          "bucket_identity": "6ce170c331d255ef96b98165a5eff5a656d1fbec9d7d0c6d737cae44959848ca",
+          "fit_wall_s": 0.012331340461969376,
+          "fit": {
+            "status": "fitted",
+            "cohort": {
+              "rows": 3033,
+              "blocks": 1272,
+              "responses": 191
+            },
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 34,
+            "training_prevalence": 0.44482584673653003,
+            "objective": 0.5531101868253957,
+            "gradient_max_abs": 1.9007432761793661e-07,
+            "wall_s": 0.012331340461969376
+          }
+        }
+      },
+      {
+        "event": 7,
+        "predictor_version": "P7",
+        "training": {
+          "training_s": 651.5663100518286,
+          "checkpoint_save_s": 19.210767783224583,
+          "export_s": 14.027365174144506,
+          "event_wall_s_before_commit": 694.1172474250197
+        },
+        "collection_s": 209.92301106452942,
+        "teacher_preparation_s": 8.498015433549881,
+        "feature_persistence_s": 10.299852561205626,
+        "readout_before": 11.782782334834337,
+        "readout_after": 10.49880976229906,
+        "refresh": {
+          "completed_event": 7,
+          "for_event": 8,
+          "requested_version": "P8",
+          "previous_version": "P7",
+          "version": "P8",
+          "status": "fitted",
+          "fit_history": [
+            "D5",
+            "D6",
+            "D7"
+          ],
+          "bucket_identity": "949c460c06faf6667cdb3471b9315e587f98a13af1d6f0900821115a370442ce",
+          "fit_wall_s": 0.011443275958299637,
+          "fit": {
+            "status": "fitted",
+            "cohort": {
+              "rows": 3016,
+              "blocks": 1246,
+              "responses": 189
+            },
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "iterations": 31,
+            "training_prevalence": 0.4441640718631144,
+            "objective": 0.5364520146965545,
+            "gradient_max_abs": 2.013990838321231e-07,
+            "wall_s": 0.011443275958299637
+          }
+        }
+      }
+    ],
+    "final_state_check": {
+      "status": "passed",
+      "method": "ADAPT",
+      "experiment_arm": "ONLINE",
+      "completed_event": 7,
+      "global_step": 896,
+      "presentations": 1792,
+      "parent_history_unchanged": true,
+      "export_exact": true,
+      "live_scientific_state_exact": true
+    },
+    "startup": {
+      "status": "completed",
+      "optimizer_steps": 0,
+      "physical_work": {
+        "counts": {
+          "draft_forwards": 2,
+          "layer_forwards": 10,
+          "objective_chunks": 192,
+          "vocabulary_head_calls": 384,
+          "response_forwards": 2,
+          "backwards_attempted": 2,
+          "backwards_completed": 2
+        },
+        "response_observations": 2,
+        "optimizer_window_observations": 0
+      },
+      "wall_s": 38.832983288913965,
+      "work": {
+        "attempts": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "completed": {
+          "response_forwards": 2,
+          "response_backwards": 2,
+          "optimizer_steps": 0
+        },
+        "unknown": {
+          "response_forwards": 0,
+          "response_backwards": 0,
+          "optimizer_steps": 0
+        }
+      }
+    },
+    "physical_work": {
+      "attempted": {
+        "production.feedback_generation": 384,
+        "production.teacher_preparation": 384,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.diagnostic_response_forward": 384,
+        "production.response_forward": 768,
+        "production.response_backward": 768,
+        "production.presentation": 768,
+        "production.adam": 384
+      },
+      "completed": {
+        "production.feedback_generation": 384,
+        "production.teacher_preparation": 384,
+        "startup.response_forward": 2,
+        "startup.response_backward": 2,
+        "startup.adam": 0,
+        "production.diagnostic_response_forward": 384,
+        "production.response_forward": 768,
+        "production.response_backward": 768,
+        "production.presentation": 768,
+        "production.adam": 384
+      },
+      "failures": [],
+      "separately_observed_work": [],
+      "reconciled_failures": [],
+      "unresolved": []
+    }
+  }
+}

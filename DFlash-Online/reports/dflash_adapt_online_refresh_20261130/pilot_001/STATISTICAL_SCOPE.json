@@ -1,0 +1,42 @@
+{
+  "status": "ANALYZED",
+  "fallacy_types_checked": 11,
+  "checks": {
+    "Simpson": {
+      "per_event_log_loss_improvement": [
+        0.0007310552763987555,
+        0.005059438300599731,
+        -0.003126083241814376
+      ],
+      "pooled": {
+        "log_loss": {
+          "value": 0.0009314464161852509,
+          "ci95": [
+            -0.004448475087017688,
+            0.0065342167513808246
+          ],
+          "status": "descriptive_unadjusted"
+        },
+        "brier": {
+          "value": 0.0003481079665365166,
+          "ci95": [
+            -0.0020388449220753177,
+            0.002787658899410151
+          ],
+          "status": "descriptive_unadjusted"
+        }
+      }
+    },
+    "ecological": "Claims restricted to this request panel and recorded response cohorts",
+    "selection_Berkson": "Reused development panel and HIGH eligibility restrict generalization",
+    "collider": "Eligibility derived only from pre-event state, not future labels",
+    "base_rate": "Weighted label prevalence and mean probabilities reported per event and pooled",
+    "regression_to_mean": "No improvement attributed to selected difficult blocks alone",
+    "survivorship": "All scheduled valid serving and zero-anchor diagnostic responses retained; failed work separately retained",
+    "look_elsewhere": "All planned per-event/pooled primary and secondary metrics reported; intervals descriptive, no significance search",
+    "forking_paths": "Fixed W=3, feature set, endpoint7, seeds, threshold and weights; no tuning",
+    "causation": "Forecast/allocation observations do not establish causal repair value",
+    "reverse_causality": "Probabilities saved before128 drafter updates; labels assessed before next-event fit"
+  },
+  "uncertainty": "95% intervals conditional on one adaptive trajectory; no multiplicity-adjusted joint inference or seed robustness claim"
+}

@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "elapsed_s": 8253.04070520401,
+  "occupied_card_s": 15582.527490854263,
+  "processes": [
+    {
+      "phase": "training_BOOTSTRAP",
+      "attempt": 0,
+      "pid": 3371212,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_online_refresh_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "BOOTSTRAP"
+      ],
+      "started_epoch": 1796086391.5154872,
+      "ended_epoch": 1796087552.7835305,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "training_FROZEN",
+      "attempt": 0,
+      "pid": 3373917,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_online_refresh_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "FROZEN"
+      ],
+      "started_epoch": 1796087553.2060459,
+      "ended_epoch": 1796090597.3530724,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "training_ONLINE",
+      "attempt": 0,
+      "pid": 3380304,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_online_refresh_pilot.campaign",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json",
+        "--arm",
+        "ONLINE"
+      ],
+      "started_epoch": 1796090597.7911787,
+      "ended_epoch": 1796093723.6069257,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+        "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+      ]
+    },
+    {
+      "phase": "evaluation",
+      "attempt": 0,
+      "pid": 3387603,
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "-u",
+        "-m",
+        "experiments.adapt_online_refresh_pilot.serving",
+        "--plan",
+        "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/sealed/PLAN.json"
+      ],
+      "started_epoch": 1796093724.063328,
+      "ended_epoch": 1796094644.1291852,
+      "exit_code": 0,
+      "physical_gpus": [
+        "GPU-9986735a-3e68-d1bd-5998-9634ef24341e"
+      ]
+    }
+  ],
+  "scope": "Nested phase timers are not added to occupied-card totals"
+}

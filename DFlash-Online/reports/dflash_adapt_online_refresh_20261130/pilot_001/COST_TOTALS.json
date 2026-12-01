@@ -1,0 +1,39 @@
+{
+  "by_physical_arm": {
+    "BOOTSTRAP": {
+      "training_s": 670.6740460507572,
+      "collection_s": 222.0776398330927,
+      "teacher_preparation_s": 8.923905957490206,
+      "feature_persistence_s": 10.912184298038483,
+      "readout_before_s": 12.925114683806896,
+      "readout_after_s": 10.487519279122353,
+      "fit_s": 0.013329766690731049
+    },
+    "FROZEN": {
+      "training_s": 1969.2680265195668,
+      "collection_s": 645.819292280823,
+      "teacher_preparation_s": 26.251210749149323,
+      "feature_persistence_s": 31.453356243669987,
+      "readout_before_s": 0.0,
+      "readout_after_s": 0.0,
+      "fit_s": 0.0
+    },
+    "ONLINE": {
+      "training_s": 1994.0565003827214,
+      "collection_s": 646.5636974200606,
+      "teacher_preparation_s": 26.275298286229372,
+      "feature_persistence_s": 31.749446351081133,
+      "readout_before_s": 36.54665492847562,
+      "readout_after_s": 31.55884237587452,
+      "fit_s": 0.04192645102739334
+    }
+  },
+  "added": {
+    "readout_s": 91.51813126727939,
+    "fitting_s": 0.05525621771812439,
+    "online_minus_frozen_training_s": 24.78847386315465,
+    "online_minus_frozen_worker_s": 87.91605895757675,
+    "serving_phase_wall_s": 910.6012751571834,
+    "scope": "Readout includes scoring; fitting separate; shared bootstrap counted once; no training-inclusive speedup"
+  }
+}

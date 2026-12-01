@@ -1,0 +1,198 @@
+{
+  "status": "complete",
+  "requests": 128,
+  "totals": {
+    "FROZEN": {
+      "request_latency_s": 130.78657667463023,
+      "native_generate_s": 126.97873703266183,
+      "cache_maintenance_s": 0.05728231370449066,
+      "residual_s": 3.7505573282639184,
+      "output_tokens": 50226.0,
+      "verification_calls": 7351.0,
+      "accepted_draft_tokens": 42870.0,
+      "native_accepted_draft_tokens": 42747.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.815127193579105,
+      "stop_clipped_accepted_per_call": 5.831859610937287,
+      "committed_per_call": 6.815127193579105,
+      "repeat_totals": {
+        "request_latency_s": [
+          130.6128187328577,
+          130.87337320670485,
+          130.87353808432817
+        ],
+        "native_generate_s": [
+          126.80700401589274,
+          127.06743985787034,
+          127.06176722422242
+        ],
+        "cache_maintenance_s": [
+          0.056223150342702866,
+          0.05699973180890083,
+          0.058624058961868286
+        ],
+        "residual_s": [
+          3.7495915666222572,
+          3.748933617025614,
+          3.7531468011438847
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    },
+    "ONLINE": {
+      "request_latency_s": 131.04470446457466,
+      "native_generate_s": 127.36676405742764,
+      "cache_maintenance_s": 0.057182300835847855,
+      "residual_s": 3.620758106311162,
+      "output_tokens": 50226.0,
+      "verification_calls": 7370.0,
+      "accepted_draft_tokens": 42852.0,
+      "native_accepted_draft_tokens": 42728.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.797557666214383,
+      "stop_clipped_accepted_per_call": 5.81438263229308,
+      "committed_per_call": 6.797557666214383,
+      "repeat_totals": {
+        "request_latency_s": [
+          131.0258105508983,
+          131.0229907631874,
+          131.08531207963824
+        ],
+        "native_generate_s": [
+          127.36407454684377,
+          127.33759627491236,
+          127.39862135052681
+        ],
+        "cache_maintenance_s": [
+          0.05675644800066948,
+          0.05604380741715431,
+          0.05874664708971977
+        ],
+        "residual_s": [
+          3.604979556053877,
+          3.629350680857897,
+          3.6279440820217133
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    }
+  },
+  "contrasts": {
+    "ONLINE_vs_FROZEN": {
+      "candidate": "ONLINE",
+      "baseline": "FROZEN",
+      "request_latency_s_degradation_pct": {
+        "value": 0.1973656597699769,
+        "ci95": [
+          -0.38275952617646103,
+          0.7834303765234933
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": 0.3055842527918795,
+        "ci95": [
+          -0.2572817458534077,
+          0.8825986419534588
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -0.17459641933941228,
+        "ci95": [
+          -1.7599831126042365,
+          1.5048092488139257
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "residual_s_degradation_pct": {
+        "value": -3.460798238560414,
+        "ci95": [
+          -7.593536277891237,
+          -0.19591430935669987
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": -0.2584682356141954,
+        "ci95": [
+          -0.8454248184756857,
+          0.3175919471717074
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 44,
+      "regressions": 57,
+      "ties": 27,
+      "gross_calls_saved": 84,
+      "gross_calls_added": 103,
+      "net_calls_saved": -19,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 52,
+          "regressions": 76,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 52,
+          "regressions": 76,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 73,
+          "regressions": 55,
+          "ties": 0
+        },
+        "residual_s": {
+          "wins": 54,
+          "regressions": 74,
+          "ties": 0
+        }
+      },
+      "native_accepted_per_call_difference": {
+        "value": -0.017569527364722504,
+        "ci95": [
+          -0.05774695801482925,
+          0.021673738818534693
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    }
+  },
+  "generation_accounting": {
+    "scored": 768,
+    "warmups": 24,
+    "activations": 12,
+    "completed": 792,
+    "valid": 792
+  },
+  "bootstrap": {
+    "seed": 20261130,
+    "generator": "PCG64",
+    "draws": 10000,
+    "unit": "paired whole request",
+    "shared_across_metrics": true,
+    "draw_sha256": "d47b1f791cf0acea3c825e0d60c147627918950482c848b480ec5791f5e5ad2a",
+    "percentiles": "linear 2.5/97.5; average all three repeats within each request"
+  },
+  "timing_scope": "Reused development panel; residual=request-native-cache, no clipping; counts use one trajectory",
+  "decision": {
+    "selected": "FROZEN",
+    "observed_rule_met": false,
+    "observed_degradation_pct": 0.1973656597699769,
+    "threshold_pct": 0.1,
+    "prospective_log_loss_improvement": 0.0009314464161852509,
+    "allocation_l1": 0.26183150708675385,
+    "eligible_observations_and_deployed_refresh_available": true,
+    "degradation_bound_supported": false,
+    "speed_improvement_supported": false,
+    "criterion": "Unrounded observed D_request <= +0.1%, positive prospective pooled log-loss improvement, and nonzero deployed allocation movement; otherwise retain frozen ADAPT",
+    "limitation": "One trajectory on a reused development panel; intervals are descriptive, not extra selection gates or causal repair evidence"
+  }
+}

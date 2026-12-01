@@ -1,0 +1,264 @@
+{
+  "status": "passed",
+  "execution_commit": "20e0e2451242451f667d819ad47d0a52163476a8",
+  "checks": {
+    "BOOTSTRAP_exact_resume": true,
+    "BOOTSTRAP_exact_startup_restore": true,
+    "BOOTSTRAP_startup_budget": true,
+    "FROZEN_exact_resume": true,
+    "FROZEN_exact_startup_restore": true,
+    "FROZEN_startup_budget": true,
+    "ONLINE_exact_resume": true,
+    "ONLINE_exact_startup_restore": true,
+    "ONLINE_startup_budget": true,
+    "792_native_validator_passes": true,
+    "same_physical_gpu": true,
+    "quiet_timed_boundaries": true,
+    "all_endpoint_publications_match": true,
+    "postflight_idle": true,
+    "400GB_reserve_postflight": true,
+    "retirements_completed": true,
+    "retirements_within_pilot": true,
+    "retirement_receipt_reserve": true
+  },
+  "resume_and_startup": {
+    "BOOTSTRAP": {
+      "resume": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "BOOTSTRAP",
+        "restored_from": "/data/sources/minhao/runs/dflash_adaptive_continuation_20261128/pilot_001/arms/ADAPT/trainer/training_state.pt",
+        "original_parent": {
+          "status": "passed",
+          "arm": "K",
+          "completed_event": 3,
+          "global_step": 384,
+          "presentations": 768,
+          "adam_state_entries": 58,
+          "cuda_rng_states": 1,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0,
+          "method": "ADAPT",
+          "immutable_parent_history": true
+        },
+        "global_step": 384,
+        "presentations": 768,
+        "completed_event": 3,
+        "optimizer_reset": false,
+        "training_rng_restored": true,
+        "parent_history_unchanged": true,
+        "exact_weights_optimizer_rng_counters_history": true,
+        "predictor_version": "P0"
+      },
+      "startup": {
+        "status": "completed",
+        "optimizer_steps": 0,
+        "physical_work": {
+          "counts": {
+            "draft_forwards": 2,
+            "layer_forwards": 10,
+            "objective_chunks": 208,
+            "vocabulary_head_calls": 416,
+            "response_forwards": 2,
+            "backwards_attempted": 2,
+            "backwards_completed": 2
+          },
+          "response_observations": 2,
+          "optimizer_window_observations": 0
+        },
+        "wall_s": 42.35327962040901,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "restoration_summary": {
+        "exact_equal": true,
+        "compared_tensors": 239,
+        "compared_coordinates": 3145885306,
+        "tensor_differences": [],
+        "metadata_differences": []
+      }
+    },
+    "FROZEN": {
+      "resume": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "FROZEN",
+        "restored_from": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/BOOTSTRAP/trainer/events/event_004/training_state.pt",
+        "original_parent": {
+          "status": "passed",
+          "arm": "K",
+          "completed_event": 3,
+          "global_step": 384,
+          "presentations": 768,
+          "adam_state_entries": 58,
+          "cuda_rng_states": 1,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0,
+          "method": "ADAPT",
+          "immutable_parent_history": true
+        },
+        "global_step": 512,
+        "presentations": 1024,
+        "completed_event": 4,
+        "optimizer_reset": false,
+        "training_rng_restored": true,
+        "parent_history_unchanged": true,
+        "exact_weights_optimizer_rng_counters_history": true,
+        "predictor_version": "P0"
+      },
+      "startup": {
+        "status": "completed",
+        "optimizer_steps": 0,
+        "physical_work": {
+          "counts": {
+            "draft_forwards": 2,
+            "layer_forwards": 10,
+            "objective_chunks": 192,
+            "vocabulary_head_calls": 384,
+            "response_forwards": 2,
+            "backwards_attempted": 2,
+            "backwards_completed": 2
+          },
+          "response_observations": 2,
+          "optimizer_window_observations": 0
+        },
+        "wall_s": 49.443275175988674,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "restoration_summary": {
+        "exact_equal": true,
+        "compared_tensors": 239,
+        "compared_coordinates": 3145885306,
+        "tensor_differences": [],
+        "metadata_differences": []
+      }
+    },
+    "ONLINE": {
+      "resume": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "ONLINE",
+        "restored_from": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/arms/BOOTSTRAP/trainer/events/event_004/training_state.pt",
+        "original_parent": {
+          "status": "passed",
+          "arm": "K",
+          "completed_event": 3,
+          "global_step": 384,
+          "presentations": 768,
+          "adam_state_entries": 58,
+          "cuda_rng_states": 1,
+          "extra_model_passes": 0,
+          "extra_optimizer_steps": 0,
+          "method": "ADAPT",
+          "immutable_parent_history": true
+        },
+        "global_step": 512,
+        "presentations": 1024,
+        "completed_event": 4,
+        "optimizer_reset": false,
+        "training_rng_restored": true,
+        "parent_history_unchanged": true,
+        "exact_weights_optimizer_rng_counters_history": true,
+        "predictor_version": "P5"
+      },
+      "startup": {
+        "status": "completed",
+        "optimizer_steps": 0,
+        "physical_work": {
+          "counts": {
+            "draft_forwards": 2,
+            "layer_forwards": 10,
+            "objective_chunks": 192,
+            "vocabulary_head_calls": 384,
+            "response_forwards": 2,
+            "backwards_attempted": 2,
+            "backwards_completed": 2
+          },
+          "response_observations": 2,
+          "optimizer_window_observations": 0
+        },
+        "wall_s": 38.832983288913965,
+        "work": {
+          "attempts": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "completed": {
+            "response_forwards": 2,
+            "response_backwards": 2,
+            "optimizer_steps": 0
+          },
+          "unknown": {
+            "response_forwards": 0,
+            "response_backwards": 0,
+            "optimizer_steps": 0
+          }
+        }
+      },
+      "restoration_summary": {
+        "exact_equal": true,
+        "compared_tensors": 239,
+        "compared_coordinates": 3145885306,
+        "tensor_differences": [],
+        "metadata_differences": []
+      }
+    }
+  },
+  "validity_summary": {
+    "records": 792,
+    "quiet_boundaries": 13,
+    "physical_gpu_uuid": "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+    "canonical_validation_scope": "Existing native verifier receipts; no new target-only reference or independent token replay"
+  },
+  "storage_summary": {
+    "status": "passed",
+    "postflight": {
+      "epoch": 1796094718.9852252,
+      "free_bytes": 427976089600,
+      "run_allocated_bytes": 27201863680,
+      "gpu_inventory": "0, GPU-9986735a-3e68-d1bd-5998-9634ef24341e, 0 MiB, 0 %\n1, GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1, 0 MiB, 0 %\n",
+      "gpu_processes": "",
+      "scope": "Final read-only postflight, no additional training or generation"
+    },
+    "retirement_receipts": 907,
+    "retired_path_entries": 2696,
+    "sum_retired_payload_bytes": 89311599404,
+    "sum_recorded_allocated_bytes": 89317847040,
+    "nonunit_link_counts": 0,
+    "minimum_retirement_receipt_free_bytes": 415906947072,
+    "scope": "Cumulative retired payload volume is not net disk-space gain; active allocations and filesystem reclamation overlap. Only this pilot's transient capture/prepared features and superseded E5/E6 exports/recoveries were removed. Parent, shared E4, final E7, private responses and compact diagnostic evidence retained.",
+    "lost_capability": "Direct replay of deleted teacher tensors and direct resume/serving from superseded E5/E6 endpoints. Deleted files are not archived."
+  }
+}
