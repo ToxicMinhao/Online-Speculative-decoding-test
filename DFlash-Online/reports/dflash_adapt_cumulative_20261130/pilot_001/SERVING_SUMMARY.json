@@ -1,0 +1,323 @@
+{
+  "status": "complete",
+  "requests": 128,
+  "totals": {
+    "CUMULATIVE": {
+      "request_latency_s": 130.48685755456486,
+      "native_generate_s": 126.75665938730042,
+      "cache_maintenance_s": 0.05648448566595713,
+      "residual_s": 3.6737136815985045,
+      "output_tokens": 50226.0,
+      "verification_calls": 7344.0,
+      "accepted_draft_tokens": 42877.0,
+      "native_accepted_draft_tokens": 42754.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.821623093681917,
+      "stop_clipped_accepted_per_call": 5.838371459694989,
+      "committed_per_call": 6.821623093681917,
+      "repeat_totals": {
+        "request_latency_s": [
+          130.398292504251,
+          130.5330761745572,
+          130.5292039848864
+        ],
+        "native_generate_s": [
+          126.66755064949393,
+          126.80045869573951,
+          126.8019688166678
+        ],
+        "cache_maintenance_s": [
+          0.0573979951441288,
+          0.05627342313528061,
+          0.05578203871846199
+        ],
+        "residual_s": [
+          3.6733438596129417,
+          3.6763440556824207,
+          3.6714531295001507
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    },
+    "ONLINE": {
+      "request_latency_s": 131.04470446457466,
+      "native_generate_s": 127.36676405742764,
+      "cache_maintenance_s": 0.057182300835847855,
+      "residual_s": 3.6207581063111625,
+      "output_tokens": 50226.0,
+      "verification_calls": 7370.0,
+      "accepted_draft_tokens": 42852.0,
+      "native_accepted_draft_tokens": 42728.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.797557666214383,
+      "stop_clipped_accepted_per_call": 5.81438263229308,
+      "committed_per_call": 6.797557666214383,
+      "repeat_totals": {
+        "request_latency_s": [
+          131.0258105508983,
+          131.0229907631874,
+          131.08531207963824
+        ],
+        "native_generate_s": [
+          127.36407454684377,
+          127.33759627491236,
+          127.39862135052681
+        ],
+        "cache_maintenance_s": [
+          0.05675644800066948,
+          0.05604380741715431,
+          0.05874664708971977
+        ],
+        "residual_s": [
+          3.604979556053877,
+          3.629350680857897,
+          3.6279440820217133
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    },
+    "FROZEN": {
+      "request_latency_s": 130.78657667463025,
+      "native_generate_s": 126.97873703266184,
+      "cache_maintenance_s": 0.05728231370449066,
+      "residual_s": 3.7505573282639184,
+      "output_tokens": 50226.0,
+      "verification_calls": 7351.0,
+      "accepted_draft_tokens": 42870.0,
+      "native_accepted_draft_tokens": 42747.0,
+      "committed_progress": 50098.0,
+      "native_accepted_per_call": 5.815127193579105,
+      "stop_clipped_accepted_per_call": 5.831859610937287,
+      "committed_per_call": 6.815127193579105,
+      "repeat_totals": {
+        "request_latency_s": [
+          130.6128187328577,
+          130.87337320670485,
+          130.87353808432817
+        ],
+        "native_generate_s": [
+          126.80700401589274,
+          127.06743985787034,
+          127.06176722422242
+        ],
+        "cache_maintenance_s": [
+          0.056223150342702866,
+          0.05699973180890083,
+          0.058624058961868286
+        ],
+        "residual_s": [
+          3.7495915666222572,
+          3.748933617025614,
+          3.7531468011438847
+        ]
+      },
+      "termination_counts": {
+        "eos": 128,
+        "length": 0
+      }
+    }
+  },
+  "contrasts": {
+    "CUMULATIVE_vs_ONLINE": {
+      "candidate": "CUMULATIVE",
+      "baseline": "ONLINE",
+      "baseline_origin": "historical_PR70",
+      "request_latency_s_degradation_pct": {
+        "value": -0.42569206614569977,
+        "ci95": [
+          -0.7981603037502849,
+          -0.02881474686163825
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.47901403057720726,
+        "ci95": [
+          -0.8486356901545078,
+          -0.09858080722658742
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -1.2203341937812695,
+        "ci95": [
+          -2.959296809934366,
+          0.5240111454975714
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "residual_s_degradation_pct": {
+        "value": 1.4625549051464848,
+        "ci95": [
+          -0.10735588493613613,
+          4.406076745430905
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.3527815468113982,
+        "ci95": [
+          -0.04102656476647481,
+          0.7363656824069075
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 47,
+      "regressions": 30,
+      "ties": 51,
+      "gross_calls_saved": 69,
+      "gross_calls_added": 43,
+      "net_calls_saved": 26,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 95,
+          "regressions": 33,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 96,
+          "regressions": 32,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 69,
+          "regressions": 59,
+          "ties": 0
+        },
+        "residual_s": {
+          "wins": 61,
+          "regressions": 67,
+          "ties": 0
+        }
+      },
+      "observed_within_plus_0_1_pct": true,
+      "latency_bound_established": false,
+      "native_accepted_per_call_difference": {
+        "value": 0.024065427467534484,
+        "ci95": [
+          -0.0027933237585068492,
+          0.05035356775091485
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    },
+    "CUMULATIVE_vs_FROZEN": {
+      "candidate": "CUMULATIVE",
+      "baseline": "FROZEN",
+      "baseline_origin": "historical_PR70",
+      "request_latency_s_degradation_pct": {
+        "value": -0.22916657633066384,
+        "ci95": [
+          -0.833183432604144,
+          0.39232791561111147
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "native_generate_s_degradation_pct": {
+        "value": -0.17489356923143795,
+        "ci95": [
+          -0.7830852002544638,
+          0.44390858539476535
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "cache_maintenance_s_degradation_pct": {
+        "value": -1.392799953314361,
+        "ci95": [
+          -2.7384855295221837,
+          -0.03223239157051006
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "residual_s_degradation_pct": {
+        "value": -2.0488594078092337,
+        "ci95": [
+          -5.438096573755827,
+          0.18437138080038099
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "verification_call_reduction_pct": {
+        "value": 0.09522513943681643,
+        "ci95": [
+          -0.5434962462510384,
+          0.7243503914812515
+        ],
+        "status": "descriptive_unadjusted"
+      },
+      "wins": 41,
+      "regressions": 46,
+      "ties": 41,
+      "gross_calls_saved": 94,
+      "gross_calls_added": 87,
+      "net_calls_saved": 7,
+      "time_request_outcomes": {
+        "request_latency_s": {
+          "wins": 76,
+          "regressions": 52,
+          "ties": 0
+        },
+        "native_generate_s": {
+          "wins": 78,
+          "regressions": 50,
+          "ties": 0
+        },
+        "cache_maintenance_s": {
+          "wins": 89,
+          "regressions": 39,
+          "ties": 0
+        },
+        "residual_s": {
+          "wins": 56,
+          "regressions": 72,
+          "ties": 0
+        }
+      },
+      "observed_within_plus_0_1_pct": true,
+      "latency_bound_established": false,
+      "native_accepted_per_call_difference": {
+        "value": 0.00649590010281198,
+        "ci95": [
+          -0.03742064644795979,
+          0.04916494936148222
+        ],
+        "status": "descriptive_unadjusted"
+      }
+    }
+  },
+  "new_generation_accounting": {
+    "scored": 384,
+    "warmups": 12,
+    "activations": 6,
+    "completed": 396,
+    "valid": 396
+  },
+  "historical_source": {
+    "root": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001",
+    "report": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/report",
+    "execution_commit": "20e0e2451242451f667d819ad47d0a52163476a8",
+    "input_mapping": "/data/sources/minhao/runs/dflash_adapt_online_refresh_20261130/pilot_001/evaluation/INPUTS.json",
+    "public_ordinals": "indices in retained INPUTS.panel",
+    "prior_generations_reused": 768,
+    "new_historical_generations": 0,
+    "native_validity": "Retained completed native-token/termination/repeat validity; no raw re-execution"
+  },
+  "bootstrap": {
+    "seed": 20261130,
+    "generator": "PCG64",
+    "draws": 10000,
+    "unit": "paired whole request",
+    "shared_across_metrics_and_contrasts": true,
+    "draw_sha256": "d47b1f791cf0acea3c825e0d60c147627918950482c848b480ec5791f5e5ad2a",
+    "percentiles": "linear2.5/97.5; mean three repeats within request; single count trajectory"
+  },
+  "primary_comparison": "CUMULATIVE_vs_ONLINE",
+  "timing_limitation": "Timing comparisons reuse historical PR70 sessions. Paired-request intervals describe the matched recorded requests but exclude between-session timing drift, so this single-arm run does not establish the +0.1% latency bound.",
+  "automatic_adoption_rule": null
+}

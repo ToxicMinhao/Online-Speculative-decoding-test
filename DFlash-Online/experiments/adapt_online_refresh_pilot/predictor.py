@@ -127,6 +127,14 @@ def _identity(bucket):
 class PredictorHistory:
     """Small serializable W=3 state, with idempotent completed-event insertion."""
 
+    SCHEMA = 'adapt_online_refresh_history_v1'
+    WINDOW = 3
+    FIT_SCOPE = 'Completed rolling transitions; P0 historical scaler fixed'
+
+    @classmethod
+    def _retained_buckets(cls, buckets):
+        return buckets[-cls.WINDOW:] if cls.WINDOW is not None else buckets
+
     def __init__(self, p0_model, d0_bucket):
         FrozenDiscount('ADAPT', p0_model)
         if d0_bucket['transition'] != 'D0' or d0_bucket['status'] != 'completed':
@@ -152,8 +160,8 @@ class PredictorHistory:
             raise ValueError('Only the next completed pilot event may enter fitting history')
         if bucket.get('predictor_version', self.version) != self.version:
             raise ValueError('Completed transition did not use the currently deployed predictor')
-        # Empty buckets are retained and evict their predecessor at the same age.
-        buckets = (self.buckets + [deepcopy(bucket)])[-3:]
+        # Empty buckets remain completed transitions under either retention rule.
+        buckets = self._retained_buckets(self.buckets + [deepcopy(bucket)])
         rows = [row for item in buckets for row in item['rows']]
         next_model, fit = fixed_scaler_fit(rows, self.p0_model)
         version = f'P{event + 1}' if next_model is not None else self.version
@@ -163,6 +171,7 @@ class PredictorHistory:
             fit_wall_s=fit['wall_s'], fit=fit)
         if next_model is not None:
             next_model['source']['fitting_transitions'] = refresh['fit_history']
+            next_model['scope'] = self.FIT_SCOPE
         self.buckets = buckets
         if next_model is not None:
             self.model, self.version = next_model, version
@@ -171,19 +180,19 @@ class PredictorHistory:
         return deepcopy(refresh)
 
     def to_dict(self):
-        return deepcopy(dict(schema='adapt_online_refresh_history_v1', window=3,
+        return deepcopy(dict(schema=self.SCHEMA, window=self.WINDOW,
             feature_names=list(FEATURE_NAMES), p0_model=self.p0_model, model=self.model,
             version=self.version, buckets=self.buckets, refreshes=self.refreshes, versions=self.versions))
 
     @classmethod
     def from_dict(cls, state):
-        if (state['schema'] != 'adapt_online_refresh_history_v1' or state['window'] != 3
+        if (state['schema'] != cls.SCHEMA or state['window'] != cls.WINDOW
                 or tuple(state['feature_names']) != FEATURE_NAMES):
             raise ValueError('Predictor recovery schema or rolling contract changed')
         events = [r['completed_event'] for r in state['refreshes']]
         if events != list(range(4, 4 + len(events))) or len(events) > 4:
             raise ValueError('Predictor recovery has duplicated or nonsequential events')
-        expected = (['D0'] + [f'D{e}' for e in events])[-3:]
+        expected = cls._retained_buckets(['D0'] + [f'D{e}' for e in events])
         if [b['transition'] for b in state['buckets']] != expected:
             raise ValueError('Predictor recovery lost its completed transition window')
         for bucket in state['buckets']:

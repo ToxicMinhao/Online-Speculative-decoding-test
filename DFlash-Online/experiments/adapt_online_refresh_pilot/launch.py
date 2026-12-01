@@ -26,7 +26,8 @@ def stop(process):
         process.wait()
 
 
-def execute(plan, plan_path, *, resume=False):
+def execute(plan, plan_path, *, resume=False, phases=None,
+            module_prefix='experiments.adapt_online_refresh_pilot.', report_function=None):
     root = Path(plan['root'])
     if not resume and (root / 'CLOCK.json').exists():
         raise FileExistsError('Use explicit resume without resetting the original clock')
@@ -42,9 +43,10 @@ def execute(plan, plan_path, *, resume=False):
     status = read(root / 'STATUS.json') if resume else dict(phases=[])
     status.update(status='running', execution_commit=plan['execution_commit'])
     write_json(root / 'STATUS.json', status)
-    phases = [(f'training_{arm}', 'campaign', ['--arm', arm])
-              for arm in ('BOOTSTRAP', 'FROZEN', 'ONLINE')]
-    phases.append(('evaluation', 'serving', []))
+    if phases is None:
+        phases = [(f'training_{arm}', 'campaign', ['--arm', arm])
+                  for arm in ('BOOTSTRAP', 'FROZEN', 'ONLINE')]
+        phases.append(('evaluation', 'serving', []))
     try:
         for phase, module, extra in phases:
             if any(row['phase'] == phase and row['status'] == 'completed' for row in status['phases']):
@@ -54,7 +56,7 @@ def execute(plan, plan_path, *, resume=False):
             boundary(plan)
             if module == 'campaign' and (root / 'arms' / extra[-1] / 'STATUS.json').exists():
                 extra = [*extra, '--resume']
-            command = [plan['training_python'], '-u', '-m', 'experiments.adapt_online_refresh_pilot.' + module,
+            command = [plan['training_python'], '-u', '-m', module_prefix + module,
                        '--plan', str(plan_path), *extra]
             environment = dict(os.environ, CUDA_VISIBLE_DEVICES=plan['devices']['B'] if module == 'campaign' else '',
                                PYTHONDONTWRITEBYTECODE='1',
@@ -87,11 +89,12 @@ def execute(plan, plan_path, *, resume=False):
             write_json(root / 'STATUS.json', status)
         status['status'] = 'completed'
         write_json(root / 'STATUS.json', status)
-        from .report import write_report
+        if report_function is None:
+            from .report import write_report as report_function
         commands = read(root / 'COMMANDS.json')
-        commands['report'] = dict(call='experiments.adapt_online_refresh_pilot.report.write_report(plan)', invoked_by='launch', epoch=time.time())
+        commands['report'] = dict(call=report_function.__module__+'.'+report_function.__name__+'(plan)', invoked_by='launch', epoch=time.time())
         write_json(root / 'COMMANDS.json', commands)
-        write_report(plan)
+        report_function(plan)
     except BaseException as error:
         status.update(status='blocked', error=repr(error), traceback=traceback.format_exc())
         raise
