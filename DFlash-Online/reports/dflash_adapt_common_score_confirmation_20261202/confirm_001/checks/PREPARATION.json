@@ -1,0 +1,270 @@
+{
+  "status": "passed",
+  "scope": "CPU own-E6 metadata/history validation, input/configuration sealing and resource admission",
+  "parents": {
+    "CURRENT": {
+      "root": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001",
+      "plan": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/sealed/PLAN.json",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/trainer/events/event_006/training_state.pt",
+      "export": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/trainer/events/event_006/export",
+      "predictor_publication": "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001/arms/CURRENT/events/event_006/PREDICTOR_PUBLICATION.json",
+      "recovery_bytes": 6322406427,
+      "weight_bytes": 2097259104,
+      "checkpoint_identity": {
+        "bytes": 2097259104,
+        "sha256": "90e7ffb2eb55f73513a8ab4e3bdb4bf0ded416a743d20ac76c06f09d9523db04"
+      },
+      "files": {
+        "recovery": {
+          "bytes": 6322406427,
+          "sha256": "90665eb21a2742575d1a0d6f4e8ab9c0b32370eaecc7c284d21f63e29e049f01"
+        },
+        "export": {
+          "bytes": 2097259104,
+          "sha256": "90e7ffb2eb55f73513a8ab4e3bdb4bf0ded416a743d20ac76c06f09d9523db04"
+        },
+        "predictor_publication": {
+          "bytes": 29784669,
+          "sha256": "a6f2769737d25f9a8bf1e5408108e40fdc0da458ec97a527b0369d8c4e069e28"
+        },
+        "plan": {
+          "bytes": 9866,
+          "sha256": "b38d8cdf1cffad698daacc39cd5f15ba7e7917287fc9957fe93b27d9dd51d550"
+        }
+      },
+      "parent_counters": [
+        768,
+        1536,
+        6
+      ],
+      "next_predictor_version": "P7",
+      "checkpoint_predictor_version": "P6",
+      "history_transitions": [
+        "D0",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "history_rows": 5267,
+      "historical_final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "CURRENT",
+        "completed_event": 6,
+        "global_step": 768,
+        "presentations": 1536,
+        "parent_history_unchanged": true,
+        "inherited_events": 4,
+        "cumulative_history": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      },
+      "verification_scope": "Published metadata, file identities and complete own predictor history; native tensors checked during restoration"
+    },
+    "COMMON_SCORE": {
+      "root": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001",
+      "plan": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/sealed/PLAN.json",
+      "recovery": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/trainer/events/event_006/training_state.pt",
+      "export": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/trainer/events/event_006/export",
+      "predictor_publication": "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001/arms/COMMON_SCORE/events/event_006/PREDICTOR_PUBLICATION.json",
+      "recovery_bytes": 6330402651,
+      "weight_bytes": 2097259104,
+      "checkpoint_identity": {
+        "bytes": 2097259104,
+        "sha256": "1dff7eaec7bfb086914268b2592ca725efce61fb388719ed79d7fc377d0c3d75"
+      },
+      "files": {
+        "recovery": {
+          "bytes": 6330402651,
+          "sha256": "f397a746fff2d372ed14816eaa2bb1669998cb5955b17bdbb7c0b29bef9d2898"
+        },
+        "export": {
+          "bytes": 2097259104,
+          "sha256": "1dff7eaec7bfb086914268b2592ca725efce61fb388719ed79d7fc377d0c3d75"
+        },
+        "predictor_publication": {
+          "bytes": 50240560,
+          "sha256": "e025302d6686e62f169d1403f126fbc91eafc2d88f0dd0c10c13574a18a20628"
+        },
+        "plan": {
+          "bytes": 10120,
+          "sha256": "c3f1b95ac0c3db1ab0d52a4bc3d36b145ea1a89474db268f7d4a9ae898f54689"
+        }
+      },
+      "parent_counters": [
+        768,
+        1536,
+        6
+      ],
+      "next_predictor_version": "J7",
+      "checkpoint_predictor_version": "J6",
+      "history_transitions": [
+        "D0",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "history_rows": 16293,
+      "historical_final_state_check": {
+        "status": "passed",
+        "method": "ADAPT",
+        "experiment_arm": "COMMON_SCORE",
+        "completed_event": 6,
+        "global_step": 768,
+        "presentations": 1536,
+        "parent_history_unchanged": true,
+        "inherited_events": 4,
+        "cumulative_history": true,
+        "export_exact": true,
+        "live_scientific_state_exact": true
+      },
+      "verification_scope": "Published metadata, file identities and complete own predictor history; native tensors checked during restoration"
+    }
+  },
+  "historical_tensor_restoration": "required in actual native startup; not executed by preparation",
+  "imports_without_fitting": true,
+  "draft_forwards": 0,
+  "teacher_forwards": 0,
+  "backwards": 0,
+  "optimizer_steps": 0,
+  "settings_unchanged": true,
+  "resources": {
+    "elapsed_s": 0.0,
+    "occupied_card_s": 0.0,
+    "charged_bytes": 42536960,
+    "compiler_growth_bytes": 0,
+    "free_bytes": 492297105408,
+    "remaining_reserved_bytes": 86532327669,
+    "peak_bytes": 86574864629
+  },
+  "storage": {
+    "peak_bytes": 86574864629,
+    "tensor_bound_bytes": 46574864629,
+    "feature_peak_bytes": 14574028668,
+    "complete_state_bound_bytes": 7830402651,
+    "complete_state_copies": 3,
+    "export_copies": 3,
+    "compact_and_evaluation_bytes": 36000000000,
+    "compiler_bytes": 2000000000,
+    "source_workspace_external_bytes": 2000000000,
+    "external_bytes": 1000000000,
+    "original_parents_reused_in_place": true,
+    "full_history_publications_per_arm": 2
+  },
+  "inventory": {
+    "gpus": {
+      "cards": [
+        {
+          "ordinal": 0,
+          "uuid": "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+          "total_bytes": 85899345920,
+          "used_bytes": 0
+        },
+        {
+          "ordinal": 1,
+          "uuid": "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1",
+          "total_bytes": 85899345920,
+          "used_bytes": 0
+        }
+      ],
+      "processes": ""
+    },
+    "host": {
+      "total_bytes": 269529780224,
+      "available_bytes": 154333769728
+    }
+  },
+  "serving_schedule": {
+    "activations": 60,
+    "scored_generations": 15360,
+    "warmup_generations": 120,
+    "canonical_generations": 1024,
+    "groups": 12,
+    "requests": 1024,
+    "repeats": 3,
+    "group_size": 256,
+    "methods": [
+      "CURRENT",
+      "COMMON_SCORE",
+      "F",
+      "OSD",
+      "AREPO"
+    ],
+    "position_counts": {
+      "CURRENT": {
+        "0": 2,
+        "1": 2,
+        "2": 4,
+        "3": 2,
+        "4": 2
+      },
+      "COMMON_SCORE": {
+        "0": 1,
+        "1": 4,
+        "2": 2,
+        "3": 4,
+        "4": 1
+      },
+      "F": {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3
+      },
+      "OSD": {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3
+      },
+      "AREPO": {
+        "0": 3,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 3
+      }
+    }
+  },
+  "baseline_availability": {
+    "F": {
+      "status": "available",
+      "checkpoint": "/data/sources/minhao/models/qwen3_dflash_foundation_20261022/draft",
+      "source": "released DFlash",
+      "identity": {
+        "bytes": 2097259104,
+        "sha256": "c702878094f38ad5843e6ac40b327720b3147ffbf669a5d9ca1974865ca6c080"
+      }
+    },
+    "OSD": {
+      "checkpoint": "/data/sources/minhao/runs/dflash_opencode_native_comparison_20261120/campaign_001/arms/O_CODE58/trainer/events/event_058/export",
+      "source_report": "/data/sources/minhao/runs/dflash_opencode_native_comparison_20261120/final/public/ENDPOINT_IDENTITIES.json",
+      "expected_identity": {
+        "bytes": 2097259104,
+        "sha256": "3407f52cd8259a93a446ca9b86368c49fd7ed90a13d52239a1d4d87b9285e5fe"
+      },
+      "actual_identity": {
+        "bytes": 2097259104,
+        "sha256": "3407f52cd8259a93a446ca9b86368c49fd7ed90a13d52239a1d4d87b9285e5fe"
+      },
+      "status": "available",
+      "compatibility": "Same qualified config fields and tensor key/shape/dtype headers"
+    },
+    "AREPO": {
+      "checkpoint": "/data/sources/minhao/runs/dflash_opencode_native_comparison_20261120/campaign_001/arms/AREPO_CODE58/trainer/events/event_058/export",
+      "source_report": "/data/sources/minhao/runs/dflash_opencode_native_comparison_20261120/final/public/ENDPOINT_IDENTITIES.json",
+      "expected_identity": {
+        "bytes": 2097259104,
+        "sha256": "25540287dcb37baa2386fb7fe57c5b823f2976a84269bf8a018c5779a62b7c30"
+      },
+      "actual_identity": {
+        "bytes": 2097259104,
+        "sha256": "25540287dcb37baa2386fb7fe57c5b823f2976a84269bf8a018c5779a62b7c30"
+      },
+      "status": "available",
+      "compatibility": "Same qualified config fields and tensor key/shape/dtype headers"
+    }
+  }
+}
