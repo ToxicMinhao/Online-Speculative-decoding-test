@@ -237,10 +237,15 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
     trainer_type = continuation.trainer if continuation is not None else WarmRefreshTrainer
     history_type = continuation.history_type if continuation is not None else None
     refresh_predictor = continuation.refresh if continuation is not None else arm == 'ONLINE'
+    input_slice = event_input_slice
+    retire_predecessor = _retire_predecessor
     if continuation is not None:
         boundary = continuation.boundary
         read_boundary = getattr(continuation, 'read_boundary', read_boundary)
         complete_transition = getattr(continuation, 'complete_transition', complete_transition)
+        seal_bindings = getattr(continuation, 'seal_bindings', seal_bindings)
+        input_slice = getattr(continuation, 'event_input_slice', input_slice)
+        retire_predecessor = getattr(continuation, 'retire_predecessor', retire_predecessor)
     root, base = Path(plan['root']), Path(plan['root'])/'arms'/arm
     base.mkdir(parents=True, exist_ok=resume)
     previous = read(base/'STATUS.json') if resume and (base/'STATUS.json').exists() else {}
@@ -266,7 +271,7 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
             # Finish metadata/retention without requiring retired teacher tensors.
             event_root = pending_path.parent
             _retire_features(plan, event_root, pending)
-            _retire_predecessor(plan, base, pending)
+            retire_predecessor(plan, base, pending)
             completed = pending['event']
             costs = event_costs(event_root, pending)
             previous['event_costs'] = [r for r in previous.get('event_costs', [])
@@ -325,7 +330,7 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
                 record = pending
                 prepared = read(event_root/'PREPARED.json')
             else:
-                requests = inputs[event_input_slice(event)]
+                requests = inputs[input_slice(event)]
                 if len(requests) != 128 or [r['request_index'] for r in requests] != list(range((event-1)*128,event*128)):
                     raise ValueError('Original chronological input window changed')
                 collection_start = time.perf_counter()
@@ -424,7 +429,7 @@ def _run_arm(plan, arm, *, resume=False, continuation=None):
             if not phase_at_least(record, 'completed'):
                 save_phase(state_path, record, 'completed')
             _retire_features(plan, event_root, record)
-            _retire_predecessor(plan, base, record)
+            retire_predecessor(plan, base, record)
             current_export, recovery = record['boundary']['export'], record['boundary']['state']
             if refresh_predictor:
                 trainer.replace_predictor(history.model, history.version)
