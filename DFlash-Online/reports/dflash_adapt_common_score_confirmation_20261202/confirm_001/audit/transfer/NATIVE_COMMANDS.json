@@ -1,0 +1,31 @@
+{
+  "prepare": {
+    "command": [
+      "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+      "-"
+    ],
+    "cwd": "/data/sources/minhao/adapt_common_score_confirmation_source_20261202_001/DFlash-Online",
+    "status": "completed"
+  },
+  "launches": [
+    {
+      "command": [
+        "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+        "/data/sources/minhao/adapt_common_score_confirmation_source_20261202_001/DFlash-Online/experiments/adapt_common_score_confirmation/run.py",
+        "--current-root",
+        "/data/sources/minhao/runs/dflash_adapt_low_continuation_gpu_20261201/pilot_001",
+        "--common-root",
+        "/data/sources/minhao/runs/dflash_adapt_common_score_20261201/pilot_001",
+        "--output-root",
+        "/data/sources/minhao/runs/dflash_adapt_common_score_confirmation_20261202/confirm_001"
+      ],
+      "cwd": "/data/sources/minhao/adapt_common_score_confirmation_source_20261202_001/DFlash-Online",
+      "resume": false
+    }
+  ],
+  "report": {
+    "call": "experiments.adapt_common_score_confirmation.report.write_report(plan)",
+    "invoked_by": "launch",
+    "epoch": 1796328971.7078292
+  }
+}

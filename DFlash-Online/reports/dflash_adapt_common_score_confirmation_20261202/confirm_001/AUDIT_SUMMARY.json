@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "verification_status": "ANALYZED",
+  "execution_commit": "d5f30ef8397ce4a05c03a8c9001977a665ccbde5",
+  "native_work_repeated": false,
+  "finalized_epoch": 1796334633.9931371,
+  "checks": {
+    "training": 5205,
+    "serving": 3715513,
+    "statistics": 243370,
+    "forecasts": 36629
+  },
+  "input_audits": {
+    "training": {
+      "path": "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_confirmation_20261202/final_audit/training/received/training_cpu_002/RESULT.json",
+      "sha256": "fe4d949b6bbb4aa804d505ac77c087a170a17fbbe2c0c7d812ef63eede7faeae"
+    },
+    "serving": {
+      "path": "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_confirmation_20261202/final_audit/serving/received/RESULT.json",
+      "sha256": "064546f77910c7efe5413f1429d7def3b185327e97abaabbdb19120a77faba31"
+    },
+    "statistics": {
+      "path": "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_confirmation_20261202/final_audit/statistics/STATISTICAL_AUDIT.json",
+      "sha256": "a540c74e773f16ede7a5047a44626174ee1103310577c2fe4d8b5cce14af420d"
+    },
+    "forecasts": {
+      "path": "/home/minhao2/EAGLE_SPEC_ARCHIVE/20261021_dflash_foundation/research/dflash_adapt_common_score_confirmation_20261202/final_audit/statistics/FORECAST_AUDIT.json",
+      "sha256": "881a6a1c3fd7042d6f6f977f9ef4797240cf5eab178c0b51ef3e84a6852f36a5"
+    }
+  },
+  "clock": {
+    "model_phase_complete_elapsed_s": 126770.75913929939,
+    "final_supervisor_elapsed_s": 126849.38038897514,
+    "occupied_card_s": 235895.48591256142,
+    "report_snapshot": {
+      "elapsed_s": 126770.75913929939,
+      "occupied_card_s": 235895.48591256142,
+      "processes": [
+        {
+          "phase": "training_CURRENT",
+          "attempt": 0,
+          "pid": 3524722,
+          "command": [
+            "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+            "-u",
+            "-m",
+            "experiments.adapt_common_score_confirmation.campaign",
+            "--plan",
+            "/data/sources/minhao/runs/dflash_adapt_common_score_confirmation_20261202/confirm_001/sealed/PLAN.json",
+            "--arm",
+            "CURRENT"
+          ],
+          "started_epoch": 1796202201.3675547,
+          "ended_epoch": 1796255484.7009532,
+          "exit_code": 0,
+          "physical_gpus": [
+            "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+            "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+          ]
+        },
+        {
+          "phase": "training_COMMON_SCORE",
+          "attempt": 0,
+          "pid": 3652239,
+          "command": [
+            "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+            "-u",
+            "-m",
+            "experiments.adapt_common_score_confirmation.campaign",
+            "--plan",
+            "/data/sources/minhao/runs/dflash_adapt_common_score_confirmation_20261202/confirm_001/sealed/PLAN.json",
+            "--arm",
+            "COMMON_SCORE"
+          ],
+          "started_epoch": 1796255485.5219986,
+          "ended_epoch": 1796311329.332425,
+          "exit_code": 0,
+          "physical_gpus": [
+            "GPU-9986735a-3e68-d1bd-5998-9634ef24341e",
+            "GPU-c6943f33-bcd0-a724-0b35-f77af6b0a3f1"
+          ]
+        },
+        {
+          "phase": "evaluation",
+          "attempt": 0,
+          "pid": 3799187,
+          "command": [
+            "/data/conda_envs/minhao/dflash_specforge_20261022/bin/python",
+            "-u",
+            "-m",
+            "experiments.adapt_common_score_confirmation.serving",
+            "--plan",
+            "/data/sources/minhao/runs/dflash_adapt_common_score_confirmation_20261202/confirm_001/sealed/PLAN.json"
+          ],
+          "started_epoch": 1796311330.5077972,
+          "ended_epoch": 1796328971.7060597,
+          "exit_code": 0,
+          "physical_gpus": [
+            "GPU-9986735a-3e68-d1bd-5998-9634ef24341e"
+          ]
+        }
+      ]
+    },
+    "final_minus_report_elapsed_s": 78.62124967575073,
+    "limits": {
+      "elapsed_s": 259200,
+      "occupied_card_s": 432000,
+      "reserve_bytes": 400000000000,
+      "new_allocated_bytes": 90000000000
+    }
+  },
+  "storage": {
+    "recorded_boundaries": 167,
+    "minimum_free_bytes": 433687703552,
+    "maximum_charged_bytes": 58567241728,
+    "scope": "Recorded admission points, not continuous filesystem monitoring"
+  },
+  "scope": "Independent retained-record and statistical recalculation within the same project/assistant context; not an external replication or new native training run."
+}

@@ -1,0 +1,86 @@
+........................................................................ [ 29%]
+........................................................................ [ 59%]
+...............................................................F........ [ 89%]
+..........................                                               [100%]
+=================================== FAILURES ===================================
+_______ test_sigterm_unwinds_owned_separate_session_and_restores_handler _______
+
+tmp_path = PosixPath('/tmp/pytest-of-minhao2/pytest-193/test_sigterm_unwinds_owned_sep0')
+
+    def test_sigterm_unwinds_owned_separate_session_and_restores_handler(tmp_path):
+        import os
+        import signal
+        import subprocess
+        import sys
+        import time
+        script = r'''
+    import json, os, signal, subprocess, sys, time
+    from pathlib import Path
+    import pytest
+    from test_adapt_online_refresh_training import mock_campaign, FakeBackend, FakeTrainer
+    from experiments.adapt_online_refresh_pilot import campaign as C
+    root = Path(sys.argv[1])
+    patches = pytest.MonkeyPatch()
+    plan = mock_campaign(root, patches)
+    class Backend(FakeBackend):
+        def __init__(self, path):
+            super().__init__(path)
+            self.worker = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(600)'], start_new_session=True)
+            (root/'WORKER_PID').write_text(str(self.worker.pid))
+        def _call(self, *args):
+            raise AssertionError('No extra receipt RPC is allowed after interruption')
+        def close(self):
+            os.killpg(self.worker.pid, signal.SIGTERM)
+            self.worker.wait(timeout=10)
+            (root/'BACKEND_CLOSED').write_text(str(self.worker.returncode))
+    class Trainer(FakeTrainer):
+        def close(self):
+            assert self.failed
+            (root/'TRAINER_CLOSED').write_text('closed after failed interruption')
+    def startup(*args):
+        (root/'READY').write_text('prepared; waiting for supervisor')
+        while True:
+            time.sleep(.1)
+    patches.setattr(C, 'create_backend', lambda plan, path: Backend(path))
+    patches.setattr(C, 'WarmRefreshTrainer', Trainer)
+    patches.setattr(C, 'discarded_startup', startup)
+    def prior(signum, frame):
+        raise AssertionError('Prior handler must be restored after, not used during, campaign')
+    signal.signal(signal.SIGTERM, prior)
+    try:
+        C.run_arm(plan, 'BOOTSTRAP')
+    except C.CampaignInterrupted:
+        (root/'HANDLER_RESTORED').write_text(str(signal.getsignal(signal.SIGTERM) is prior))
+        assert not FakeTrainer.trained
+        raise SystemExit(23)
+    raise AssertionError('Interrupted campaign must not succeed or retry')
+    '''
+        process = subprocess.Popen([sys.executable, '-c', script, str(tmp_path)],
+            env=dict(os.environ, CUDA_VISIBLE_DEVICES=''), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        try:
+            deadline = time.monotonic()+30
+            while not (tmp_path/'READY').exists() and process.poll() is None and time.monotonic() < deadline:
+                time.sleep(.05)
+>           assert (tmp_path/'READY').exists(), process.communicate(timeout=5)
+E           AssertionError: ('', 'Traceback (most recent call last):
+E               File "<string>", line 4, in <module>
+E             ModuleNotFoundError: No module named \'pytest\'
+E             ')
+E           assert False
+E            +  where False = exists()
+E            +    where exists = (PosixPath('/tmp/pytest-of-minhao2/pytest-193/test_sigterm_unwinds_owned_sep0') / 'READY').exists
+
+tests/test_adapt_online_refresh_training.py:401: AssertionError
+=============================== warnings summary ===============================
+../../../../../../DFlash-Research/training/specforge/modeling/draft/llama3_eagle.py:33
+  /home/minhao2/DFlash-Research/training/specforge/modeling/draft/llama3_eagle.py:33: UserWarning: flash_attn is not found, falling back to flex_attention. Please install flash_attn if you want to use the flash attention backend.
+    warnings.warn(
+
+../../../../../../.venvs/dflash-specforge/lib/python3.12/site-packages/torch/jit/_script.py:365: 14 warnings
+  /home/minhao2/.venvs/dflash-specforge/lib/python3.12/site-packages/torch/jit/_script.py:365: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_adapt_online_refresh_training.py::test_sigterm_unwinds_owned_separate_session_and_restores_handler
+1 failed, 241 passed, 15 warnings in 83.98s (0:01:23)
