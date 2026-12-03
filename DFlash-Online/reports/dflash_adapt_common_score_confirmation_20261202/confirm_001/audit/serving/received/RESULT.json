@@ -1,0 +1,293 @@
+{
+  "status": "passed",
+  "verification_status": "ANALYZED",
+  "scope": "Independent retained-record CPU audit; no experiment rerun, model load, native work or network.",
+  "root": "/data/sources/minhao/runs/dflash_adapt_common_score_confirmation_20261202/confirm_001",
+  "audit_script_sha256": "7e4be6c3a77f99d0ddc03e47bfde6ca5e5f3c76a097c7315f0b8914b94da206b",
+  "passed_checks": 3715513,
+  "failed_checks": 0,
+  "checks_passed_by_category": {
+    "sealed_serving_settings": 1,
+    "sealed_input_identity": 1,
+    "unique_panel_and_warmups": 1,
+    "balanced_sealed_schedule": 1,
+    "protocol_identity": 1,
+    "reference_coverage": 2,
+    "reference_seal": 1026,
+    "reference_input_binding": 1026,
+    "raw_canonical_reference_identity": 1,
+    "canonical_source_identity": 1024,
+    "raw_identity_and_canonical": 165040,
+    "response_geometry": 16504,
+    "no_tokens_after_eos": 16504,
+    "termination": 16504,
+    "native_runtime_contract": 82520,
+    "capture_binding_and_disabled_features": 16504,
+    "block_geometry": 952049,
+    "block_reconstructs_output": 952049,
+    "block_acceptance_conventions": 952049,
+    "trace_complete_output": 16504,
+    "raw_aggregate_trace_consistency": 49512,
+    "native_acceptance_identity": 16504,
+    "finite_timing": 16504,
+    "canonical_raw_file_count": 1,
+    "canonical_completion": 1,
+    "serving_row_count": 1,
+    "serving_raw_file_count": 1,
+    "report_occurrence_counts": 1,
+    "measurement_schedule_validity": 15480,
+    "raw_to_measurement_exact": 139320,
+    "measurement_to_report_occurrence": 232200,
+    "repeat_consistent_counts_and_termination": 5130,
+    "serving_completed_without_retry": 1,
+    "per_request_table_count": 1,
+    "report_per_request_means_and_counts": 51200,
+    "report_endpoint_totals": 70,
+    "report_repeat_totals": 20,
+    "report_terminations": 5,
+    "activation_count": 1,
+    "activation_schedule": 60,
+    "publication_and_cache_refresh": 60,
+    "boundary_snapshot_count": 1,
+    "quiet_two_card_snapshot": 61,
+    "resource_boundary_limits": 61,
+    "loaded_weight_receipt": 5,
+    "retained_export_unchanged_receipt": 1
+  },
+  "checks_failed_by_category": {},
+  "failure_examples": [],
+  "work": {
+    "canonical_generations": 1024,
+    "canonical_verification_forwards": 65156,
+    "scored_generations": 15360,
+    "warmup_generations": 120,
+    "activations": 60,
+    "scored_verification_forwards": 877497,
+    "warmup_verification_forwards": 9396
+  },
+  "endpoint_totals": {
+    "CURRENT": {
+      "output_tokens": 416616,
+      "verification_calls": 56261,
+      "accepted_draft_tokens": 360305,
+      "native_accepted_draft_tokens": 359331,
+      "committed_progress": 415592,
+      "request_latency_s": 999.1461586753527,
+      "native_generate_s": 971.3167676801482,
+      "cache_maintenance_s": 0.45906292274594307,
+      "residual_s": 27.370328072458506,
+      "native_accepted_per_call": 6.386857681164572,
+      "committed_per_call": 7.386857681164572,
+      "stop_clipped_accepted_per_call": 6.404169851229093,
+      "adaflash_request_mean": 7.8922994282895775,
+      "zero_call_requests": 0,
+      "termination_counts": {
+        "eos": 1020,
+        "length": 4
+      },
+      "repeat_totals": {
+        "request_latency_s": [
+          997.5429527908564,
+          999.3654652051628,
+          1000.5300580300391
+        ],
+        "native_generate_s": [
+          969.7144846953452,
+          971.5351061634719,
+          972.7007121816278
+        ],
+        "cache_maintenance_s": [
+          0.44817396998405457,
+          0.463187500834465,
+          0.4658272974193096
+        ],
+        "residual_s": [
+          27.380294125527143,
+          27.36717154085636,
+          27.363518550992012
+        ]
+      }
+    },
+    "COMMON_SCORE": {
+      "output_tokens": 416616,
+      "verification_calls": 56310,
+      "accepted_draft_tokens": 360255,
+      "native_accepted_draft_tokens": 359282,
+      "committed_progress": 415592,
+      "request_latency_s": 1000.0381807597975,
+      "native_generate_s": 972.3611580530802,
+      "cache_maintenance_s": 0.457698218524456,
+      "residual_s": 27.219324488192797,
+      "native_accepted_per_call": 6.380429763807494,
+      "committed_per_call": 7.380429763807494,
+      "stop_clipped_accepted_per_call": 6.397709110282365,
+      "adaflash_request_mean": 7.894275192623132,
+      "zero_call_requests": 0,
+      "termination_counts": {
+        "eos": 1020,
+        "length": 4
+      },
+      "repeat_totals": {
+        "request_latency_s": [
+          998.3264946937561,
+          1000.6832987330854,
+          1001.104748852551
+        ],
+        "native_generate_s": [
+          970.6650137417018,
+          972.9826634377241,
+          973.4357969798148
+        ],
+        "cache_maintenance_s": [
+          0.44746165350079536,
+          0.4649309702217579,
+          0.4607020318508148
+        ],
+        "residual_s": [
+          27.214019298553467,
+          27.235704325139523,
+          27.2082498408854
+        ]
+      }
+    },
+    "F": {
+      "output_tokens": 416616,
+      "verification_calls": 65156,
+      "accepted_draft_tokens": 351412,
+      "native_accepted_draft_tokens": 350436,
+      "committed_progress": 415592,
+      "request_latency_s": 1151.1770587675273,
+      "native_generate_s": 1119.5913083379467,
+      "cache_maintenance_s": 0.4629993649820487,
+      "residual_s": 31.12275106459856,
+      "native_accepted_per_call": 5.378414881208177,
+      "committed_per_call": 6.378414881208177,
+      "stop_clipped_accepted_per_call": 5.393394315182024,
+      "adaflash_request_mean": 6.634885034237203,
+      "zero_call_requests": 0,
+      "termination_counts": {
+        "eos": 1020,
+        "length": 4
+      },
+      "repeat_totals": {
+        "request_latency_s": [
+          1149.0951368510723,
+          1151.6554046273232,
+          1152.7806348241866
+        ],
+        "native_generate_s": [
+          1117.5864781849086,
+          1120.0407006666064,
+          1121.1467461623251
+        ],
+        "cache_maintenance_s": [
+          0.45353739336133003,
+          0.4645678251981735,
+          0.47089287638664246
+        ],
+        "residual_s": [
+          31.055121272802353,
+          31.15013613551855,
+          31.162995785474777
+        ]
+      }
+    },
+    "OSD": {
+      "output_tokens": 416616,
+      "verification_calls": 57903,
+      "accepted_draft_tokens": 358677,
+      "native_accepted_draft_tokens": 357689,
+      "committed_progress": 415592,
+      "request_latency_s": 1027.2570265804727,
+      "native_generate_s": 998.8398950087527,
+      "cache_maintenance_s": 0.4641876257956028,
+      "residual_s": 27.952943945924442,
+      "native_accepted_per_call": 6.177382864445711,
+      "committed_per_call": 7.177382864445711,
+      "stop_clipped_accepted_per_call": 6.194445883632972,
+      "adaflash_request_mean": 7.676971050340389,
+      "zero_call_requests": 0,
+      "termination_counts": {
+        "eos": 1020,
+        "length": 4
+      },
+      "repeat_totals": {
+        "request_latency_s": [
+          1025.6920590400696,
+          1027.5984819754958,
+          1028.480538725853
+        ],
+        "native_generate_s": [
+          997.2588693350554,
+          999.2176018208265,
+          1000.0432138703763
+        ],
+        "cache_maintenance_s": [
+          0.45054806023836136,
+          0.4670926667749882,
+          0.47492215037345886
+        ],
+        "residual_s": [
+          27.982641644775867,
+          27.913787487894297,
+          27.96240270510316
+        ]
+      }
+    },
+    "AREPO": {
+      "output_tokens": 416616,
+      "verification_calls": 56869,
+      "accepted_draft_tokens": 359697,
+      "native_accepted_draft_tokens": 358723,
+      "committed_progress": 415592,
+      "request_latency_s": 1009.2939309837917,
+      "native_generate_s": 981.428721588105,
+      "cache_maintenance_s": 0.4602939623097579,
+      "residual_s": 27.404915433377028,
+      "native_accepted_per_call": 6.307883029418488,
+      "committed_per_call": 7.307883029418488,
+      "stop_clipped_accepted_per_call": 6.32501011095676,
+      "adaflash_request_mean": 7.824320192637885,
+      "zero_call_requests": 0,
+      "termination_counts": {
+        "eos": 1020,
+        "length": 4
+      },
+      "repeat_totals": {
+        "request_latency_s": [
+          1007.6642286032438,
+          1009.4697070531547,
+          1010.7478572949767
+        ],
+        "native_generate_s": [
+          979.802402973175,
+          981.6126011535525,
+          982.8711606375873
+        ],
+        "cache_maintenance_s": [
+          0.4460368975996971,
+          0.46220872923731804,
+          0.47263626009225845
+        ],
+        "residual_s": [
+          27.415788732469082,
+          27.394897170364857,
+          27.404060397297144
+        ]
+      }
+    }
+  },
+  "quiet_boundaries": {
+    "count": 61,
+    "min_free_bytes": 433687703552,
+    "max_charged_bytes": 58567241728
+  },
+  "limits": [
+    "Frozen-F outputs are native speculative canonical references, not an independent target-only oracle.",
+    "Quiet GPU/process/transfer checks are 61 boundary snapshots, not continuous hardware monitoring.",
+    "Loaded-weight/export equality is supported by retained receipts; this audit does not load or reread remote checkpoints.",
+    "Warmup canonical records are inherited declared references; no new warmup oracle was generated.",
+    "Float tolerance 1e-12 relative/1e-10 absolute applies only to independent report reductions; raw mapping is exact."
+  ],
+  "seconds": 30.07332083582878
+}

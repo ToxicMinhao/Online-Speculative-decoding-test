@@ -1,0 +1,171 @@
+{
+  "schema": "adaptive_continuation_discount_v1",
+  "status": "fitted",
+  "feature_names": [
+    "e",
+    "r",
+    "n",
+    "distance",
+    "error_count",
+    "u_old",
+    "w",
+    "log1p_first_error_deficit",
+    "log1p_prefix_margin",
+    "empty_prefix",
+    "log1p_later_mean_deficit",
+    "log1p_later_max_deficit"
+  ],
+  "mean": [
+    4.4780961876665035,
+    2.4938650325369087,
+    10.370907456259015,
+    7.009902426081276,
+    3.8096894229385865,
+    0.09393865391081559,
+    0.25848710696091015,
+    0.6272168393755078,
+    0.874656299117715,
+    0.1530307366244866,
+    0.8988322804869688,
+    1.1099436117954526
+  ],
+  "scale": [
+    2.9118509617517856,
+    2.0505673097090815,
+    2.939415574570252,
+    2.904878952833671,
+    2.313533374154109,
+    0.1028610473130968,
+    0.2354504319358599,
+    0.4864412250436849,
+    0.6991479978988698,
+    0.36001712497137356,
+    0.45249387261266866,
+    0.5967291341275699
+  ],
+  "intercept": -0.584628090919053,
+  "coefficients": [
+    0.4596120799652301,
+    -0.12862044304768055,
+    0.32176959506330366,
+    0.15931605990825184,
+    -0.6979768759154041,
+    -0.07782580186070874,
+    0.18160840525034436,
+    -0.18375025569106798,
+    0.17950603377492527,
+    -0.0021064490491486117,
+    -0.011580515183139212,
+    -0.4889071890279131
+  ],
+  "constant": 0.4260378071622491,
+  "cohort": {
+    "rows": 68499,
+    "blocks": 27359,
+    "responses": 1472
+  },
+  "source": {
+    "historical_scaler_source": {
+      "primary_root": "/data/sources/minhao/runs/dflash_continuation_value_diagnostic_20261126/diagnostic_001",
+      "optional_tail_root": null,
+      "primary_responses": 128,
+      "primary_blocks": 8192,
+      "parent_roles": {
+        "LOW": 4215,
+        "NO_ERROR": 1863,
+        "HIGH": 2114
+      },
+      "eligible_later_followers": 2234,
+      "tail_responses": 0,
+      "tail_blocks": 0,
+      "missing_tail_ordinals": [],
+      "arithmetic": "FP64 reductions of retained FP32 support values; no model precision change",
+      "support_formula_check": {
+        "relative_tolerance": 2e-06,
+        "absolute_tolerance": 2e-07
+      },
+      "alignment": "response identity, original ordered anchors, canonical tokens, contiguous validity and native roles",
+      "secondary_scope": "Same parent/responses as primary; descriptive, not independent replication",
+      "canonical_probability_availability": {
+        "status": "deferred: canonical probabilities not retained",
+        "checked_C_receipt": "/data/sources/minhao/runs/dflash_frontier_preservation_20261125/production_001/arms/CONTROL/trainer/events/event_002/RESPONSE_OBSERVATIONS.jsonl",
+        "inspected_field": "prefix_allocation",
+        "retained_fields": [
+          "blocks",
+          "valid_positions",
+          "prefix_positions",
+          "changed_blocks",
+          "changed_positions",
+          "prefix_weight_before",
+          "prefix_weight_after",
+          "weight_moved",
+          "mass_error_abs_sum",
+          "mass_violations",
+          "bounds_violations",
+          "support_violations",
+          "nonfinite_values",
+          "prefix_length_counts",
+          "by_prefix_length_and_slot",
+          "delta_numerator"
+        ],
+        "writer": "online_feedback/prefix_allocation.py:PrefixAllocation.reduce_response",
+        "missing": "Per-token canonical probabilities q(y), including future valid positions",
+        "scope": "Primary compact position schema and retained C receipt/writer inspection; no new model readout"
+      }
+    },
+    "fitting_transitions": [
+      "D0",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8",
+      "D9",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15",
+      "D16",
+      "D17",
+      "D18",
+      "D19",
+      "D20",
+      "D21",
+      "D22",
+      "D23",
+      "D24"
+    ]
+  },
+  "fit_settings": {
+    "dtype": "float64",
+    "inference_dtype": "float32",
+    "weights": "equal eligible responses, then blocks, then followers",
+    "standardization": "fixed P0 historical mean and scale",
+    "loss": "weighted mean BCE + 0.5 * l2_penalty * squared standardized coefficients",
+    "l2_penalty": 0.001,
+    "intercept_penalized": false,
+    "optimizer": "L-BFGS-B",
+    "maxiter": 2000,
+    "gtol": 1e-09,
+    "ftol": 1e-12,
+    "probability_clipping": "none during inference; log-loss reporting only"
+  },
+  "fit_diagnostics": {
+    "status": "fitted",
+    "cohort": {
+      "rows": 68499,
+      "blocks": 27359,
+      "responses": 1472
+    },
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "iterations": 40,
+    "training_prevalence": 0.3509310334150876,
+    "objective": 0.5275812853058036,
+    "gradient_max_abs": 4.5122744763418643e-08,
+    "wall_s": 0.2695540338754654
+  },
+  "scope": "Completed cumulative HIGH+LOW transitions; P0 historical scaler fixed",
+  "source_revision": "e8bd6a434f25d3e5464891903972fd720f1947c9"
+}
